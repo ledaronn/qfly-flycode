@@ -12,7 +12,7 @@ from flycore.live_session import LiveSession
 
 ROOT = Path(__file__).resolve().parents[1]/"ui"
 ASSETS = {"/":"index.html", "/app.js":"app.js", "/fly.js":"fly.js", "/style.css":"style.css",
-          "/brain.js":"brain.js",
+          "/brain.js":"brain.js", "/i18n.js":"i18n.js",
           "/vendor/three.module.js":"vendor/three.module.js", "/vendor/three.core.js":"vendor/three.core.js"}
 
 

@@ -1,0 +1,368 @@
+const DICT = {
+  en: {
+    page_title: 'FlyCode — Live Lab',
+    brand_sub: 'LIVE LAB',
+    connecting: 'Connecting',
+    local_connection: 'Local connection',
+    offline: 'Offline',
+    offline_brain: 'Offline · last measurement',
+    eyebrow_world: '01 / PYTHON WORLD',
+    hero_title: 'The fly’s workspace',
+    hero_sub: 'From neural activity to code. Every trial brings new feedback.',
+    real_connectome: 'REAL CONNECTOME',
+    hero_note_sub: 'Local simulation · Python subset',
+    metric_neurons: 'NEURONS',
+    metric_neurons_sub: 'LIF simulation',
+    metric_edges: 'SYNAPSES / EDGES',
+    metric_edges_sub: 'Measured subnetwork',
+    metric_episodes: 'TOTAL TRIALS',
+    metric_feedback: 'LAST FEEDBACK',
+    waiting_first_trial: 'Waiting for first trial',
+    brain_title: 'LIVE BRAIN',
+    brain_color: 'Color',
+    brain_mode_spikes: 'Firing',
+    brain_mode_voltage: 'Final voltage',
+    brain_mode_anatomy: 'Neuron class',
+    brain_show: 'Show',
+    brain_filter_all: 'All neurons',
+    brain_filter_active: 'Firing',
+    brain_filter_input: 'Input neurons',
+    brain_filter_output: 'Output neurons',
+    brain_edges: 'Sample edges',
+    brain_focus_full: 'Full CNS',
+    brain_focus_head: 'Head region',
+    brain_loading: 'Loading real soma coordinates…',
+    brain_somata: 'CELL BODIES',
+    brain_view_head: 'Focused on head region',
+    brain_view_full: 'Brain & ventral nerve cord',
+    brain_hint: 'Drag: orbit · Scroll: zoom · Click neuron: inspect',
+    brain_window_eyebrow: 'LAST DECISION WINDOW',
+    brain_firing_neurons: 'firing neurons',
+    brain_spikes_window: 'spikes / window',
+    brain_waiting_step: 'Waiting for first neural step.',
+    brain_legend_spikes: 'Dim: silent · Cyan → gold: more spikes',
+    brain_legend_voltage: '−70 mV blue → −50 mV gold · end of window',
+    brain_legend_anatomy: 'Purple: optic · Green: central · Orange: VNC · Pink: other',
+    brain_frame_all: 'Full window',
+    brain_frame_hint: '0: total · 1–12: recorded 1 ms frames',
+    brain_search_label: 'Neuron ID (bodyId)',
+    brain_search_placeholder: 'e.g. 10006',
+    brain_find: 'Find',
+    brain_select_prompt: 'Click a neuron to inspect its ID, type, and activity.',
+    brain_not_found: 'This ID is not in the active 10,000-neuron subnetwork.',
+    brain_footnote: 'Real soma coordinates + simulated LIF activity. Lines are sample edges, not axon morphology. Neurons without soma positions are omitted from the 3D map but remain searchable by ID.',
+    brain_data_credit: 'Data: FlyEM & collaborators · CC BY 4.0 ↗',
+    brain_status_live: 'Live · simulating',
+    brain_status_paused: 'Paused · last measurement',
+    brain_status_ready: 'Ready · waiting for first step',
+    brain_no_telemetry: 'Newer server required',
+    brain_no_telemetry_sub: 'This server does not support neuron telemetry.',
+    brain_open_err: 'Could not open brain view: ',
+    scene_open_err: 'Could not open 3D view. Enable hardware acceleration in your browser.',
+    habitat_title: 'VIRTUAL HABITAT',
+    habitat_sub: 'Connectome-driven agent',
+    spikes_per_trial: 'spikes / trial',
+    scene_hint: 'Drag: orbit · Scroll: zoom',
+    ready_first_cmd: 'The fly is ready to choose its first command.',
+    learning_on: 'Learning on',
+    eval_only: 'Evaluation only',
+    download_title: 'Download Python file',
+    neural_choosing: 'Commands are chosen by the neural engine',
+    task_label: 'TASK',
+    task_identity: 'Return input · x → x',
+    task_constant_one: 'Always output 1 · x → 1',
+    task_constant_zero: 'Always output 0 · x → 0',
+    task_mixed: 'Mixed training · 3 tasks',
+    task_increment: 'Increment · x + 1',
+    task_decrement: 'Decrement · x - 1',
+    task_double: 'Double · 2 * x',
+    task_arithmetic: 'Arithmetic training · 4 tasks',
+    learning_toggle: 'Learning',
+    speed_label: 'Speed',
+    speed_slow: 'Slow',
+    speed_normal: 'Normal',
+    speed_fast: 'Fast',
+    new_session: '↻ New session',
+    new_round: '↻ New round · keep learning',
+    step_btn: 'Single step',
+    start_btn: '▶ Start',
+    pause_btn: 'Ⅱ Pause',
+    current_task_eyebrow: 'CURRENT TASK',
+    three_examples: 'Three examples for the solution.',
+    commands_per_program: 'Commands per program',
+    checkpoint_waiting: 'Waiting for save',
+    continuation_note: 'New round keeps learning. Starting from the base model opens a new training branch.',
+    fresh_model: 'Start from base model',
+    tests_title: 'TEST RESULTS',
+    python_runner: 'Python worker',
+    tests_empty: 'Tests will run when the program finishes.',
+    loading_examples: 'Loading examples…',
+    th_input: 'Input',
+    th_expected: 'Expected',
+    th_actual: 'Python output',
+    th_result: 'Result',
+    reward_title: 'REWARD / PENALTY',
+    last_100: 'Last 100 trials',
+    legend_success: 'Success: +1',
+    legend_failure: 'Failure: negative score',
+    activity_title: 'OUTPUT POPULATIONS',
+    activity_sub: '8 × 16 neurons',
+    activity_note: 'Scaled neural activity at decision time',
+    policy_title: 'COMMAND SELECTION',
+    policy_waiting: 'Waiting for first selection',
+    exploration_toggle: 'Broad exploration',
+    exploration_on_note: 'Commands are explored more broadly. Stopping without output is blocked; hitting the command limit still fails.',
+    exploration_off_note: 'Using default selection settings. Broad exploration can be toggled between programs without clearing learned weights.',
+    policy_desc_default: 'Command probabilities will be measured on the next neural step. No estimate is shown for past selections.',
+    policy_footnote: 'Repeating the same correct program is normal. Diversity alone is not learning success.',
+    rep_waiting: 'Repetition metrics will start once programs complete.',
+    footer_disclaimer_b: 'Experimental prototype.',
+    footer_disclaimer: '3D body visualizes neural activity; it is not a biological locomotion simulation. Generates programs from 8 command types; program length is configurable.',
+    session_preparing: 'Preparing session log',
+    passed_badge: '✓ Passed',
+    all_passed: 'All tests passed',
+    feedback_returned: 'Result fed back to learning',
+    not_allowed: 'Disallowed',
+    task_score_title: 'Succeeded / completed trials',
+    action_failed: 'Action failed',
+    server_unreachable: 'Server unreachable',
+    type_unspecified: 'Type unspecified',
+    class_unspecified: 'Class unspecified',
+    no_soma_note: 'No soma position; not plotted on 3D map.',
+    phases: { ready: 'Ready', coding: 'Writing code', success: 'Succeeded', failure: 'Will retry', error: 'Stopped', paused: 'Paused' },
+    task_titles: {
+      identity: 'Return input',
+      constant_one: 'Always output 1',
+      constant_zero: 'Always output 0',
+      mixed: 'Mixed training',
+      increment: 'Increment (x + 1)',
+      decrement: 'Decrement (x - 1)',
+      double: 'Double (2 * x)',
+      arithmetic: 'Arithmetic training',
+    },
+    task_short: {
+      identity: 'Return x',
+      constant_one: 'Output 1',
+      constant_zero: 'Output 0',
+      increment: 'x + 1',
+      decrement: 'x - 1',
+      double: '2 * x',
+    },
+    checkpoint_map: { 'Kaydedildi': 'Saved', 'Geri yüklendi': 'Restored', 'Hazır': 'Ready' },
+  },
+  tr: {
+    page_title: 'FlyCode — Canlı Laboratuvar',
+    brand_sub: 'CANLI LABORATUVAR',
+    connecting: 'Bağlanıyor',
+    local_connection: 'Yerel bağlantı',
+    offline: 'Bağlantı yok',
+    offline_brain: 'Bağlantı yok · son ölçüm',
+    eyebrow_world: '01 / PYTHON WORLD',
+    hero_title: 'Sineğin çalışma alanı',
+    hero_sub: 'Nöral aktiviteden koda. Her deneme, yeni bir geri bildirim.',
+    real_connectome: 'GERÇEK CONNECTOME',
+    hero_note_sub: 'Yerel simülasyon · Python alt kümesi',
+    metric_neurons: 'NÖRON',
+    metric_neurons_sub: 'LIF simülasyonu',
+    metric_edges: 'BAĞLANTI',
+    metric_edges_sub: 'Ölçülmüş alt ağ',
+    metric_episodes: 'TOPLAM DENEME',
+    metric_feedback: 'SON GERİ BİLDİRİM',
+    waiting_first_trial: 'İlk deneme bekleniyor',
+    brain_title: 'CANLI BEYİN',
+    brain_color: 'Renk',
+    brain_mode_spikes: 'Ateşleme',
+    brain_mode_voltage: 'Son voltaj',
+    brain_mode_anatomy: 'Nöron sınıfı',
+    brain_show: 'Göster',
+    brain_filter_all: 'Tüm nöronlar',
+    brain_filter_active: 'Ateşleyenler',
+    brain_filter_input: 'Girdi nöronları',
+    brain_filter_output: 'Çıktı nöronları',
+    brain_edges: 'Bağlantı örneği',
+    brain_focus_full: 'Tüm CNS',
+    brain_focus_head: 'Baş bölgesi',
+    brain_loading: 'Gerçek hücre konumları yükleniyor…',
+    brain_somata: 'HÜCRE GÖVDELERİ',
+    brain_view_head: 'Baş bölgesine odaklı',
+    brain_view_full: 'Beyin ve ventral sinir kordonu',
+    brain_hint: 'Sürükle: döndür · Kaydır: yakınlaş · Nörona tıkla: incele',
+    brain_window_eyebrow: 'SON KARAR PENCERESİ',
+    brain_firing_neurons: 'ateşleyen nöron',
+    brain_spikes_window: 'spike / pencere',
+    brain_waiting_step: 'İlk nöral adım bekleniyor.',
+    brain_legend_spikes: 'Sönük: sessiz · Turkuaz → sarı: daha çok spike',
+    brain_legend_voltage: '−70 mV mavi → −50 mV sarı · pencere sonu',
+    brain_legend_anatomy: 'Mor: optik · Yeşil: merkez · Turuncu: VNC · Pembe: diğer',
+    brain_frame_all: 'Tüm pencere',
+    brain_frame_hint: '0: toplam · 1–12: kaydedilmiş 1 ms kareleri',
+    brain_search_label: 'Nöron kimliği (bodyId)',
+    brain_search_placeholder: 'Örn. 10006',
+    brain_find: 'Bul',
+    brain_select_prompt: 'Bir nörona tıklayarak kimliğini, tipini ve aktivitesini incele.',
+    brain_not_found: 'Bu kimlik çalışan 10.000 nöronluk alt ağda yok.',
+    brain_footnote: 'Gerçek soma konumları + simüle edilen LIF aktivitesi. Çizgiler örnek bağlantılardır; akson geometrisi değildir. Konumu eksik nöronlar haritada çizilmez, kimlikle incelenebilir.',
+    brain_data_credit: 'Veri: FlyEM ve ortakları · CC BY 4.0 ↗',
+    brain_status_live: 'Canlı · simülasyon',
+    brain_status_paused: 'Duraklatıldı · son ölçüm',
+    brain_status_ready: 'Hazır · ilk adımı bekliyor',
+    brain_no_telemetry: 'Yeni sunucu gerekli',
+    brain_no_telemetry_sub: 'Bu sunucu nöron telemetrisini desteklemiyor.',
+    brain_open_err: 'Beyin görünümü açılamadı: ',
+    scene_open_err: '3D görüntü açılamadı. Tarayıcıda donanım hızlandırmasını açın.',
+    habitat_title: 'SANAL ORTAM',
+    habitat_sub: 'Connectome tabanlı ajan',
+    spikes_per_trial: 'spike / deneme',
+    scene_hint: 'Sürükle: döndür · Kaydır: yakınlaş',
+    ready_first_cmd: 'Sinek ilk komutunu seçmeye hazır.',
+    learning_on: 'Öğrenme açık',
+    eval_only: 'Yalnızca değerlendirme',
+    download_title: 'Python dosyasını indir',
+    neural_choosing: 'Komutları nöral motor seçiyor',
+    task_label: 'GÖREV',
+    task_identity: 'Girdiyi geri ver · x → x',
+    task_constant_one: 'Her zaman 1 üret · x → 1',
+    task_constant_zero: 'Her zaman 0 üret · x → 0',
+    task_mixed: 'Karma eğitim · 3 görev',
+    task_increment: 'Bir artır · x + 1',
+    task_decrement: 'Bir azalt · x - 1',
+    task_double: 'İki katını ver · 2 * x',
+    task_arithmetic: 'Aritmetik eğitimi · 4 görev',
+    learning_toggle: 'Öğrenme',
+    speed_label: 'Hız',
+    speed_slow: 'Yavaş',
+    speed_normal: 'Normal',
+    speed_fast: 'Hızlı',
+    new_session: '↻ Yeni oturum',
+    new_round: '↻ Yeni tur · öğrenmeyi koru',
+    step_btn: 'Tek adım',
+    start_btn: '▶ Başlat',
+    pause_btn: 'Ⅱ Duraklat',
+    current_task_eyebrow: 'ŞU ANKİ GÖREV',
+    three_examples: 'Çözüm için üç örnek.',
+    commands_per_program: 'Program başına komut',
+    checkpoint_waiting: 'Kayıt bekleniyor',
+    continuation_note: 'Yeni tur öğrenmeyi korur. Başlangıç modeline dönüş, yeni bir eğitim dalı açar.',
+    fresh_model: 'Başlangıç modelinden başla',
+    tests_title: 'TEST SONUÇLARI',
+    python_runner: 'Python çalıştırıcısı',
+    tests_empty: 'Kod tamamlandığında testler çalışacak.',
+    loading_examples: 'Örnekler yükleniyor…',
+    th_input: 'Girdi',
+    th_expected: 'Beklenen',
+    th_actual: 'Python çıktısı',
+    th_result: 'Sonuç',
+    reward_title: 'ÖDÜL / CEZA',
+    last_100: 'Son 100 deneme',
+    legend_success: 'Başarı: +1',
+    legend_failure: 'Başarısızlık: negatif puan',
+    activity_title: 'ÇIKTI POPÜLASYONLARI',
+    activity_sub: '8 × 16 nöron',
+    activity_note: 'Karar anındaki ölçeklenmiş nöral aktivite',
+    policy_title: 'KOMUT SEÇİMİ',
+    policy_waiting: 'İlk seçim bekleniyor',
+    exploration_toggle: 'Geniş keşif',
+    exploration_on_note: 'Komutlar daha geniş denenir. Çıktı üretilmeden bitirme seçilemez; komut sınırına ulaşmak hâlâ başarısızlıktır.',
+    exploration_off_note: 'Mevcut seçim ayarları kullanılıyor. Geniş keşif programlar arasında açılabilir; öğrenilmiş ağırlıkları silmez.',
+    policy_desc_default: 'Komut olasılıkları bir sonraki nöral adımda ölçülecek. Önceki seçim için tahmin gösterilmez.',
+    policy_footnote: 'Aynı doğru programın tekrarı normaldir. Çeşitlilik, tek başına öğrenme başarısı değildir.',
+    rep_waiting: 'Yeni tamamlanan programlarla tekrar ölçümü başlayacak.',
+    footer_disclaimer_b: 'Deneysel prototip.',
+    footer_disclaimer: '3D beden aktiviteyi görselleştirir; biyolojik hareket simülasyonu değildir. 8 komut türüyle program üretir; program uzunluğu ayrıca seçilir.',
+    session_preparing: 'Oturum kaydı hazırlanıyor',
+    passed_badge: '✓ Geçti',
+    all_passed: 'Tüm testler geçti',
+    feedback_returned: 'Sonuç öğrenmeye geri verildi',
+    not_allowed: 'İzin yok',
+    task_score_title: 'Başarılı / tamamlanan deneme',
+    action_failed: 'İşlem yapılamadı',
+    server_unreachable: 'Sunucuya ulaşılamıyor',
+    type_unspecified: 'Tip belirtilmemiş',
+    class_unspecified: 'Sınıf belirtilmemiş',
+    no_soma_note: 'Soma konumu yok; haritada çizilmiyor.',
+    phases: { ready: 'Hazır', coding: 'Kod yazıyor', success: 'Başarılı', failure: 'Yeniden deneyecek', error: 'Durduruldu', paused: 'Duraklatıldı' },
+    task_titles: {
+      identity: 'Girdiyi geri ver',
+      constant_one: 'Her zaman 1 üret',
+      constant_zero: 'Her zaman 0 üret',
+      mixed: 'Karma eğitim',
+      increment: 'Bir artır (x + 1)',
+      decrement: 'Bir azalt (x - 1)',
+      double: 'İki katını ver (2 * x)',
+      arithmetic: 'Aritmetik eğitimi',
+    },
+    task_short: {
+      identity: 'Girdiyi ver',
+      constant_one: '1 üret',
+      constant_zero: '0 üret',
+      increment: 'x + 1',
+      decrement: 'x - 1',
+      double: '2 * x',
+    },
+    checkpoint_map: {},
+  },
+};
+
+function detectInitialLang() {
+  const param = new URLSearchParams(location.search).get('lang');
+  if (param === 'en' || param === 'tr') return param;
+  try {
+    const saved = localStorage.getItem('flycode_lang');
+    if (saved === 'en' || saved === 'tr') return saved;
+  } catch {}
+  return 'en';
+}
+
+let currentLang = detectInitialLang();
+const listeners = new Set();
+
+export function getLang() {
+  return currentLang;
+}
+
+export function locale() {
+  return currentLang === 'tr' ? 'tr-TR' : 'en-US';
+}
+
+export function t(key) {
+  return DICT[currentLang][key] ?? DICT.en[key] ?? key;
+}
+
+export function dict() {
+  return DICT[currentLang];
+}
+
+export function applyStaticTranslations() {
+  document.documentElement.lang = currentLang;
+  document.title = t('page_title');
+  for (const el of document.querySelectorAll('[data-i18n]')) {
+    el.textContent = t(el.dataset.i18n);
+  }
+  for (const el of document.querySelectorAll('[data-i18n-placeholder]')) {
+    el.placeholder = t(el.dataset.i18nPlaceholder);
+  }
+  for (const el of document.querySelectorAll('[data-i18n-title]')) {
+    const val = t(el.dataset.i18nTitle);
+    el.title = val;
+    el.setAttribute('aria-label', val);
+  }
+  for (const btn of document.querySelectorAll('[data-lang-btn]')) {
+    const active = btn.dataset.langBtn === currentLang;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-pressed', String(active));
+  }
+}
+
+export function setLang(lang) {
+  if (lang !== 'en' && lang !== 'tr') return;
+  currentLang = lang;
+  try {
+    localStorage.setItem('flycode_lang', lang);
+  } catch {}
+  applyStaticTranslations();
+  listeners.forEach(fn => fn(lang));
+}
+
+export function onLangChange(fn) {
+  listeners.add(fn);
+}
