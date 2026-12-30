@@ -1,0 +1,207 @@
+{
+  "status": "audited",
+  "totals": {
+    "12": {
+      "training": {
+        "identity": {
+          "attempts": 96,
+          "successes": 42
+        },
+        "increment": {
+          "attempts": 96,
+          "successes": 4
+        },
+        "decrement": {
+          "attempts": 96,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 96,
+          "successes": 3
+        }
+      },
+      "before": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 36,
+          "successes": 11
+        },
+        "increment": {
+          "attempts": 36,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 36,
+          "successes": 4
+        },
+        "double": {
+          "attempts": 36,
+          "successes": 2
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 36,
+          "successes": 9
+        },
+        "increment": {
+          "attempts": 36,
+          "successes": 3
+        },
+        "decrement": {
+          "attempts": 36,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 36,
+          "successes": 0
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 36,
+          "successes": 16
+        },
+        "increment": {
+          "attempts": 36,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 36,
+          "successes": 2
+        },
+        "double": {
+          "attempts": 36,
+          "successes": 1
+        }
+      }
+    },
+    "36": {
+      "training": {
+        "identity": {
+          "attempts": 96,
+          "successes": 44
+        },
+        "increment": {
+          "attempts": 96,
+          "successes": 4
+        },
+        "decrement": {
+          "attempts": 96,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 96,
+          "successes": 4
+        }
+      },
+      "before": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 36,
+          "successes": 17
+        },
+        "increment": {
+          "attempts": 36,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 36,
+          "successes": 2
+        },
+        "double": {
+          "attempts": 36,
+          "successes": 3
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 36,
+          "successes": 9
+        },
+        "increment": {
+          "attempts": 36,
+          "successes": 3
+        },
+        "decrement": {
+          "attempts": 36,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 36,
+          "successes": 0
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 36,
+          "successes": 17
+        },
+        "increment": {
+          "attempts": 36,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 36,
+          "successes": 3
+        },
+        "double": {
+          "attempts": 36,
+          "successes": 3
+        }
+      }
+    }
+  },
+  "simulation_ticks": {
+    "12": 70536,
+    "36": 149112
+  },
+  "timeouts": {
+    "12": 0,
+    "36": 0
+  },
+  "components": {
+    "new_task_threshold": false,
+    "beats_short": false,
+    "learning_gain": true,
+    "paired_controls_below_live": false,
+    "identity_retained": true,
+    "no_timeouts": true
+  },
+  "candidate_gate_passed": false,
+  "automatic_promotion": false
+}

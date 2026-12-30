@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "verified_date": "2026-10-03",
+  "source": "data\\analysis\\exploration-upgrade-source.npz",
+  "session": "data\\runs\\live-python\\20261003T163901-7521b27e",
+  "all_arrays_equal": true,
+  "weights_baseline_rng_neural_state_preserved": true,
+  "episode": 100,
+  "updates": 100,
+  "exploration": true,
+  "max_tokens": 32,
+  "limit": 200,
+  "paused": true
+}

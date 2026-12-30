@@ -1,0 +1,94 @@
+{
+  "status": "audited",
+  "source_sha256": "1ba6a74c8c4a16bdcff2970bf099f708bc2f8d0a0ba4b43e21eaaa4a302c83ae",
+  "seeds": [
+    7,
+    11,
+    23
+  ],
+  "training_episodes": 240,
+  "evaluation_episodes": 288,
+  "training_timeouts": 0,
+  "evaluation_episodes_with_timeout": 0,
+  "per_task": {
+    "before": {
+      "identity": {
+        "attempts": 24,
+        "successes": 1,
+        "hidden_successes": 1,
+        "timeouts": 0
+      },
+      "increment": {
+        "attempts": 24,
+        "successes": 0,
+        "hidden_successes": 0,
+        "timeouts": 0
+      },
+      "decrement": {
+        "attempts": 24,
+        "successes": 0,
+        "hidden_successes": 0,
+        "timeouts": 0
+      },
+      "double": {
+        "attempts": 24,
+        "successes": 0,
+        "hidden_successes": 0,
+        "timeouts": 0
+      }
+    },
+    "after": {
+      "identity": {
+        "attempts": 24,
+        "successes": 5,
+        "hidden_successes": 5,
+        "timeouts": 0
+      },
+      "increment": {
+        "attempts": 24,
+        "successes": 0,
+        "hidden_successes": 0,
+        "timeouts": 0
+      },
+      "decrement": {
+        "attempts": 24,
+        "successes": 1,
+        "hidden_successes": 1,
+        "timeouts": 0
+      },
+      "double": {
+        "attempts": 24,
+        "successes": 0,
+        "hidden_successes": 0,
+        "timeouts": 0
+      }
+    },
+    "after_zero": {
+      "identity": {
+        "attempts": 24,
+        "successes": 5,
+        "hidden_successes": 5,
+        "timeouts": 0
+      },
+      "increment": {
+        "attempts": 24,
+        "successes": 0,
+        "hidden_successes": 0,
+        "timeouts": 0
+      },
+      "decrement": {
+        "attempts": 24,
+        "successes": 0,
+        "hidden_successes": 0,
+        "timeouts": 0
+      },
+      "double": {
+        "attempts": 24,
+        "successes": 0,
+        "hidden_successes": 0,
+        "timeouts": 0
+      }
+    }
+  },
+  "automatic_promotion": false
+}

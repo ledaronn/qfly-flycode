@@ -1,0 +1,89 @@
+{
+  "status": "audited",
+  "summary": {
+    "episodes": 2304,
+    "successes": 329,
+    "failures": 1975,
+    "negative_reward_positive_advantage": 23,
+    "failed_trace_actual_up": 21,
+    "failed_trace_reward_only_up": 23,
+    "successful_trace_actual_down": 0,
+    "other_anchor_comparisons": 741,
+    "other_anchors_down": 442,
+    "other_anchors_up": 299,
+    "median_bias_squared_norm_share": 0.5145362863048908
+  },
+  "successful_update_cross_effects": {
+    "identity": {
+      "increment": {
+        "comparisons": 246,
+        "down": 180,
+        "mean_delta": -0.004544948620925695
+      },
+      "decrement": {
+        "comparisons": 111,
+        "down": 73,
+        "mean_delta": 0.01781749227202502
+      },
+      "double": {
+        "comparisons": 190,
+        "down": 81,
+        "mean_delta": 0.006600688585993665
+      }
+    },
+    "increment": {
+      "identity": {
+        "comparisons": 34,
+        "down": 31,
+        "mean_delta": -0.011804824920574386
+      },
+      "decrement": {
+        "comparisons": 15,
+        "down": 1,
+        "mean_delta": 0.024996378103552916
+      },
+      "double": {
+        "comparisons": 32,
+        "down": 7,
+        "mean_delta": 0.04194562532978549
+      }
+    },
+    "decrement": {
+      "identity": {
+        "comparisons": 4,
+        "down": 3,
+        "mean_delta": -0.027269384804233077
+      },
+      "increment": {
+        "comparisons": 4,
+        "down": 1,
+        "mean_delta": 0.023576237488352803
+      },
+      "double": {
+        "comparisons": 2,
+        "down": 1,
+        "mean_delta": -0.011118956495636878
+      }
+    },
+    "double": {
+      "identity": {
+        "comparisons": 45,
+        "down": 35,
+        "mean_delta": -0.00916359359292805
+      },
+      "increment": {
+        "comparisons": 45,
+        "down": 17,
+        "mean_delta": 0.02261342154599493
+      },
+      "decrement": {
+        "comparisons": 13,
+        "down": 12,
+        "mean_delta": -0.030540781671615978
+      }
+    }
+  },
+  "source_sha256": "69f08a50ba0e20dffe354adf5b613f4b2cb651c3a7b97e2f8b972eadca4e9ff4",
+  "new_training_episodes": 0,
+  "automatic_promotion": false
+}

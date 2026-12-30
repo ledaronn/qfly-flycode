@@ -1,0 +1,31 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Large connectome datasets & processed archives (reproducible via scripts; manifest.json is kept)
+flybrain/malecns-v1.0/*.parquet
+flybrain/malecns-v1.0/*.feather
+flybrain/malecns-v1.0/*.csv
+flybrain/malecns-v1.0/*.tsv
+flybrain/malecns-v1.0/*.gz
+flybrain/malecns-v1.0/*.zip
+flybrain/malecns-v1.0/*.npz
+flybrain/malecns-v1.0/*.h5
+data/raw/
+data/processed/
+data/runs/
+data/tmp/
+data/analysis/subgraphs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tmp

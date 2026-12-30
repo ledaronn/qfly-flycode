@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "partial_program": [
+    "INPUT"
+  ],
+  "episodes": 6,
+  "updates": 6,
+  "program_and_neural_equal": true,
+  "all_arrays_equal": true,
+  "paused": true,
+  "source": "data\\runs\\live-python-continuation-check\\20260927T092459-378f1608",
+  "restored": "data\\runs\\live-python-continuation-check\\20260927T092738-6d379304",
+  "actual_process_restart": true
+}

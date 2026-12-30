@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "source": "data\\runs\\live-python\\20260927T005525-5d957355\\latest_endpoint.npz",
+  "source_sha256": "51595ce95523c0ef9751c18910916361f33c4aac0876b0f01f528cbcc2fe45b1",
+  "restored": "D:\\users\\polat\\DesktopD\\sinek\\data\\runs\\live-python\\20260927T092421-e05daccb\\live_state.npz",
+  "updates": 100,
+  "episodes": 100,
+  "baseline": 0.7465550151734254,
+  "weights_equal": true,
+  "rng_equal": true,
+  "source_unmodified": true,
+  "mode": "legacy_weights_and_rng; new episode and task schedule"
+}

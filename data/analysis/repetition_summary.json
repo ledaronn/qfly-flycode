@@ -1,0 +1,494 @@
+{
+  "status": "audited",
+  "source_sha256": "3099a771422c544b7e830dcac5be348d480c10e3cc6c46be2e1d378b5f5314d3",
+  "variants": {
+    "control": [
+      {
+        "seed": 7,
+        "before": {
+          "episodes": 36,
+          "empty": 8,
+          "executable": 28,
+          "success": 9,
+          "unique": 13,
+          "arithmetic": 0,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 19,
+          "executable": 76,
+          "success": 0,
+          "unique": 29,
+          "arithmetic": 0,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 7,
+          "executable": 29,
+          "success": 8,
+          "unique": 15,
+          "arithmetic": 0,
+          "timeouts": 0
+        }
+      },
+      {
+        "seed": 11,
+        "before": {
+          "episodes": 36,
+          "empty": 9,
+          "executable": 27,
+          "success": 11,
+          "unique": 12,
+          "arithmetic": 0,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 16,
+          "executable": 77,
+          "success": 0,
+          "unique": 24,
+          "arithmetic": 1,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 8,
+          "executable": 28,
+          "success": 7,
+          "unique": 8,
+          "arithmetic": 0,
+          "timeouts": 0
+        }
+      },
+      {
+        "seed": 23,
+        "before": {
+          "episodes": 36,
+          "empty": 11,
+          "executable": 25,
+          "success": 8,
+          "unique": 15,
+          "arithmetic": 1,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 12,
+          "executable": 84,
+          "success": 0,
+          "unique": 27,
+          "arithmetic": 0,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 7,
+          "executable": 29,
+          "success": 8,
+          "unique": 10,
+          "arithmetic": 0,
+          "timeouts": 0
+        }
+      }
+    ],
+    "explore": [
+      {
+        "seed": 7,
+        "before": {
+          "episodes": 36,
+          "empty": 12,
+          "executable": 24,
+          "success": 7,
+          "unique": 18,
+          "arithmetic": 4,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 35,
+          "executable": 56,
+          "success": 0,
+          "unique": 48,
+          "arithmetic": 8,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 9,
+          "executable": 26,
+          "success": 12,
+          "unique": 20,
+          "arithmetic": 4,
+          "timeouts": 0
+        }
+      },
+      {
+        "seed": 11,
+        "before": {
+          "episodes": 36,
+          "empty": 13,
+          "executable": 22,
+          "success": 6,
+          "unique": 24,
+          "arithmetic": 3,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 23,
+          "executable": 71,
+          "success": 0,
+          "unique": 47,
+          "arithmetic": 19,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 8,
+          "executable": 27,
+          "success": 13,
+          "unique": 27,
+          "arithmetic": 11,
+          "timeouts": 0
+        }
+      },
+      {
+        "seed": 23,
+        "before": {
+          "episodes": 36,
+          "empty": 6,
+          "executable": 30,
+          "success": 7,
+          "unique": 21,
+          "arithmetic": 2,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 24,
+          "executable": 70,
+          "success": 0,
+          "unique": 46,
+          "arithmetic": 7,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 6,
+          "executable": 29,
+          "success": 8,
+          "unique": 21,
+          "arithmetic": 2,
+          "timeouts": 0
+        }
+      }
+    ],
+    "explore_feedback": [
+      {
+        "seed": 7,
+        "before": {
+          "episodes": 36,
+          "empty": 14,
+          "executable": 22,
+          "success": 9,
+          "unique": 19,
+          "arithmetic": 1,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 29,
+          "executable": 61,
+          "success": 0,
+          "unique": 55,
+          "arithmetic": 17,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 7,
+          "executable": 25,
+          "success": 9,
+          "unique": 27,
+          "arithmetic": 14,
+          "timeouts": 0
+        }
+      },
+      {
+        "seed": 11,
+        "before": {
+          "episodes": 36,
+          "empty": 12,
+          "executable": 23,
+          "success": 9,
+          "unique": 24,
+          "arithmetic": 4,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 25,
+          "executable": 69,
+          "success": 0,
+          "unique": 58,
+          "arithmetic": 31,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 12,
+          "executable": 23,
+          "success": 8,
+          "unique": 24,
+          "arithmetic": 7,
+          "timeouts": 0
+        }
+      },
+      {
+        "seed": 23,
+        "before": {
+          "episodes": 36,
+          "empty": 7,
+          "executable": 29,
+          "success": 6,
+          "unique": 22,
+          "arithmetic": 3,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 21,
+          "executable": 73,
+          "success": 0,
+          "unique": 48,
+          "arithmetic": 13,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 6,
+          "executable": 28,
+          "success": 9,
+          "unique": 21,
+          "arithmetic": 4,
+          "timeouts": 0
+        }
+      }
+    ],
+    "productive": [
+      {
+        "seed": 7,
+        "before": {
+          "episodes": 36,
+          "empty": 0,
+          "executable": 35,
+          "success": 11,
+          "unique": 24,
+          "arithmetic": 12,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 0,
+          "executable": 90,
+          "success": 0,
+          "unique": 65,
+          "arithmetic": 47,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 0,
+          "executable": 35,
+          "success": 13,
+          "unique": 25,
+          "arithmetic": 21,
+          "timeouts": 0
+        }
+      },
+      {
+        "seed": 11,
+        "before": {
+          "episodes": 36,
+          "empty": 0,
+          "executable": 34,
+          "success": 9,
+          "unique": 22,
+          "arithmetic": 5,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 0,
+          "executable": 94,
+          "success": 0,
+          "unique": 56,
+          "arithmetic": 17,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 0,
+          "executable": 36,
+          "success": 8,
+          "unique": 18,
+          "arithmetic": 1,
+          "timeouts": 0
+        }
+      },
+      {
+        "seed": 23,
+        "before": {
+          "episodes": 36,
+          "empty": 0,
+          "executable": 36,
+          "success": 5,
+          "unique": 22,
+          "arithmetic": 7,
+          "timeouts": 0
+        },
+        "training": {
+          "episodes": 96,
+          "empty": 0,
+          "executable": 93,
+          "success": 0,
+          "unique": 54,
+          "arithmetic": 16,
+          "timeouts": 0
+        },
+        "after": {
+          "episodes": 36,
+          "empty": 0,
+          "executable": 36,
+          "success": 10,
+          "unique": 13,
+          "arithmetic": 0,
+          "timeouts": 0
+        }
+      }
+    ]
+  },
+  "totals": {
+    "control": {
+      "before": {
+        "episodes": 108,
+        "empty": 28,
+        "executable": 80,
+        "success": 28,
+        "unique": 40,
+        "arithmetic": 1,
+        "timeouts": 0
+      },
+      "training": {
+        "episodes": 288,
+        "empty": 47,
+        "executable": 237,
+        "success": 0,
+        "unique": 80,
+        "arithmetic": 1,
+        "timeouts": 0
+      },
+      "after": {
+        "episodes": 108,
+        "empty": 22,
+        "executable": 86,
+        "success": 23,
+        "unique": 33,
+        "arithmetic": 0,
+        "timeouts": 0
+      }
+    },
+    "explore": {
+      "before": {
+        "episodes": 108,
+        "empty": 31,
+        "executable": 76,
+        "success": 20,
+        "unique": 63,
+        "arithmetic": 9,
+        "timeouts": 0
+      },
+      "training": {
+        "episodes": 288,
+        "empty": 82,
+        "executable": 197,
+        "success": 0,
+        "unique": 141,
+        "arithmetic": 34,
+        "timeouts": 0
+      },
+      "after": {
+        "episodes": 108,
+        "empty": 23,
+        "executable": 82,
+        "success": 33,
+        "unique": 68,
+        "arithmetic": 17,
+        "timeouts": 0
+      }
+    },
+    "explore_feedback": {
+      "before": {
+        "episodes": 108,
+        "empty": 33,
+        "executable": 74,
+        "success": 24,
+        "unique": 65,
+        "arithmetic": 8,
+        "timeouts": 0
+      },
+      "training": {
+        "episodes": 288,
+        "empty": 75,
+        "executable": 203,
+        "success": 0,
+        "unique": 161,
+        "arithmetic": 61,
+        "timeouts": 0
+      },
+      "after": {
+        "episodes": 108,
+        "empty": 25,
+        "executable": 76,
+        "success": 26,
+        "unique": 72,
+        "arithmetic": 25,
+        "timeouts": 0
+      }
+    },
+    "productive": {
+      "before": {
+        "episodes": 108,
+        "empty": 0,
+        "executable": 105,
+        "success": 25,
+        "unique": 68,
+        "arithmetic": 24,
+        "timeouts": 0
+      },
+      "training": {
+        "episodes": 288,
+        "empty": 0,
+        "executable": 277,
+        "success": 0,
+        "unique": 175,
+        "arithmetic": 80,
+        "timeouts": 0
+      },
+      "after": {
+        "episodes": 108,
+        "empty": 0,
+        "executable": 107,
+        "success": 31,
+        "unique": 56,
+        "arithmetic": 22,
+        "timeouts": 0
+      }
+    }
+  },
+  "productive_gate_passed": true,
+  "automatic_weight_promotion": false
+}

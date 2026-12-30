@@ -1,0 +1,51 @@
+# Subgraph config template — NOT runnable as-is (empty lists fail validation on purpose).
+#
+# Every modelling assumption that turns measured connectivity into a LIF graph
+# is declared here so it is reviewable and recorded with each run
+# (graph_projection.json). Nothing below is inferred by code.
+#
+# Usage once filled in:
+#   python -m experiments.train_flylang --config configs/increment.yaml --subgraph configs/subgraph/<name>.yaml ...
+#   python -m experiments.benchmark_learning --config configs/increment.yaml --subgraph configs/subgraph/<name>.yaml ...
+#
+# Relative paths resolve against this file's folder.
+
+# ConnectomeArchive folder produced by experiments.preprocess_connectome.
+archive: ../../data/processed/malecns-v1.0-traced
+
+# Which global MaleCNS body IDs form the simulated population. Exactly one of:
+#   ids: [10001, 10002, ...]
+#   ids_file: some_selection.json   (or .npy / .txt) — keep the selection script/report next to it
+neurons:
+  ids: []
+
+# consensus_nt label -> synaptic sign used for ALL outgoing edges of that neuron.
+# Labels present in MaleCNS v1.0: acetylcholine, gaba, glutamate, histamine,
+# dopamine, octopamine, serotonin, unclear. Only list labels you are prepared to
+# defend; unlisted labels (and neurons without a transmitter record) are "unknown".
+# ASSUMPTION to document per experiment: Drosophila glutamate is often inhibitory
+# (GluCl), but this is a choice, not a fact encoded in the data.
+transmitter_signs:
+  acetylcholine: 1
+  gaba: -1
+  glutamate: -1
+
+# What to do with edges whose source neuron has an unknown sign:
+#   reject  -> the projection fails loudly (recommended while choosing a population)
+#   exclude -> drop those edges; the count is recorded in graph_projection.json
+unknown_transmitters: reject
+
+# LIF weight magnitude = synapse_count * weight_scale. FlyCore then clips weights
+# to [plasticity.min_weight, plasticity.max_weight] from the training config, so
+# choose the scale together with those bounds and record the reasoning.
+weight_scale: 0.01
+
+# Sensory population: exactly 2 * world.observation_size global IDs, listed as all
+# positive channels then all negative channels. For configs/increment.yaml
+# (max_tokens 12) that is 54 IDs. Must be members of `neurons` and disjoint from
+# action_neurons.
+input_neurons: []
+
+# Motor population: exactly 8 global IDs in FlyLang ACTIONS order:
+#   INPUT, CONST_0, CONST_1, ADD, SUB, MUL, OUTPUT, STOP
+action_neurons: []

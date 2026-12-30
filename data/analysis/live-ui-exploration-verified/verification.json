@@ -1,0 +1,98 @@
+{
+  "status": "passed",
+  "errors": [],
+  "url": "http://127.0.0.1:8766",
+  "task_mode": "mixed",
+  "per_task": {
+    "identity": {
+      "attempts": 2,
+      "successes": 2
+    },
+    "constant_one": {
+      "attempts": 2,
+      "successes": 1
+    },
+    "constant_zero": {
+      "attempts": 2,
+      "successes": 1
+    },
+    "increment": {
+      "attempts": 0,
+      "successes": 0
+    },
+    "decrement": {
+      "attempts": 0,
+      "successes": 0
+    },
+    "double": {
+      "attempts": 0,
+      "successes": 0
+    }
+  },
+  "neural": {
+    "neurons": 10000,
+    "positioned": 8806,
+    "missing": 1194,
+    "sequence": 42,
+    "window_spikes": 403,
+    "active_neurons": 269,
+    "paused_pixels_unchanged": true,
+    "checked": [
+      "API counts and trace",
+      "bodyId search with missing coordinates",
+      "measured voltage",
+      "frame scrubber",
+      "filters and modes",
+      "CNS camera",
+      "edge overlay"
+    ]
+  },
+  "continuation": {
+    "budget": 16,
+    "weights_preserved": true,
+    "baseline_preserved": true,
+    "episode": 6,
+    "updates": 6,
+    "new_limit": 106
+  },
+  "policy": {
+    "exploration": true,
+    "probabilities_match": true,
+    "repetition": {
+      "episodes": 6,
+      "unique_programs": 6,
+      "repeat_fraction": 0.0,
+      "dominant_fraction": 0.16666666666666666,
+      "empty_outputs": 0,
+      "successes": 4,
+      "arithmetic_commands": 5
+    }
+  },
+  "engine": "Chrome headless / software WebGL",
+  "session": "data\\runs\\live-python-exploration-check\\20260928T155941-832c306a",
+  "episodes": 6,
+  "updates": 6,
+  "successes": 4,
+  "rewards": [
+    1.0,
+    1.0,
+    -0.5,
+    1.0,
+    -0.42000000000000004,
+    1.0
+  ],
+  "screenshots": [
+    "desktop.png",
+    "fly-3d.png",
+    "mobile.png"
+  ],
+  "checks": [
+    "actual WebGL canvas",
+    "start/pause/step",
+    "real generated Python",
+    "signed rewards",
+    "readout updates",
+    "mobile no horizontal overflow",
+    "server left paused"
+  ]
+}

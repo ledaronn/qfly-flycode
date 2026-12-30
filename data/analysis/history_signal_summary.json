@@ -1,0 +1,877 @@
+{
+  "diagnostic_only": true,
+  "source_report_sha256": "0d3c8c9147fb71d9162b0cb33c142e334ec51eeffd8b6fbcde1d4d99fcbd3bf3",
+  "mode": "current + previous + first neural features; reset per program",
+  "runs": [
+    {
+      "seed": 1701,
+      "positions": {
+        "0": {
+          "smooth_8": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 0,
+                "decrement": 5,
+                "double": 2
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 0,
+                "decrement": 14,
+                "double": 1
+              },
+              "double": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 12,
+                "double": 2
+              }
+            }
+          },
+          "repeat": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 0,
+                "decrement": 5,
+                "double": 2
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 0,
+                "decrement": 14,
+                "double": 1
+              },
+              "double": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 12,
+                "double": 2
+              }
+            }
+          },
+          "history": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 0,
+                "decrement": 5,
+                "double": 2
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 0,
+                "decrement": 14,
+                "double": 1
+              },
+              "double": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 12,
+                "double": 2
+              }
+            }
+          }
+        },
+        "1": {
+          "smooth_8": {
+            "correct": 23,
+            "total": 80,
+            "accuracy": 0.2875,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 3,
+                "decrement": 4,
+                "double": 2
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 3,
+                "decrement": 7,
+                "double": 8
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 4,
+                "decrement": 3,
+                "double": 9
+              },
+              "double": {
+                "identity": 4,
+                "increment": 7,
+                "decrement": 3,
+                "double": 6
+              }
+            }
+          },
+          "repeat": {
+            "correct": 23,
+            "total": 80,
+            "accuracy": 0.2875,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 3,
+                "decrement": 4,
+                "double": 2
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 3,
+                "decrement": 7,
+                "double": 8
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 4,
+                "decrement": 3,
+                "double": 9
+              },
+              "double": {
+                "identity": 4,
+                "increment": 7,
+                "decrement": 3,
+                "double": 6
+              }
+            }
+          },
+          "history": {
+            "correct": 30,
+            "total": 80,
+            "accuracy": 0.375,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 3,
+                "decrement": 7,
+                "double": 1
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 9,
+                "decrement": 2,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 2,
+                "decrement": 6,
+                "double": 10
+              },
+              "double": {
+                "identity": 5,
+                "increment": 3,
+                "decrement": 6,
+                "double": 6
+              }
+            }
+          }
+        },
+        "2": {
+          "smooth_8": {
+            "correct": 25,
+            "total": 80,
+            "accuracy": 0.3125,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 4,
+                "double": 11
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 4,
+                "double": 11
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 5,
+                "decrement": 3,
+                "double": 11
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 0,
+                "double": 18
+              }
+            }
+          },
+          "repeat": {
+            "correct": 25,
+            "total": 80,
+            "accuracy": 0.3125,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 4,
+                "double": 11
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 4,
+                "double": 11
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 5,
+                "decrement": 3,
+                "double": 11
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 0,
+                "double": 18
+              }
+            }
+          },
+          "history": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 6,
+                "increment": 4,
+                "decrement": 5,
+                "double": 5
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 5,
+                "decrement": 2,
+                "double": 9
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 3,
+                "decrement": 6,
+                "double": 9
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 4,
+                "double": 14
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1702,
+      "positions": {
+        "0": {
+          "smooth_8": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 19,
+                "increment": 0,
+                "decrement": 1,
+                "double": 0
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 15,
+                "increment": 0,
+                "decrement": 3,
+                "double": 2
+              },
+              "double": {
+                "identity": 2,
+                "increment": 1,
+                "decrement": 10,
+                "double": 7
+              }
+            }
+          },
+          "repeat": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 19,
+                "increment": 0,
+                "decrement": 1,
+                "double": 0
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 15,
+                "increment": 0,
+                "decrement": 3,
+                "double": 2
+              },
+              "double": {
+                "identity": 2,
+                "increment": 1,
+                "decrement": 10,
+                "double": 7
+              }
+            }
+          },
+          "history": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 19,
+                "increment": 0,
+                "decrement": 1,
+                "double": 0
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 15,
+                "increment": 0,
+                "decrement": 3,
+                "double": 2
+              },
+              "double": {
+                "identity": 2,
+                "increment": 1,
+                "decrement": 10,
+                "double": 7
+              }
+            }
+          }
+        },
+        "1": {
+          "smooth_8": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 2,
+                "decrement": 2,
+                "double": 3
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 5,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 10,
+                "increment": 0,
+                "decrement": 3,
+                "double": 7
+              },
+              "double": {
+                "identity": 9,
+                "increment": 7,
+                "decrement": 0,
+                "double": 4
+              }
+            }
+          },
+          "repeat": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 2,
+                "decrement": 2,
+                "double": 3
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 5,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 10,
+                "increment": 0,
+                "decrement": 3,
+                "double": 7
+              },
+              "double": {
+                "identity": 9,
+                "increment": 7,
+                "decrement": 0,
+                "double": 4
+              }
+            }
+          },
+          "history": {
+            "correct": 53,
+            "total": 80,
+            "accuracy": 0.6625,
+            "confusion": {
+              "identity": {
+                "identity": 15,
+                "increment": 0,
+                "decrement": 3,
+                "double": 2
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 18,
+                "decrement": 1,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 8,
+                "increment": 1,
+                "decrement": 10,
+                "double": 1
+              },
+              "double": {
+                "identity": 1,
+                "increment": 2,
+                "decrement": 7,
+                "double": 10
+              }
+            }
+          }
+        },
+        "2": {
+          "smooth_8": {
+            "correct": 33,
+            "total": 80,
+            "accuracy": 0.4125,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 8,
+                "decrement": 8,
+                "double": 1
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 9,
+                "decrement": 7,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 7,
+                "decrement": 7,
+                "double": 2
+              },
+              "double": {
+                "identity": 0,
+                "increment": 5,
+                "decrement": 1,
+                "double": 14
+              }
+            }
+          },
+          "repeat": {
+            "correct": 33,
+            "total": 80,
+            "accuracy": 0.4125,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 8,
+                "decrement": 8,
+                "double": 1
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 9,
+                "decrement": 7,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 7,
+                "decrement": 7,
+                "double": 2
+              },
+              "double": {
+                "identity": 0,
+                "increment": 5,
+                "decrement": 1,
+                "double": 14
+              }
+            }
+          },
+          "history": {
+            "correct": 52,
+            "total": 80,
+            "accuracy": 0.65,
+            "confusion": {
+              "identity": {
+                "identity": 15,
+                "increment": 2,
+                "decrement": 3,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 16,
+                "decrement": 3,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 9,
+                "increment": 0,
+                "decrement": 10,
+                "double": 1
+              },
+              "double": {
+                "identity": 1,
+                "increment": 2,
+                "decrement": 6,
+                "double": 11
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1703,
+      "positions": {
+        "0": {
+          "smooth_8": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 10,
+                "decrement": 0,
+                "double": 5
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 16,
+                "decrement": 0,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 8,
+                "decrement": 3,
+                "double": 5
+              },
+              "double": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 6,
+                "double": 7
+              }
+            }
+          },
+          "repeat": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 10,
+                "decrement": 0,
+                "double": 5
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 16,
+                "decrement": 0,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 8,
+                "decrement": 3,
+                "double": 5
+              },
+              "double": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 6,
+                "double": 7
+              }
+            }
+          },
+          "history": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 10,
+                "decrement": 0,
+                "double": 5
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 16,
+                "decrement": 0,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 8,
+                "decrement": 3,
+                "double": 5
+              },
+              "double": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 6,
+                "double": 7
+              }
+            }
+          }
+        },
+        "1": {
+          "smooth_8": {
+            "correct": 27,
+            "total": 80,
+            "accuracy": 0.3375,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 1,
+                "decrement": 1,
+                "double": 6
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 6,
+                "decrement": 10,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 1,
+                "double": 14
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 4,
+                "double": 8
+              }
+            }
+          },
+          "repeat": {
+            "correct": 27,
+            "total": 80,
+            "accuracy": 0.3375,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 1,
+                "decrement": 1,
+                "double": 6
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 6,
+                "decrement": 10,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 1,
+                "double": 14
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 4,
+                "double": 8
+              }
+            }
+          },
+          "history": {
+            "correct": 49,
+            "total": 80,
+            "accuracy": 0.6125,
+            "confusion": {
+              "identity": {
+                "identity": 18,
+                "increment": 1,
+                "decrement": 0,
+                "double": 1
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 14,
+                "decrement": 0,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 5,
+                "double": 9
+              },
+              "double": {
+                "identity": 1,
+                "increment": 4,
+                "decrement": 3,
+                "double": 12
+              }
+            }
+          }
+        },
+        "2": {
+          "smooth_8": {
+            "correct": 23,
+            "total": 80,
+            "accuracy": 0.2875,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 2,
+                "double": 12
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 2,
+                "double": 11
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 2,
+                "double": 13
+              },
+              "double": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 3,
+                "double": 13
+              }
+            }
+          },
+          "repeat": {
+            "correct": 23,
+            "total": 80,
+            "accuracy": 0.2875,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 2,
+                "double": 12
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 2,
+                "double": 11
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 2,
+                "double": 13
+              },
+              "double": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 3,
+                "double": 13
+              }
+            }
+          },
+          "history": {
+            "correct": 38,
+            "total": 80,
+            "accuracy": 0.475,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 2,
+                "decrement": 1,
+                "double": 4
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 10,
+                "decrement": 1,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 4,
+                "decrement": 4,
+                "double": 7
+              },
+              "double": {
+                "identity": 0,
+                "increment": 5,
+                "decrement": 4,
+                "double": 11
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

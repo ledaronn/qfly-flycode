@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "tests": 323,
+  "seconds": 79.91,
+  "date": "2026-12-29",
+  "command": "python -m pytest -q --basetemp data/tmp/pytest-gain-voltage-probe-20261229"
+}

@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "errors": [],
+  "url": "http://127.0.0.1:8766",
+  "task_mode": "mixed",
+  "per_task": {
+    "identity": {
+      "attempts": 2,
+      "successes": 2
+    },
+    "constant_one": {
+      "attempts": 2,
+      "successes": 1
+    },
+    "constant_zero": {
+      "attempts": 2,
+      "successes": 0
+    }
+  },
+  "neural": {
+    "neurons": 10000,
+    "positioned": 8806,
+    "missing": 1194,
+    "sequence": 28,
+    "window_spikes": 336,
+    "active_neurons": 245,
+    "paused_pixels_unchanged": true,
+    "checked": [
+      "API counts and trace",
+      "bodyId search with missing coordinates",
+      "measured voltage",
+      "frame scrubber",
+      "filters and modes",
+      "CNS camera",
+      "edge overlay"
+    ]
+  },
+  "continuation": {
+    "budget": 16,
+    "weights_preserved": true,
+    "baseline_preserved": true,
+    "episode": 6,
+    "updates": 6,
+    "new_limit": 106
+  },
+  "engine": "Chrome headless / software WebGL",
+  "session": "data\\runs\\live-python-continuation-check\\20260927T092459-378f1608",
+  "episodes": 6,
+  "updates": 6,
+  "successes": 3,
+  "rewards": [
+    -0.5,
+    1.0,
+    -0.5,
+    1.0,
+    -0.5,
+    1.0
+  ],
+  "screenshots": [
+    "desktop.png",
+    "fly-3d.png",
+    "mobile.png"
+  ],
+  "checks": [
+    "actual WebGL canvas",
+    "start/pause/step",
+    "real generated Python",
+    "signed rewards",
+    "readout updates",
+    "mobile no horizontal overflow",
+    "server left paused"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "tests": 251,
+  "duration_seconds": 33.18,
+  "exit_code": 0,
+  "command": "python -m pytest -q --basetemp <fresh workspace directory>",
+  "note": "Full suite; exact temporary directory can be found under data/tmp. No test failures.",
+  "checked_at": "2026-09-27T00:48:44.245651+00:00"
+}

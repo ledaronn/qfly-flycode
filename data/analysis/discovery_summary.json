@@ -1,0 +1,552 @@
+{
+  "status": "audited",
+  "source_sha256": "69f08a50ba0e20dffe354adf5b613f4b2cb651c3a7b97e2f8b972eadca4e9ff4",
+  "totals": {
+    "free": {
+      "training": {
+        "identity": {
+          "attempts": 192,
+          "successes": 75
+        },
+        "increment": {
+          "attempts": 192,
+          "successes": 3
+        },
+        "decrement": {
+          "attempts": 192,
+          "successes": 2
+        },
+        "double": {
+          "attempts": 192,
+          "successes": 1
+        }
+      },
+      "before": {
+        "identity": {
+          "attempts": 18,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 18,
+          "successes": 0
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 36,
+          "successes": 18
+        },
+        "increment": {
+          "attempts": 36,
+          "successes": 2
+        },
+        "decrement": {
+          "attempts": 36,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 36,
+          "successes": 1
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 18,
+          "successes": 5
+        },
+        "increment": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 18,
+          "successes": 0
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 18,
+          "successes": 8
+        },
+        "increment": {
+          "attempts": 18,
+          "successes": 2
+        },
+        "decrement": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 18,
+          "successes": 0
+        }
+      }
+    },
+    "expression": {
+      "training": {
+        "identity": {
+          "attempts": 192,
+          "successes": 83
+        },
+        "increment": {
+          "attempts": 192,
+          "successes": 11
+        },
+        "decrement": {
+          "attempts": 192,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 192,
+          "successes": 10
+        }
+      },
+      "before": {
+        "identity": {
+          "attempts": 18,
+          "successes": 5
+        },
+        "increment": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 18,
+          "successes": 0
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 36,
+          "successes": 13
+        },
+        "increment": {
+          "attempts": 36,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 36,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 36,
+          "successes": 3
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 18,
+          "successes": 6
+        },
+        "increment": {
+          "attempts": 18,
+          "successes": 3
+        },
+        "decrement": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 18,
+          "successes": 0
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 18,
+          "successes": 5
+        },
+        "increment": {
+          "attempts": 18,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 18,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 18,
+          "successes": 0
+        }
+      }
+    },
+    "expression_replay": {
+      "training": {
+        "identity": {
+          "attempts": 192,
+          "successes": 88
+        },
+        "increment": {
+          "attempts": 192,
+          "successes": 20
+        },
+        "decrement": {
+          "attempts": 192,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 192,
+          "successes": 34
+        }
+      },
+      "before": {
+        "identity": {
+          "attempts": 18,
+          "successes": 5
+        },
+        "increment": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 18,
+          "successes": 0
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 36,
+          "successes": 9
+        },
+        "increment": {
+          "attempts": 36,
+          "successes": 6
+        },
+        "decrement": {
+          "attempts": 36,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 36,
+          "successes": 12
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 18,
+          "successes": 6
+        },
+        "increment": {
+          "attempts": 18,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 18,
+          "successes": 2
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 18,
+          "successes": 3
+        },
+        "increment": {
+          "attempts": 18,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 18,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 18,
+          "successes": 8
+        }
+      }
+    }
+  },
+  "anchors": [
+    {
+      "seed": 7,
+      "variant": "free",
+      "task": "identity",
+      "first_success_episode": 7,
+      "immediate_logp_change": 0.3235725570286583,
+      "final_logp_change": 0.6729236192853278
+    },
+    {
+      "seed": 7,
+      "variant": "free",
+      "task": "double",
+      "first_success_episode": 63,
+      "immediate_logp_change": 0.4872797717392743,
+      "final_logp_change": 0.6170282231180906
+    },
+    {
+      "seed": 7,
+      "variant": "free",
+      "task": "increment",
+      "first_success_episode": 184,
+      "immediate_logp_change": 0.8475732481493843,
+      "final_logp_change": -0.32899474657188676
+    },
+    {
+      "seed": 7,
+      "variant": "expression",
+      "task": "identity",
+      "first_success_episode": 17,
+      "immediate_logp_change": 0.034428909215538095,
+      "final_logp_change": 0.4080971427153348
+    },
+    {
+      "seed": 7,
+      "variant": "expression",
+      "task": "increment",
+      "first_success_episode": 48,
+      "immediate_logp_change": 0.10418956942656976,
+      "final_logp_change": 0.1478683644384473
+    },
+    {
+      "seed": 7,
+      "variant": "expression",
+      "task": "double",
+      "first_success_episode": 63,
+      "immediate_logp_change": 0.1922738776172257,
+      "final_logp_change": 1.016720342787377
+    },
+    {
+      "seed": 7,
+      "variant": "expression_replay",
+      "task": "identity",
+      "first_success_episode": 17,
+      "immediate_logp_change": 0.034428909215538095,
+      "final_logp_change": 0.19287955255244693
+    },
+    {
+      "seed": 7,
+      "variant": "expression_replay",
+      "task": "double",
+      "first_success_episode": 63,
+      "immediate_logp_change": 0.20142704059849859,
+      "final_logp_change": 2.3312985579729406
+    },
+    {
+      "seed": 7,
+      "variant": "expression_replay",
+      "task": "increment",
+      "first_success_episode": 113,
+      "immediate_logp_change": 0.08570005424142035,
+      "final_logp_change": 1.0817357780661552
+    },
+    {
+      "seed": 11,
+      "variant": "free",
+      "task": "identity",
+      "first_success_episode": 12,
+      "immediate_logp_change": 0.07235767532338322,
+      "final_logp_change": 0.24102799038884903
+    },
+    {
+      "seed": 11,
+      "variant": "free",
+      "task": "decrement",
+      "first_success_episode": 132,
+      "immediate_logp_change": 0.43476520575185695,
+      "final_logp_change": 0.24152158776207422
+    },
+    {
+      "seed": 11,
+      "variant": "free",
+      "task": "increment",
+      "first_success_episode": 236,
+      "immediate_logp_change": 0.13510080100400224,
+      "final_logp_change": 0.1204473419112464
+    },
+    {
+      "seed": 11,
+      "variant": "expression",
+      "task": "identity",
+      "first_success_episode": 3,
+      "immediate_logp_change": 0.026827109850202646,
+      "final_logp_change": 0.35253276474293305
+    },
+    {
+      "seed": 11,
+      "variant": "expression",
+      "task": "double",
+      "first_success_episode": 81,
+      "immediate_logp_change": 0.18280556805027448,
+      "final_logp_change": 0.749979423613679
+    },
+    {
+      "seed": 11,
+      "variant": "expression",
+      "task": "increment",
+      "first_success_episode": 183,
+      "immediate_logp_change": 0.12753946035418684,
+      "final_logp_change": 0.1049858600201432
+    },
+    {
+      "seed": 11,
+      "variant": "expression_replay",
+      "task": "identity",
+      "first_success_episode": 3,
+      "immediate_logp_change": 0.026827109850202646,
+      "final_logp_change": -1.0234180367828505
+    },
+    {
+      "seed": 11,
+      "variant": "expression_replay",
+      "task": "increment",
+      "first_success_episode": 31,
+      "immediate_logp_change": 0.1363646034563164,
+      "final_logp_change": 2.424674047896709
+    },
+    {
+      "seed": 11,
+      "variant": "expression_replay",
+      "task": "double",
+      "first_success_episode": 106,
+      "immediate_logp_change": 0.08465468754465899,
+      "final_logp_change": 0.7316185094858221
+    },
+    {
+      "seed": 11,
+      "variant": "expression_replay",
+      "task": "decrement",
+      "first_success_episode": 141,
+      "immediate_logp_change": 0.11681268784208942,
+      "final_logp_change": 1.2416421071005708
+    },
+    {
+      "seed": 23,
+      "variant": "free",
+      "task": "identity",
+      "first_success_episode": 12,
+      "immediate_logp_change": 0.12905128765135032,
+      "final_logp_change": -0.11096938298584558
+    },
+    {
+      "seed": 23,
+      "variant": "free",
+      "task": "increment",
+      "first_success_episode": 102,
+      "immediate_logp_change": 0.17916349140504906,
+      "final_logp_change": 0.30289739896845713
+    },
+    {
+      "seed": 23,
+      "variant": "free",
+      "task": "decrement",
+      "first_success_episode": 219,
+      "immediate_logp_change": 0.14718256748333403,
+      "final_logp_change": 0.02281100808201053
+    },
+    {
+      "seed": 23,
+      "variant": "expression",
+      "task": "identity",
+      "first_success_episode": 13,
+      "immediate_logp_change": 0.03524870524021906,
+      "final_logp_change": 0.4346418330669525
+    },
+    {
+      "seed": 23,
+      "variant": "expression",
+      "task": "increment",
+      "first_success_episode": 14,
+      "immediate_logp_change": 0.10817918430398077,
+      "final_logp_change": 0.16260485722396467
+    },
+    {
+      "seed": 23,
+      "variant": "expression",
+      "task": "double",
+      "first_success_episode": 92,
+      "immediate_logp_change": 0.1992839886744524,
+      "final_logp_change": 0.6143585488251735
+    },
+    {
+      "seed": 23,
+      "variant": "expression",
+      "task": "decrement",
+      "first_success_episode": 114,
+      "immediate_logp_change": 0.10516974747154251,
+      "final_logp_change": -0.38826103740946394
+    },
+    {
+      "seed": 23,
+      "variant": "expression_replay",
+      "task": "identity",
+      "first_success_episode": 13,
+      "immediate_logp_change": 0.03524870524021906,
+      "final_logp_change": -0.22031448448289703
+    },
+    {
+      "seed": 23,
+      "variant": "expression_replay",
+      "task": "increment",
+      "first_success_episode": 14,
+      "immediate_logp_change": 0.10817918430398077,
+      "final_logp_change": 1.3880632961875423
+    },
+    {
+      "seed": 23,
+      "variant": "expression_replay",
+      "task": "double",
+      "first_success_episode": 92,
+      "immediate_logp_change": 0.12492774129812068,
+      "final_logp_change": 1.53839601889523
+    }
+  ],
+  "replay_steps": {
+    "free": 0,
+    "expression": 0,
+    "expression_replay": 994
+  },
+  "timeouts": {
+    "free": 0,
+    "expression": 0,
+    "expression_replay": 0
+  },
+  "matched_live_control": {
+    "identity": {
+      "attempts": 18,
+      "successes": 4
+    },
+    "increment": {
+      "attempts": 18,
+      "successes": 2
+    },
+    "decrement": {
+      "attempts": 18,
+      "successes": 0
+    },
+    "double": {
+      "attempts": 18,
+      "successes": 6
+    }
+  },
+  "candidate_gate_passed": false,
+  "components": {
+    "new_task_threshold": false,
+    "replay_beats_expression": true,
+    "neural_controls_below_live": false,
+    "identity_retained": false
+  },
+  "automatic_promotion": false
+}

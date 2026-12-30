@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "tests": 267,
+  "seconds": 35.43,
+  "command": "python -m pytest -q --basetemp <fresh workspace directory>",
+  "exit_code": 0
+}

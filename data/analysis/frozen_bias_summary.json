@@ -1,0 +1,538 @@
+{
+  "status": "audited",
+  "before_totals": {
+    "trainable_bias": {
+      "explore": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "greedy": {
+        "identity": {
+          "attempts": 12,
+          "successes": 6
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      }
+    },
+    "frozen_bias": {
+      "explore": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "greedy": {
+        "identity": {
+          "attempts": 12,
+          "successes": 6
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      }
+    }
+  },
+  "training_totals": {
+    "trainable_bias": {
+      "identity": {
+        "attempts": 96,
+        "successes": 42
+      },
+      "increment": {
+        "attempts": 96,
+        "successes": 4
+      },
+      "decrement": {
+        "attempts": 96,
+        "successes": 1
+      },
+      "double": {
+        "attempts": 96,
+        "successes": 3
+      }
+    },
+    "frozen_bias": {
+      "identity": {
+        "attempts": 96,
+        "successes": 36
+      },
+      "increment": {
+        "attempts": 96,
+        "successes": 2
+      },
+      "decrement": {
+        "attempts": 96,
+        "successes": 1
+      },
+      "double": {
+        "attempts": 96,
+        "successes": 1
+      }
+    }
+  },
+  "after_totals": {
+    "trainable_bias": {
+      "explore": {
+        "live": {
+          "identity": {
+            "attempts": 24,
+            "successes": 6
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 2
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 1
+          }
+        },
+        "zero": {
+          "identity": {
+            "attempts": 24,
+            "successes": 7
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 2
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        },
+        "wrong": {
+          "identity": {
+            "attempts": 24,
+            "successes": 9
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 1
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 1
+          }
+        }
+      },
+      "greedy": {
+        "live": {
+          "identity": {
+            "attempts": 24,
+            "successes": 24
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        },
+        "zero": {
+          "identity": {
+            "attempts": 24,
+            "successes": 16
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        },
+        "wrong": {
+          "identity": {
+            "attempts": 24,
+            "successes": 24
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        }
+      }
+    },
+    "frozen_bias": {
+      "explore": {
+        "live": {
+          "identity": {
+            "attempts": 24,
+            "successes": 7
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 1
+          }
+        },
+        "zero": {
+          "identity": {
+            "attempts": 24,
+            "successes": 5
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 1
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        },
+        "wrong": {
+          "identity": {
+            "attempts": 24,
+            "successes": 9
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 1
+          }
+        }
+      },
+      "greedy": {
+        "live": {
+          "identity": {
+            "attempts": 24,
+            "successes": 22
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        },
+        "zero": {
+          "identity": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        },
+        "wrong": {
+          "identity": {
+            "attempts": 24,
+            "successes": 22
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        }
+      }
+    }
+  },
+  "behavior": {
+    "trainable_bias": {
+      "explore": {
+        "live": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 45,
+          "identity_on_new_tasks": 29
+        },
+        "zero": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 50,
+          "identity_on_new_tasks": 25
+        },
+        "wrong": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 45,
+          "identity_on_new_tasks": 30
+        }
+      },
+      "greedy": {
+        "live": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 0,
+          "identity_on_new_tasks": 72
+        },
+        "zero": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 32,
+          "identity_on_new_tasks": 48
+        },
+        "wrong": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 0,
+          "identity_on_new_tasks": 72
+        }
+      }
+    },
+    "frozen_bias": {
+      "explore": {
+        "live": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 55,
+          "identity_on_new_tasks": 25
+        },
+        "zero": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 60,
+          "identity_on_new_tasks": 18
+        },
+        "wrong": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 52,
+          "identity_on_new_tasks": 26
+        }
+      },
+      "greedy": {
+        "live": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 15,
+          "identity_on_new_tasks": 59
+        },
+        "zero": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 96,
+          "identity_on_new_tasks": 0
+        },
+        "wrong": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 10,
+          "identity_on_new_tasks": 64
+        }
+      }
+    }
+  },
+  "timeouts": {
+    "trainable_bias": 0,
+    "frozen_bias": 0
+  },
+  "gates": {
+    "explore": {
+      "components": {
+        "new_task_threshold": false,
+        "beats_trainable": false,
+        "learning_gain": true,
+        "interventions_below_live": false,
+        "identity_retained": true,
+        "constants_not_increased": false,
+        "no_timeouts": true
+      },
+      "passed": false
+    },
+    "greedy": {
+      "components": {
+        "new_task_threshold": false,
+        "beats_trainable": false,
+        "learning_gain": false,
+        "interventions_below_live": false,
+        "identity_retained": false,
+        "constants_not_increased": false,
+        "no_timeouts": true
+      },
+      "passed": false
+    }
+  },
+  "reconstruction": [
+    {
+      "seed": 7,
+      "variant": "trainable_bias",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 7,
+      "variant": "frozen_bias",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 11,
+      "variant": "trainable_bias",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 11,
+      "variant": "frozen_bias",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 23,
+      "variant": "trainable_bias",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 23,
+      "variant": "frozen_bias",
+      "endpoint_max_difference": 0.0
+    }
+  ],
+  "weight_drifts": [
+    {
+      "seed": 7,
+      "variant": "trainable_bias",
+      "bias_drift_l2": 0.6910148356855795,
+      "neural_drift_l2": 0.4482730006764702
+    },
+    {
+      "seed": 7,
+      "variant": "frozen_bias",
+      "bias_drift_l2": 0.0,
+      "neural_drift_l2": 0.3203935667155084
+    },
+    {
+      "seed": 11,
+      "variant": "trainable_bias",
+      "bias_drift_l2": 0.5989610527152119,
+      "neural_drift_l2": 0.38176462125924654
+    },
+    {
+      "seed": 11,
+      "variant": "frozen_bias",
+      "bias_drift_l2": 0.0,
+      "neural_drift_l2": 0.41331193953704237
+    },
+    {
+      "seed": 23,
+      "variant": "trainable_bias",
+      "bias_drift_l2": 0.8241267817589517,
+      "neural_drift_l2": 0.5481954108870432
+    },
+    {
+      "seed": 23,
+      "variant": "frozen_bias",
+      "bias_drift_l2": 0.0,
+      "neural_drift_l2": 0.4516113785588333
+    }
+  ],
+  "training_episodes": 768,
+  "evaluation_episodes": 1344,
+  "automatic_promotion": false
+}

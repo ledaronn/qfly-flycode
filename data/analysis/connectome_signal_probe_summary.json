@@ -1,0 +1,6032 @@
+{
+  "status": "completed",
+  "protocol": {
+    "source": "D:\\users\\polat\\DesktopD\\sinek\\data\\runs\\live-python\\20261003T163901-7521b27e\\live_state.npz",
+    "source_sha256": "69f08a50ba0e20dffe354adf5b613f4b2cb651c3a7b97e2f8b972eadca4e9ff4",
+    "seeds": [
+      1701,
+      1702,
+      1703
+    ],
+    "blocks_per_split": 20,
+    "encoding": "relative_v2",
+    "warmup_ms": 36,
+    "decision_ms": 12,
+    "prefixes": [
+      "INPUT",
+      "CONST_1"
+    ],
+    "neuron_counts": {
+      "total": 10000,
+      "input": 464,
+      "output": 128,
+      "internal": 9408
+    },
+    "tap_sizes": [
+      8,
+      32,
+      64,
+      128
+    ],
+    "diagnostic_only": true,
+    "classifier": "Train-standardized ridge, alpha=1.0; all selection and scaling fitted on train split only",
+    "note": "Disjoint internal neurons exclude all 464 input and 128 output neurons (no sensory bypass). Variance selection is label-free; ANOVA F selection is a supervised diagnostic upper bound only.",
+    "automatic_promotion": false
+  },
+  "aggregate": {
+    "0": {
+      "zero": {
+        "correct": 60,
+        "total": 240,
+        "accuracy": 0.25
+      },
+      "smooth_8": {
+        "correct": 111,
+        "total": 240,
+        "accuracy": 0.4625
+      },
+      "output_128": {
+        "correct": 86,
+        "total": 240,
+        "accuracy": 0.35833333333333334
+      },
+      "input_464": {
+        "correct": 190,
+        "total": 240,
+        "accuracy": 0.7916666666666666
+      },
+      "internal_spike_var_8": {
+        "correct": 62,
+        "total": 240,
+        "accuracy": 0.25833333333333336
+      },
+      "internal_spike_f_8": {
+        "correct": 107,
+        "total": 240,
+        "accuracy": 0.44583333333333336
+      },
+      "internal_voltage_var_8": {
+        "correct": 100,
+        "total": 240,
+        "accuracy": 0.4166666666666667
+      },
+      "internal_voltage_f_8": {
+        "correct": 205,
+        "total": 240,
+        "accuracy": 0.8541666666666666
+      },
+      "internal_spike_var_32": {
+        "correct": 68,
+        "total": 240,
+        "accuracy": 0.2833333333333333
+      },
+      "internal_spike_f_32": {
+        "correct": 138,
+        "total": 240,
+        "accuracy": 0.575
+      },
+      "internal_voltage_var_32": {
+        "correct": 90,
+        "total": 240,
+        "accuracy": 0.375
+      },
+      "internal_voltage_f_32": {
+        "correct": 209,
+        "total": 240,
+        "accuracy": 0.8708333333333333
+      },
+      "internal_spike_var_64": {
+        "correct": 85,
+        "total": 240,
+        "accuracy": 0.3541666666666667
+      },
+      "internal_spike_f_64": {
+        "correct": 129,
+        "total": 240,
+        "accuracy": 0.5375
+      },
+      "internal_voltage_var_64": {
+        "correct": 100,
+        "total": 240,
+        "accuracy": 0.4166666666666667
+      },
+      "internal_voltage_f_64": {
+        "correct": 195,
+        "total": 240,
+        "accuracy": 0.8125
+      },
+      "internal_spike_var_128": {
+        "correct": 105,
+        "total": 240,
+        "accuracy": 0.4375
+      },
+      "internal_spike_f_128": {
+        "correct": 143,
+        "total": 240,
+        "accuracy": 0.5958333333333333
+      },
+      "internal_voltage_var_128": {
+        "correct": 125,
+        "total": 240,
+        "accuracy": 0.5208333333333334
+      },
+      "internal_voltage_f_128": {
+        "correct": 205,
+        "total": 240,
+        "accuracy": 0.8541666666666666
+      }
+    },
+    "1": {
+      "zero": {
+        "correct": 60,
+        "total": 240,
+        "accuracy": 0.25
+      },
+      "smooth_8": {
+        "correct": 78,
+        "total": 240,
+        "accuracy": 0.325
+      },
+      "output_128": {
+        "correct": 83,
+        "total": 240,
+        "accuracy": 0.3458333333333333
+      },
+      "input_464": {
+        "correct": 189,
+        "total": 240,
+        "accuracy": 0.7875
+      },
+      "internal_spike_var_8": {
+        "correct": 69,
+        "total": 240,
+        "accuracy": 0.2875
+      },
+      "internal_spike_f_8": {
+        "correct": 142,
+        "total": 240,
+        "accuracy": 0.5916666666666667
+      },
+      "internal_voltage_var_8": {
+        "correct": 105,
+        "total": 240,
+        "accuracy": 0.4375
+      },
+      "internal_voltage_f_8": {
+        "correct": 222,
+        "total": 240,
+        "accuracy": 0.925
+      },
+      "internal_spike_var_32": {
+        "correct": 63,
+        "total": 240,
+        "accuracy": 0.2625
+      },
+      "internal_spike_f_32": {
+        "correct": 160,
+        "total": 240,
+        "accuracy": 0.6666666666666666
+      },
+      "internal_voltage_var_32": {
+        "correct": 90,
+        "total": 240,
+        "accuracy": 0.375
+      },
+      "internal_voltage_f_32": {
+        "correct": 224,
+        "total": 240,
+        "accuracy": 0.9333333333333333
+      },
+      "internal_spike_var_64": {
+        "correct": 89,
+        "total": 240,
+        "accuracy": 0.37083333333333335
+      },
+      "internal_spike_f_64": {
+        "correct": 145,
+        "total": 240,
+        "accuracy": 0.6041666666666666
+      },
+      "internal_voltage_var_64": {
+        "correct": 85,
+        "total": 240,
+        "accuracy": 0.3541666666666667
+      },
+      "internal_voltage_f_64": {
+        "correct": 225,
+        "total": 240,
+        "accuracy": 0.9375
+      },
+      "internal_spike_var_128": {
+        "correct": 116,
+        "total": 240,
+        "accuracy": 0.48333333333333334
+      },
+      "internal_spike_f_128": {
+        "correct": 158,
+        "total": 240,
+        "accuracy": 0.6583333333333333
+      },
+      "internal_voltage_var_128": {
+        "correct": 128,
+        "total": 240,
+        "accuracy": 0.5333333333333333
+      },
+      "internal_voltage_f_128": {
+        "correct": 219,
+        "total": 240,
+        "accuracy": 0.9125
+      }
+    },
+    "2": {
+      "zero": {
+        "correct": 60,
+        "total": 240,
+        "accuracy": 0.25
+      },
+      "smooth_8": {
+        "correct": 81,
+        "total": 240,
+        "accuracy": 0.3375
+      },
+      "output_128": {
+        "correct": 77,
+        "total": 240,
+        "accuracy": 0.32083333333333336
+      },
+      "input_464": {
+        "correct": 204,
+        "total": 240,
+        "accuracy": 0.85
+      },
+      "internal_spike_var_8": {
+        "correct": 73,
+        "total": 240,
+        "accuracy": 0.30416666666666664
+      },
+      "internal_spike_f_8": {
+        "correct": 133,
+        "total": 240,
+        "accuracy": 0.5541666666666667
+      },
+      "internal_voltage_var_8": {
+        "correct": 93,
+        "total": 240,
+        "accuracy": 0.3875
+      },
+      "internal_voltage_f_8": {
+        "correct": 217,
+        "total": 240,
+        "accuracy": 0.9041666666666667
+      },
+      "internal_spike_var_32": {
+        "correct": 82,
+        "total": 240,
+        "accuracy": 0.3416666666666667
+      },
+      "internal_spike_f_32": {
+        "correct": 135,
+        "total": 240,
+        "accuracy": 0.5625
+      },
+      "internal_voltage_var_32": {
+        "correct": 94,
+        "total": 240,
+        "accuracy": 0.39166666666666666
+      },
+      "internal_voltage_f_32": {
+        "correct": 212,
+        "total": 240,
+        "accuracy": 0.8833333333333333
+      },
+      "internal_spike_var_64": {
+        "correct": 86,
+        "total": 240,
+        "accuracy": 0.35833333333333334
+      },
+      "internal_spike_f_64": {
+        "correct": 126,
+        "total": 240,
+        "accuracy": 0.525
+      },
+      "internal_voltage_var_64": {
+        "correct": 104,
+        "total": 240,
+        "accuracy": 0.43333333333333335
+      },
+      "internal_voltage_f_64": {
+        "correct": 220,
+        "total": 240,
+        "accuracy": 0.9166666666666666
+      },
+      "internal_spike_var_128": {
+        "correct": 94,
+        "total": 240,
+        "accuracy": 0.39166666666666666
+      },
+      "internal_spike_f_128": {
+        "correct": 126,
+        "total": 240,
+        "accuracy": 0.525
+      },
+      "internal_voltage_var_128": {
+        "correct": 129,
+        "total": 240,
+        "accuracy": 0.5375
+      },
+      "internal_voltage_f_128": {
+        "correct": 228,
+        "total": 240,
+        "accuracy": 0.95
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 1701,
+      "activity_stats": {
+        "0": {
+          "active_input_neurons": 132,
+          "active_output_neurons": 8,
+          "active_internal_neurons": 215,
+          "varying_internal_spike_neurons": 215,
+          "varying_internal_voltage_neurons": 1588
+        },
+        "1": {
+          "active_input_neurons": 141,
+          "active_output_neurons": 8,
+          "active_internal_neurons": 254,
+          "varying_internal_spike_neurons": 254,
+          "varying_internal_voltage_neurons": 1767
+        },
+        "2": {
+          "active_input_neurons": 141,
+          "active_output_neurons": 8,
+          "active_internal_neurons": 273,
+          "varying_internal_spike_neurons": 273,
+          "varying_internal_voltage_neurons": 1827
+        }
+      },
+      "positions": {
+        "0": {
+          "zero": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "double": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              }
+            }
+          },
+          "smooth_8": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 0,
+                "decrement": 5,
+                "double": 2
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 0,
+                "decrement": 14,
+                "double": 1
+              },
+              "double": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 12,
+                "double": 2
+              }
+            }
+          },
+          "output_128": {
+            "correct": 35,
+            "total": 80,
+            "accuracy": 0.4375,
+            "confusion": {
+              "identity": {
+                "identity": 10,
+                "increment": 2,
+                "decrement": 6,
+                "double": 2
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 11,
+                "decrement": 0,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 2,
+                "decrement": 13,
+                "double": 1
+              },
+              "double": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 13,
+                "double": 1
+              }
+            }
+          },
+          "input_464": {
+            "correct": 62,
+            "total": 80,
+            "accuracy": 0.775,
+            "confusion": {
+              "identity": {
+                "identity": 19,
+                "increment": 1,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 9,
+                "double": 3
+              }
+            }
+          },
+          "internal_spike_var_8": {
+            "correct": 23,
+            "total": 80,
+            "accuracy": 0.2875,
+            "confusion": {
+              "identity": {
+                "identity": 4,
+                "increment": 2,
+                "decrement": 8,
+                "double": 6
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 2,
+                "decrement": 8,
+                "double": 6
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 11,
+                "double": 4
+              },
+              "double": {
+                "identity": 2,
+                "increment": 2,
+                "decrement": 10,
+                "double": 6
+              }
+            }
+          },
+          "internal_spike_f_8": {
+            "correct": 35,
+            "total": 80,
+            "accuracy": 0.4375,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 7,
+                "decrement": 4,
+                "double": 0
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 14,
+                "decrement": 4,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 3,
+                "decrement": 12,
+                "double": 0
+              },
+              "double": {
+                "identity": 2,
+                "increment": 8,
+                "decrement": 10,
+                "double": 0
+              }
+            }
+          },
+          "internal_voltage_var_8": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 7,
+                "decrement": 4,
+                "double": 4
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 6,
+                "decrement": 5,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 1,
+                "decrement": 10,
+                "double": 8
+              },
+              "double": {
+                "identity": 3,
+                "increment": 0,
+                "decrement": 10,
+                "double": 7
+              }
+            }
+          },
+          "internal_voltage_f_8": {
+            "correct": 65,
+            "total": 80,
+            "accuracy": 0.8125,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 5,
+                "decrement": 10,
+                "double": 5
+              }
+            }
+          },
+          "internal_spike_var_32": {
+            "correct": 18,
+            "total": 80,
+            "accuracy": 0.225,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 7,
+                "decrement": 9,
+                "double": 1
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 5,
+                "decrement": 9,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 7,
+                "decrement": 8,
+                "double": 3
+              },
+              "double": {
+                "identity": 2,
+                "increment": 6,
+                "decrement": 10,
+                "double": 2
+              }
+            }
+          },
+          "internal_spike_f_32": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 3,
+                "decrement": 3,
+                "double": 2
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 11,
+                "decrement": 7,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 3,
+                "decrement": 12,
+                "double": 1
+              },
+              "double": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 8,
+                "double": 5
+              }
+            }
+          },
+          "internal_voltage_var_32": {
+            "correct": 26,
+            "total": 80,
+            "accuracy": 0.325,
+            "confusion": {
+              "identity": {
+                "identity": 4,
+                "increment": 10,
+                "decrement": 3,
+                "double": 3
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 11,
+                "decrement": 3,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 3,
+                "decrement": 4,
+                "double": 13
+              },
+              "double": {
+                "identity": 0,
+                "increment": 1,
+                "decrement": 12,
+                "double": 7
+              }
+            }
+          },
+          "internal_voltage_f_32": {
+            "correct": 64,
+            "total": 80,
+            "accuracy": 0.8,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 6,
+                "decrement": 10,
+                "double": 4
+              }
+            }
+          },
+          "internal_spike_var_64": {
+            "correct": 33,
+            "total": 80,
+            "accuracy": 0.4125,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 7,
+                "decrement": 7,
+                "double": 1
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 12,
+                "decrement": 4,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 10,
+                "double": 3
+              },
+              "double": {
+                "identity": 3,
+                "increment": 6,
+                "decrement": 5,
+                "double": 6
+              }
+            }
+          },
+          "internal_spike_f_64": {
+            "correct": 37,
+            "total": 80,
+            "accuracy": 0.4625,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 7,
+                "decrement": 1,
+                "double": 0
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 14,
+                "decrement": 1,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 4,
+                "decrement": 8,
+                "double": 4
+              },
+              "double": {
+                "identity": 3,
+                "increment": 8,
+                "decrement": 6,
+                "double": 3
+              }
+            }
+          },
+          "internal_voltage_var_64": {
+            "correct": 27,
+            "total": 80,
+            "accuracy": 0.3375,
+            "confusion": {
+              "identity": {
+                "identity": 4,
+                "increment": 9,
+                "decrement": 4,
+                "double": 3
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 9,
+                "decrement": 3,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 1,
+                "decrement": 8,
+                "double": 10
+              },
+              "double": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 8,
+                "double": 6
+              }
+            }
+          },
+          "internal_voltage_f_64": {
+            "correct": 63,
+            "total": 80,
+            "accuracy": 0.7875,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 9,
+                "double": 3
+              }
+            }
+          },
+          "internal_spike_var_128": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 0,
+                "decrement": 2,
+                "double": 7
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 10,
+                "decrement": 4,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 13,
+                "double": 2
+              },
+              "double": {
+                "identity": 1,
+                "increment": 5,
+                "decrement": 8,
+                "double": 6
+              }
+            }
+          },
+          "internal_spike_f_128": {
+            "correct": 42,
+            "total": 80,
+            "accuracy": 0.525,
+            "confusion": {
+              "identity": {
+                "identity": 15,
+                "increment": 4,
+                "decrement": 1,
+                "double": 0
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 15,
+                "decrement": 3,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 6,
+                "increment": 3,
+                "decrement": 7,
+                "double": 4
+              },
+              "double": {
+                "identity": 4,
+                "increment": 5,
+                "decrement": 6,
+                "double": 5
+              }
+            }
+          },
+          "internal_voltage_var_128": {
+            "correct": 35,
+            "total": 80,
+            "accuracy": 0.4375,
+            "confusion": {
+              "identity": {
+                "identity": 6,
+                "increment": 10,
+                "decrement": 4,
+                "double": 0
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 12,
+                "decrement": 3,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 8,
+                "double": 7
+              },
+              "double": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 5,
+                "double": 9
+              }
+            }
+          },
+          "internal_voltage_f_128": {
+            "correct": 67,
+            "total": 80,
+            "accuracy": 0.8375,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 3,
+                "decrement": 10,
+                "double": 7
+              }
+            }
+          }
+        },
+        "1": {
+          "zero": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "double": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              }
+            }
+          },
+          "smooth_8": {
+            "correct": 23,
+            "total": 80,
+            "accuracy": 0.2875,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 3,
+                "decrement": 4,
+                "double": 2
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 3,
+                "decrement": 7,
+                "double": 8
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 4,
+                "decrement": 3,
+                "double": 9
+              },
+              "double": {
+                "identity": 4,
+                "increment": 7,
+                "decrement": 3,
+                "double": 6
+              }
+            }
+          },
+          "output_128": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 3,
+                "decrement": 3,
+                "double": 2
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 7,
+                "decrement": 0,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 3,
+                "decrement": 5,
+                "double": 8
+              },
+              "double": {
+                "identity": 6,
+                "increment": 6,
+                "decrement": 4,
+                "double": 4
+              }
+            }
+          },
+          "input_464": {
+            "correct": 63,
+            "total": 80,
+            "accuracy": 0.7875,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 17,
+                "decrement": 0,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 18,
+                "double": 2
+              },
+              "double": {
+                "identity": 0,
+                "increment": 7,
+                "decrement": 5,
+                "double": 8
+              }
+            }
+          },
+          "internal_spike_var_8": {
+            "correct": 21,
+            "total": 80,
+            "accuracy": 0.2625,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 0,
+                "decrement": 3,
+                "double": 12
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 6,
+                "double": 8
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 1,
+                "decrement": 7,
+                "double": 12
+              },
+              "double": {
+                "identity": 1,
+                "increment": 1,
+                "decrement": 9,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_f_8": {
+            "correct": 47,
+            "total": 80,
+            "accuracy": 0.5875,
+            "confusion": {
+              "identity": {
+                "identity": 14,
+                "increment": 0,
+                "decrement": 6,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 10,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 4,
+                "decrement": 13,
+                "double": 2
+              },
+              "double": {
+                "identity": 2,
+                "increment": 1,
+                "decrement": 5,
+                "double": 12
+              }
+            }
+          },
+          "internal_voltage_var_8": {
+            "correct": 33,
+            "total": 80,
+            "accuracy": 0.4125,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 10,
+                "decrement": 1,
+                "double": 4
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 10,
+                "decrement": 0,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 9,
+                "double": 7
+              },
+              "double": {
+                "identity": 0,
+                "increment": 6,
+                "decrement": 5,
+                "double": 9
+              }
+            }
+          },
+          "internal_voltage_f_8": {
+            "correct": 69,
+            "total": 80,
+            "accuracy": 0.8625,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 2,
+                "increment": 0,
+                "decrement": 9,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_var_32": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 5,
+                "decrement": 4,
+                "double": 6
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 9,
+                "decrement": 2,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 6,
+                "decrement": 9,
+                "double": 5
+              },
+              "double": {
+                "identity": 2,
+                "increment": 6,
+                "decrement": 7,
+                "double": 5
+              }
+            }
+          },
+          "internal_spike_f_32": {
+            "correct": 42,
+            "total": 80,
+            "accuracy": 0.525,
+            "confusion": {
+              "identity": {
+                "identity": 14,
+                "increment": 2,
+                "decrement": 4,
+                "double": 0
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 10,
+                "decrement": 7,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 9,
+                "decrement": 10,
+                "double": 1
+              },
+              "double": {
+                "identity": 4,
+                "increment": 4,
+                "decrement": 4,
+                "double": 8
+              }
+            }
+          },
+          "internal_voltage_var_32": {
+            "correct": 26,
+            "total": 80,
+            "accuracy": 0.325,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 10,
+                "decrement": 1,
+                "double": 4
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 10,
+                "decrement": 1,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 5,
+                "decrement": 5,
+                "double": 9
+              },
+              "double": {
+                "identity": 2,
+                "increment": 2,
+                "decrement": 10,
+                "double": 6
+              }
+            }
+          },
+          "internal_voltage_f_32": {
+            "correct": 69,
+            "total": 80,
+            "accuracy": 0.8625,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 9,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_var_64": {
+            "correct": 34,
+            "total": 80,
+            "accuracy": 0.425,
+            "confusion": {
+              "identity": {
+                "identity": 7,
+                "increment": 4,
+                "decrement": 6,
+                "double": 3
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 13,
+                "decrement": 2,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 10,
+                "double": 6
+              },
+              "double": {
+                "identity": 3,
+                "increment": 6,
+                "decrement": 7,
+                "double": 4
+              }
+            }
+          },
+          "internal_spike_f_64": {
+            "correct": 47,
+            "total": 80,
+            "accuracy": 0.5875,
+            "confusion": {
+              "identity": {
+                "identity": 10,
+                "increment": 4,
+                "decrement": 6,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 14,
+                "decrement": 6,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 6,
+                "decrement": 13,
+                "double": 1
+              },
+              "double": {
+                "identity": 4,
+                "increment": 2,
+                "decrement": 4,
+                "double": 10
+              }
+            }
+          },
+          "internal_voltage_var_64": {
+            "correct": 23,
+            "total": 80,
+            "accuracy": 0.2875,
+            "confusion": {
+              "identity": {
+                "identity": 10,
+                "increment": 2,
+                "decrement": 4,
+                "double": 4
+              },
+              "increment": {
+                "identity": 10,
+                "increment": 4,
+                "decrement": 1,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 4,
+                "double": 12
+              },
+              "double": {
+                "identity": 5,
+                "increment": 5,
+                "decrement": 5,
+                "double": 5
+              }
+            }
+          },
+          "internal_voltage_f_64": {
+            "correct": 72,
+            "total": 80,
+            "accuracy": 0.9,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 8,
+                "double": 12
+              }
+            }
+          },
+          "internal_spike_var_128": {
+            "correct": 42,
+            "total": 80,
+            "accuracy": 0.525,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 3,
+                "decrement": 5,
+                "double": 1
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 15,
+                "decrement": 2,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 8,
+                "double": 5
+              },
+              "double": {
+                "identity": 1,
+                "increment": 4,
+                "decrement": 7,
+                "double": 8
+              }
+            }
+          },
+          "internal_spike_f_128": {
+            "correct": 59,
+            "total": 80,
+            "accuracy": 0.7375,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 6,
+                "decrement": 2,
+                "double": 1
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 14,
+                "double": 4
+              },
+              "double": {
+                "identity": 1,
+                "increment": 1,
+                "decrement": 4,
+                "double": 14
+              }
+            }
+          },
+          "internal_voltage_var_128": {
+            "correct": 43,
+            "total": 80,
+            "accuracy": 0.5375,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 0,
+                "decrement": 5,
+                "double": 3
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 13,
+                "decrement": 3,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 0,
+                "decrement": 10,
+                "double": 9
+              },
+              "double": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 7,
+                "double": 8
+              }
+            }
+          },
+          "internal_voltage_f_128": {
+            "correct": 69,
+            "total": 80,
+            "accuracy": 0.8625,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 1,
+                "decrement": 10,
+                "double": 9
+              }
+            }
+          }
+        },
+        "2": {
+          "zero": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "double": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              }
+            }
+          },
+          "smooth_8": {
+            "correct": 25,
+            "total": 80,
+            "accuracy": 0.3125,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 4,
+                "double": 11
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 4,
+                "double": 11
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 5,
+                "decrement": 3,
+                "double": 11
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 0,
+                "double": 18
+              }
+            }
+          },
+          "output_128": {
+            "correct": 26,
+            "total": 80,
+            "accuracy": 0.325,
+            "confusion": {
+              "identity": {
+                "identity": 1,
+                "increment": 2,
+                "decrement": 7,
+                "double": 10
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 0,
+                "decrement": 6,
+                "double": 11
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 5,
+                "decrement": 7,
+                "double": 8
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 0,
+                "double": 18
+              }
+            }
+          },
+          "input_464": {
+            "correct": 67,
+            "total": 80,
+            "accuracy": 0.8375,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 5,
+                "double": 7
+              }
+            }
+          },
+          "internal_spike_var_8": {
+            "correct": 27,
+            "total": 80,
+            "accuracy": 0.3375,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 4,
+                "decrement": 5,
+                "double": 6
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 1,
+                "decrement": 7,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 2,
+                "decrement": 12,
+                "double": 5
+              },
+              "double": {
+                "identity": 1,
+                "increment": 0,
+                "decrement": 10,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_f_8": {
+            "correct": 46,
+            "total": 80,
+            "accuracy": 0.575,
+            "confusion": {
+              "identity": {
+                "identity": 14,
+                "increment": 6,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 12,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 8,
+                "increment": 2,
+                "decrement": 10,
+                "double": 0
+              },
+              "double": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 6,
+                "double": 10
+              }
+            }
+          },
+          "internal_voltage_var_8": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 7,
+                "increment": 9,
+                "decrement": 3,
+                "double": 1
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 5,
+                "decrement": 6,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 14,
+                "double": 2
+              },
+              "double": {
+                "identity": 0,
+                "increment": 6,
+                "decrement": 9,
+                "double": 5
+              }
+            }
+          },
+          "internal_voltage_f_8": {
+            "correct": 69,
+            "total": 80,
+            "accuracy": 0.8625,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 3,
+                "decrement": 8,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_var_32": {
+            "correct": 27,
+            "total": 80,
+            "accuracy": 0.3375,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 4,
+                "decrement": 4,
+                "double": 7
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 5,
+                "decrement": 3,
+                "double": 6
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 8,
+                "double": 5
+              },
+              "double": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 7,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_f_32": {
+            "correct": 49,
+            "total": 80,
+            "accuracy": 0.6125,
+            "confusion": {
+              "identity": {
+                "identity": 14,
+                "increment": 3,
+                "decrement": 3,
+                "double": 0
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 11,
+                "decrement": 4,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 6,
+                "increment": 1,
+                "decrement": 10,
+                "double": 3
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 4,
+                "double": 14
+              }
+            }
+          },
+          "internal_voltage_var_32": {
+            "correct": 29,
+            "total": 80,
+            "accuracy": 0.3625,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 5,
+                "decrement": 5,
+                "double": 1
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 4,
+                "decrement": 7,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 2,
+                "decrement": 8,
+                "double": 5
+              },
+              "double": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 8,
+                "double": 8
+              }
+            }
+          },
+          "internal_voltage_f_32": {
+            "correct": 68,
+            "total": 80,
+            "accuracy": 0.85,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 1,
+                "increment": 4,
+                "decrement": 7,
+                "double": 8
+              }
+            }
+          },
+          "internal_spike_var_64": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 8,
+                "increment": 4,
+                "decrement": 5,
+                "double": 3
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 9,
+                "decrement": 5,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 1,
+                "decrement": 6,
+                "double": 11
+              },
+              "double": {
+                "identity": 2,
+                "increment": 2,
+                "decrement": 8,
+                "double": 8
+              }
+            }
+          },
+          "internal_spike_f_64": {
+            "correct": 39,
+            "total": 80,
+            "accuracy": 0.4875,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 7,
+                "decrement": 4,
+                "double": 0
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 10,
+                "decrement": 4,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 4,
+                "decrement": 10,
+                "double": 2
+              },
+              "double": {
+                "identity": 0,
+                "increment": 7,
+                "decrement": 3,
+                "double": 10
+              }
+            }
+          },
+          "internal_voltage_var_64": {
+            "correct": 38,
+            "total": 80,
+            "accuracy": 0.475,
+            "confusion": {
+              "identity": {
+                "identity": 10,
+                "increment": 4,
+                "decrement": 3,
+                "double": 3
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 8,
+                "decrement": 3,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 1,
+                "decrement": 9,
+                "double": 8
+              },
+              "double": {
+                "identity": 1,
+                "increment": 4,
+                "decrement": 4,
+                "double": 11
+              }
+            }
+          },
+          "internal_voltage_f_64": {
+            "correct": 77,
+            "total": 80,
+            "accuracy": 0.9625,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 1,
+                "increment": 1,
+                "decrement": 1,
+                "double": 17
+              }
+            }
+          },
+          "internal_spike_var_128": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 10,
+                "increment": 5,
+                "decrement": 2,
+                "double": 3
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 10,
+                "decrement": 0,
+                "double": 9
+              },
+              "decrement": {
+                "identity": 6,
+                "increment": 2,
+                "decrement": 5,
+                "double": 7
+              },
+              "double": {
+                "identity": 4,
+                "increment": 5,
+                "decrement": 5,
+                "double": 6
+              }
+            }
+          },
+          "internal_spike_f_128": {
+            "correct": 38,
+            "total": 80,
+            "accuracy": 0.475,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 8,
+                "decrement": 1,
+                "double": 0
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 13,
+                "decrement": 2,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 5,
+                "decrement": 9,
+                "double": 1
+              },
+              "double": {
+                "identity": 2,
+                "increment": 6,
+                "decrement": 7,
+                "double": 5
+              }
+            }
+          },
+          "internal_voltage_var_128": {
+            "correct": 43,
+            "total": 80,
+            "accuracy": 0.5375,
+            "confusion": {
+              "identity": {
+                "identity": 10,
+                "increment": 3,
+                "decrement": 3,
+                "double": 4
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 16,
+                "decrement": 1,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 10,
+                "double": 4
+              },
+              "double": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 9,
+                "double": 7
+              }
+            }
+          },
+          "internal_voltage_f_128": {
+            "correct": 80,
+            "total": 80,
+            "accuracy": 1.0,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 0,
+                "double": 20
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1702,
+      "activity_stats": {
+        "0": {
+          "active_input_neurons": 133,
+          "active_output_neurons": 8,
+          "active_internal_neurons": 222,
+          "varying_internal_spike_neurons": 222,
+          "varying_internal_voltage_neurons": 1646
+        },
+        "1": {
+          "active_input_neurons": 141,
+          "active_output_neurons": 8,
+          "active_internal_neurons": 265,
+          "varying_internal_spike_neurons": 265,
+          "varying_internal_voltage_neurons": 1829
+        },
+        "2": {
+          "active_input_neurons": 141,
+          "active_output_neurons": 7,
+          "active_internal_neurons": 279,
+          "varying_internal_spike_neurons": 279,
+          "varying_internal_voltage_neurons": 1903
+        }
+      },
+      "positions": {
+        "0": {
+          "zero": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "double": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              }
+            }
+          },
+          "smooth_8": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 19,
+                "increment": 0,
+                "decrement": 1,
+                "double": 0
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 15,
+                "increment": 0,
+                "decrement": 3,
+                "double": 2
+              },
+              "double": {
+                "identity": 2,
+                "increment": 1,
+                "decrement": 10,
+                "double": 7
+              }
+            }
+          },
+          "output_128": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 10,
+                "increment": 0,
+                "decrement": 6,
+                "double": 4
+              },
+              "increment": {
+                "identity": 17,
+                "increment": 2,
+                "decrement": 0,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 12,
+                "increment": 1,
+                "decrement": 5,
+                "double": 2
+              },
+              "double": {
+                "identity": 1,
+                "increment": 2,
+                "decrement": 14,
+                "double": 3
+              }
+            }
+          },
+          "input_464": {
+            "correct": 65,
+            "total": 80,
+            "accuracy": 0.8125,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 17,
+                "decrement": 0,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 10,
+                "decrement": 2,
+                "double": 8
+              }
+            }
+          },
+          "internal_spike_var_8": {
+            "correct": 19,
+            "total": 80,
+            "accuracy": 0.2375,
+            "confusion": {
+              "identity": {
+                "identity": 6,
+                "increment": 4,
+                "decrement": 5,
+                "double": 5
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 4,
+                "decrement": 8,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 7,
+                "double": 8
+              },
+              "double": {
+                "identity": 0,
+                "increment": 6,
+                "decrement": 12,
+                "double": 2
+              }
+            }
+          },
+          "internal_spike_f_8": {
+            "correct": 34,
+            "total": 80,
+            "accuracy": 0.425,
+            "confusion": {
+              "identity": {
+                "identity": 16,
+                "increment": 4,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 9,
+                "decrement": 5,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 8,
+                "increment": 6,
+                "decrement": 6,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 14,
+                "decrement": 3,
+                "double": 3
+              }
+            }
+          },
+          "internal_voltage_var_8": {
+            "correct": 35,
+            "total": 80,
+            "accuracy": 0.4375,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 7,
+                "decrement": 3,
+                "double": 5
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 7,
+                "decrement": 3,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 0,
+                "decrement": 16,
+                "double": 2
+              },
+              "double": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 8,
+                "double": 7
+              }
+            }
+          },
+          "internal_voltage_f_8": {
+            "correct": 73,
+            "total": 80,
+            "accuracy": 0.9125,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 6,
+                "decrement": 1,
+                "double": 13
+              }
+            }
+          },
+          "internal_spike_var_32": {
+            "correct": 29,
+            "total": 80,
+            "accuracy": 0.3625,
+            "confusion": {
+              "identity": {
+                "identity": 1,
+                "increment": 7,
+                "decrement": 9,
+                "double": 3
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 6,
+                "decrement": 7,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 1,
+                "decrement": 13,
+                "double": 3
+              },
+              "double": {
+                "identity": 2,
+                "increment": 4,
+                "decrement": 5,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_f_32": {
+            "correct": 47,
+            "total": 80,
+            "accuracy": 0.5875,
+            "confusion": {
+              "identity": {
+                "identity": 17,
+                "increment": 3,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 9,
+                "decrement": 1,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 6,
+                "increment": 3,
+                "decrement": 11,
+                "double": 0
+              },
+              "double": {
+                "identity": 5,
+                "increment": 3,
+                "decrement": 2,
+                "double": 10
+              }
+            }
+          },
+          "internal_voltage_var_32": {
+            "correct": 30,
+            "total": 80,
+            "accuracy": 0.375,
+            "confusion": {
+              "identity": {
+                "identity": 7,
+                "increment": 7,
+                "decrement": 2,
+                "double": 4
+              },
+              "increment": {
+                "identity": 7,
+                "increment": 7,
+                "decrement": 2,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 4,
+                "decrement": 12,
+                "double": 2
+              },
+              "double": {
+                "identity": 4,
+                "increment": 2,
+                "decrement": 10,
+                "double": 4
+              }
+            }
+          },
+          "internal_voltage_f_32": {
+            "correct": 74,
+            "total": 80,
+            "accuracy": 0.925,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 2,
+                "double": 14
+              }
+            }
+          },
+          "internal_spike_var_64": {
+            "correct": 29,
+            "total": 80,
+            "accuracy": 0.3625,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 6,
+                "decrement": 5,
+                "double": 6
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 7,
+                "decrement": 6,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 4,
+                "decrement": 10,
+                "double": 3
+              },
+              "double": {
+                "identity": 4,
+                "increment": 2,
+                "decrement": 5,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_f_64": {
+            "correct": 47,
+            "total": 80,
+            "accuracy": 0.5875,
+            "confusion": {
+              "identity": {
+                "identity": 17,
+                "increment": 3,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 9,
+                "decrement": 6,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 6,
+                "decrement": 10,
+                "double": 0
+              },
+              "double": {
+                "identity": 5,
+                "increment": 1,
+                "decrement": 3,
+                "double": 11
+              }
+            }
+          },
+          "internal_voltage_var_64": {
+            "correct": 34,
+            "total": 80,
+            "accuracy": 0.425,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 9,
+                "decrement": 0,
+                "double": 2
+              },
+              "increment": {
+                "identity": 7,
+                "increment": 12,
+                "decrement": 0,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 6,
+                "decrement": 10,
+                "double": 2
+              },
+              "double": {
+                "identity": 5,
+                "increment": 5,
+                "decrement": 7,
+                "double": 3
+              }
+            }
+          },
+          "internal_voltage_f_64": {
+            "correct": 65,
+            "total": 80,
+            "accuracy": 0.8125,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 9,
+                "decrement": 0,
+                "double": 6
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 18,
+                "double": 2
+              },
+              "double": {
+                "identity": 0,
+                "increment": 1,
+                "decrement": 1,
+                "double": 18
+              }
+            }
+          },
+          "internal_spike_var_128": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 3,
+                "decrement": 5,
+                "double": 0
+              },
+              "increment": {
+                "identity": 11,
+                "increment": 3,
+                "decrement": 4,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 5,
+                "decrement": 10,
+                "double": 2
+              },
+              "double": {
+                "identity": 6,
+                "increment": 7,
+                "decrement": 4,
+                "double": 3
+              }
+            }
+          },
+          "internal_spike_f_128": {
+            "correct": 54,
+            "total": 80,
+            "accuracy": 0.675,
+            "confusion": {
+              "identity": {
+                "identity": 18,
+                "increment": 2,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 7,
+                "increment": 10,
+                "decrement": 3,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 4,
+                "decrement": 13,
+                "double": 0
+              },
+              "double": {
+                "identity": 1,
+                "increment": 6,
+                "decrement": 0,
+                "double": 13
+              }
+            }
+          },
+          "internal_voltage_var_128": {
+            "correct": 50,
+            "total": 80,
+            "accuracy": 0.625,
+            "confusion": {
+              "identity": {
+                "identity": 16,
+                "increment": 2,
+                "decrement": 2,
+                "double": 0
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 15,
+                "decrement": 0,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 0,
+                "decrement": 15,
+                "double": 1
+              },
+              "double": {
+                "identity": 4,
+                "increment": 8,
+                "decrement": 4,
+                "double": 4
+              }
+            }
+          },
+          "internal_voltage_f_128": {
+            "correct": 65,
+            "total": 80,
+            "accuracy": 0.8125,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 10,
+                "increment": 10,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 3,
+                "decrement": 2,
+                "double": 15
+              }
+            }
+          }
+        },
+        "1": {
+          "zero": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "double": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              }
+            }
+          },
+          "smooth_8": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 2,
+                "decrement": 2,
+                "double": 3
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 5,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 10,
+                "increment": 0,
+                "decrement": 3,
+                "double": 7
+              },
+              "double": {
+                "identity": 9,
+                "increment": 7,
+                "decrement": 0,
+                "double": 4
+              }
+            }
+          },
+          "output_128": {
+            "correct": 27,
+            "total": 80,
+            "accuracy": 0.3375,
+            "confusion": {
+              "identity": {
+                "identity": 17,
+                "increment": 0,
+                "decrement": 3,
+                "double": 0
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 4,
+                "decrement": 1,
+                "double": 6
+              },
+              "decrement": {
+                "identity": 11,
+                "increment": 1,
+                "decrement": 5,
+                "double": 3
+              },
+              "double": {
+                "identity": 10,
+                "increment": 9,
+                "decrement": 0,
+                "double": 1
+              }
+            }
+          },
+          "input_464": {
+            "correct": 59,
+            "total": 80,
+            "accuracy": 0.7375,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 7,
+                "decrement": 0,
+                "double": 13
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 17,
+                "double": 3
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 3,
+                "double": 15
+              }
+            }
+          },
+          "internal_spike_var_8": {
+            "correct": 23,
+            "total": 80,
+            "accuracy": 0.2875,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 2,
+                "decrement": 5,
+                "double": 8
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 1,
+                "decrement": 10,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 7,
+                "decrement": 8,
+                "double": 5
+              },
+              "double": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 7,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_f_8": {
+            "correct": 46,
+            "total": 80,
+            "accuracy": 0.575,
+            "confusion": {
+              "identity": {
+                "identity": 17,
+                "increment": 0,
+                "decrement": 3,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 13,
+                "decrement": 6,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 9,
+                "decrement": 10,
+                "double": 1
+              },
+              "double": {
+                "identity": 0,
+                "increment": 10,
+                "decrement": 4,
+                "double": 6
+              }
+            }
+          },
+          "internal_voltage_var_8": {
+            "correct": 34,
+            "total": 80,
+            "accuracy": 0.425,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 3,
+                "decrement": 4,
+                "double": 2
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 3,
+                "decrement": 2,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 14,
+                "double": 6
+              },
+              "double": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 10,
+                "double": 6
+              }
+            }
+          },
+          "internal_voltage_f_8": {
+            "correct": 78,
+            "total": 80,
+            "accuracy": 0.975,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 2,
+                "double": 18
+              }
+            }
+          },
+          "internal_spike_var_32": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 2,
+                "decrement": 7,
+                "double": 6
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 10,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 8,
+                "decrement": 6,
+                "double": 5
+              },
+              "double": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 8,
+                "double": 7
+              }
+            }
+          },
+          "internal_spike_f_32": {
+            "correct": 67,
+            "total": 80,
+            "accuracy": 0.8375,
+            "confusion": {
+              "identity": {
+                "identity": 18,
+                "increment": 0,
+                "decrement": 2,
+                "double": 0
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 18,
+                "decrement": 1,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 5,
+                "double": 11
+              }
+            }
+          },
+          "internal_voltage_var_32": {
+            "correct": 30,
+            "total": 80,
+            "accuracy": 0.375,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 2,
+                "decrement": 2,
+                "double": 5
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 4,
+                "double": 9
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 8,
+                "double": 10
+              },
+              "double": {
+                "identity": 5,
+                "increment": 2,
+                "decrement": 7,
+                "double": 6
+              }
+            }
+          },
+          "internal_voltage_f_32": {
+            "correct": 78,
+            "total": 80,
+            "accuracy": 0.975,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 2,
+                "double": 18
+              }
+            }
+          },
+          "internal_spike_var_64": {
+            "correct": 22,
+            "total": 80,
+            "accuracy": 0.275,
+            "confusion": {
+              "identity": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 6,
+                "double": 9
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 4,
+                "decrement": 8,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 6,
+                "double": 7
+              },
+              "double": {
+                "identity": 5,
+                "increment": 3,
+                "decrement": 4,
+                "double": 8
+              }
+            }
+          },
+          "internal_spike_f_64": {
+            "correct": 50,
+            "total": 80,
+            "accuracy": 0.625,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 5,
+                "decrement": 4,
+                "double": 0
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 17,
+                "decrement": 2,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 4,
+                "decrement": 13,
+                "double": 1
+              },
+              "double": {
+                "identity": 0,
+                "increment": 5,
+                "decrement": 6,
+                "double": 9
+              }
+            }
+          },
+          "internal_voltage_var_64": {
+            "correct": 30,
+            "total": 80,
+            "accuracy": 0.375,
+            "confusion": {
+              "identity": {
+                "identity": 8,
+                "increment": 5,
+                "decrement": 3,
+                "double": 4
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 8,
+                "decrement": 6,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 8,
+                "double": 8
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 6,
+                "double": 6
+              }
+            }
+          },
+          "internal_voltage_f_64": {
+            "correct": 78,
+            "total": 80,
+            "accuracy": 0.975,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 2,
+                "double": 18
+              }
+            }
+          },
+          "internal_spike_var_128": {
+            "correct": 35,
+            "total": 80,
+            "accuracy": 0.4375,
+            "confusion": {
+              "identity": {
+                "identity": 7,
+                "increment": 4,
+                "decrement": 7,
+                "double": 2
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 14,
+                "decrement": 3,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 10,
+                "double": 6
+              },
+              "double": {
+                "identity": 0,
+                "increment": 9,
+                "decrement": 7,
+                "double": 4
+              }
+            }
+          },
+          "internal_spike_f_128": {
+            "correct": 44,
+            "total": 80,
+            "accuracy": 0.55,
+            "confusion": {
+              "identity": {
+                "identity": 10,
+                "increment": 1,
+                "decrement": 9,
+                "double": 0
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 12,
+                "decrement": 5,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 13,
+                "double": 1
+              },
+              "double": {
+                "identity": 0,
+                "increment": 5,
+                "decrement": 6,
+                "double": 9
+              }
+            }
+          },
+          "internal_voltage_var_128": {
+            "correct": 46,
+            "total": 80,
+            "accuracy": 0.575,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 1,
+                "decrement": 3,
+                "double": 4
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 18,
+                "decrement": 0,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 1,
+                "decrement": 11,
+                "double": 8
+              },
+              "double": {
+                "identity": 1,
+                "increment": 6,
+                "decrement": 8,
+                "double": 5
+              }
+            }
+          },
+          "internal_voltage_f_128": {
+            "correct": 78,
+            "total": 80,
+            "accuracy": 0.975,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 2,
+                "double": 18
+              }
+            }
+          }
+        },
+        "2": {
+          "zero": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "double": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              }
+            }
+          },
+          "smooth_8": {
+            "correct": 33,
+            "total": 80,
+            "accuracy": 0.4125,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 8,
+                "decrement": 8,
+                "double": 1
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 9,
+                "decrement": 7,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 7,
+                "decrement": 7,
+                "double": 2
+              },
+              "double": {
+                "identity": 0,
+                "increment": 5,
+                "decrement": 1,
+                "double": 14
+              }
+            }
+          },
+          "output_128": {
+            "correct": 23,
+            "total": 80,
+            "accuracy": 0.2875,
+            "confusion": {
+              "identity": {
+                "identity": 2,
+                "increment": 8,
+                "decrement": 8,
+                "double": 2
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 10,
+                "decrement": 8,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 7,
+                "decrement": 7,
+                "double": 2
+              },
+              "double": {
+                "identity": 0,
+                "increment": 14,
+                "decrement": 2,
+                "double": 4
+              }
+            }
+          },
+          "input_464": {
+            "correct": 67,
+            "total": 80,
+            "accuracy": 0.8375,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 5,
+                "double": 7
+              }
+            }
+          },
+          "internal_spike_var_8": {
+            "correct": 18,
+            "total": 80,
+            "accuracy": 0.225,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 9,
+                "decrement": 2,
+                "double": 6
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 5,
+                "decrement": 6,
+                "double": 6
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 8,
+                "decrement": 5,
+                "double": 4
+              },
+              "double": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 9,
+                "double": 5
+              }
+            }
+          },
+          "internal_spike_f_8": {
+            "correct": 41,
+            "total": 80,
+            "accuracy": 0.5125,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 12,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 3,
+                "decrement": 9,
+                "double": 4
+              },
+              "double": {
+                "identity": 1,
+                "increment": 5,
+                "decrement": 3,
+                "double": 11
+              }
+            }
+          },
+          "internal_voltage_var_8": {
+            "correct": 35,
+            "total": 80,
+            "accuracy": 0.4375,
+            "confusion": {
+              "identity": {
+                "identity": 4,
+                "increment": 9,
+                "decrement": 5,
+                "double": 2
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 7,
+                "decrement": 3,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 12,
+                "double": 8
+              },
+              "double": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 4,
+                "double": 12
+              }
+            }
+          },
+          "internal_voltage_f_8": {
+            "correct": 75,
+            "total": 80,
+            "accuracy": 0.9375,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 1,
+                "double": 15
+              }
+            }
+          },
+          "internal_spike_var_32": {
+            "correct": 27,
+            "total": 80,
+            "accuracy": 0.3375,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 6,
+                "decrement": 4,
+                "double": 7
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 5,
+                "decrement": 3,
+                "double": 9
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 4,
+                "decrement": 13,
+                "double": 1
+              },
+              "double": {
+                "identity": 1,
+                "increment": 2,
+                "decrement": 11,
+                "double": 6
+              }
+            }
+          },
+          "internal_spike_f_32": {
+            "correct": 47,
+            "total": 80,
+            "accuracy": 0.5875,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 7,
+                "decrement": 2,
+                "double": 0
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 17,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 4,
+                "decrement": 9,
+                "double": 4
+              },
+              "double": {
+                "identity": 1,
+                "increment": 9,
+                "decrement": 0,
+                "double": 10
+              }
+            }
+          },
+          "internal_voltage_var_32": {
+            "correct": 37,
+            "total": 80,
+            "accuracy": 0.4625,
+            "confusion": {
+              "identity": {
+                "identity": 8,
+                "increment": 6,
+                "decrement": 5,
+                "double": 1
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 9,
+                "decrement": 6,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 2,
+                "decrement": 13,
+                "double": 4
+              },
+              "double": {
+                "identity": 2,
+                "increment": 7,
+                "decrement": 4,
+                "double": 7
+              }
+            }
+          },
+          "internal_voltage_f_32": {
+            "correct": 68,
+            "total": 80,
+            "accuracy": 0.85,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 11,
+                "decrement": 1,
+                "double": 8
+              }
+            }
+          },
+          "internal_spike_var_64": {
+            "correct": 27,
+            "total": 80,
+            "accuracy": 0.3375,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 7,
+                "decrement": 3,
+                "double": 7
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 9,
+                "decrement": 1,
+                "double": 6
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 4,
+                "decrement": 8,
+                "double": 7
+              },
+              "double": {
+                "identity": 2,
+                "increment": 4,
+                "decrement": 7,
+                "double": 7
+              }
+            }
+          },
+          "internal_spike_f_64": {
+            "correct": 49,
+            "total": 80,
+            "accuracy": 0.6125,
+            "confusion": {
+              "identity": {
+                "identity": 15,
+                "increment": 5,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 7,
+                "increment": 11,
+                "decrement": 1,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 15,
+                "double": 3
+              },
+              "double": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 6,
+                "double": 8
+              }
+            }
+          },
+          "internal_voltage_var_64": {
+            "correct": 39,
+            "total": 80,
+            "accuracy": 0.4875,
+            "confusion": {
+              "identity": {
+                "identity": 10,
+                "increment": 8,
+                "decrement": 0,
+                "double": 2
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 11,
+                "decrement": 3,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 10,
+                "double": 4
+              },
+              "double": {
+                "identity": 5,
+                "increment": 4,
+                "decrement": 3,
+                "double": 8
+              }
+            }
+          },
+          "internal_voltage_f_64": {
+            "correct": 68,
+            "total": 80,
+            "accuracy": 0.85,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 11,
+                "decrement": 1,
+                "double": 8
+              }
+            }
+          },
+          "internal_spike_var_128": {
+            "correct": 32,
+            "total": 80,
+            "accuracy": 0.4,
+            "confusion": {
+              "identity": {
+                "identity": 7,
+                "increment": 6,
+                "decrement": 2,
+                "double": 5
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 10,
+                "decrement": 2,
+                "double": 6
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 3,
+                "decrement": 10,
+                "double": 3
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 7,
+                "double": 5
+              }
+            }
+          },
+          "internal_spike_f_128": {
+            "correct": 45,
+            "total": 80,
+            "accuracy": 0.5625,
+            "confusion": {
+              "identity": {
+                "identity": 8,
+                "increment": 6,
+                "decrement": 4,
+                "double": 2
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 13,
+                "decrement": 3,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 5,
+                "decrement": 10,
+                "double": 5
+              },
+              "double": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 1,
+                "double": 14
+              }
+            }
+          },
+          "internal_voltage_var_128": {
+            "correct": 47,
+            "total": 80,
+            "accuracy": 0.5875,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 0,
+                "decrement": 5,
+                "double": 2
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 16,
+                "decrement": 0,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 0,
+                "decrement": 11,
+                "double": 6
+              },
+              "double": {
+                "identity": 0,
+                "increment": 7,
+                "decrement": 6,
+                "double": 7
+              }
+            }
+          },
+          "internal_voltage_f_128": {
+            "correct": 72,
+            "total": 80,
+            "accuracy": 0.9,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 6,
+                "decrement": 2,
+                "double": 12
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1703,
+      "activity_stats": {
+        "0": {
+          "active_input_neurons": 133,
+          "active_output_neurons": 9,
+          "active_internal_neurons": 218,
+          "varying_internal_spike_neurons": 218,
+          "varying_internal_voltage_neurons": 1601
+        },
+        "1": {
+          "active_input_neurons": 141,
+          "active_output_neurons": 9,
+          "active_internal_neurons": 264,
+          "varying_internal_spike_neurons": 264,
+          "varying_internal_voltage_neurons": 1781
+        },
+        "2": {
+          "active_input_neurons": 141,
+          "active_output_neurons": 7,
+          "active_internal_neurons": 283,
+          "varying_internal_spike_neurons": 283,
+          "varying_internal_voltage_neurons": 1806
+        }
+      },
+      "positions": {
+        "0": {
+          "zero": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "double": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              }
+            }
+          },
+          "smooth_8": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 10,
+                "decrement": 0,
+                "double": 5
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 16,
+                "decrement": 0,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 8,
+                "decrement": 3,
+                "double": 5
+              },
+              "double": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 6,
+                "double": 7
+              }
+            }
+          },
+          "output_128": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 10,
+                "decrement": 0,
+                "double": 5
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 16,
+                "decrement": 0,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 7,
+                "decrement": 3,
+                "double": 5
+              },
+              "double": {
+                "identity": 2,
+                "increment": 6,
+                "decrement": 5,
+                "double": 7
+              }
+            }
+          },
+          "input_464": {
+            "correct": 63,
+            "total": 80,
+            "accuracy": 0.7875,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 19,
+                "decrement": 0,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 16,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 11,
+                "decrement": 1,
+                "double": 8
+              }
+            }
+          },
+          "internal_spike_var_8": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 2,
+                "increment": 4,
+                "decrement": 9,
+                "double": 5
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 2,
+                "decrement": 9,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 1,
+                "decrement": 9,
+                "double": 9
+              },
+              "double": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 9,
+                "double": 7
+              }
+            }
+          },
+          "internal_spike_f_8": {
+            "correct": 38,
+            "total": 80,
+            "accuracy": 0.475,
+            "confusion": {
+              "identity": {
+                "identity": 7,
+                "increment": 13,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 14,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 10,
+                "decrement": 9,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 8,
+                "double": 8
+              }
+            }
+          },
+          "internal_voltage_var_8": {
+            "correct": 37,
+            "total": 80,
+            "accuracy": 0.4625,
+            "confusion": {
+              "identity": {
+                "identity": 7,
+                "increment": 10,
+                "decrement": 2,
+                "double": 1
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 13,
+                "decrement": 0,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 1,
+                "decrement": 15,
+                "double": 3
+              },
+              "double": {
+                "identity": 5,
+                "increment": 3,
+                "decrement": 10,
+                "double": 2
+              }
+            }
+          },
+          "internal_voltage_f_8": {
+            "correct": 67,
+            "total": 80,
+            "accuracy": 0.8375,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 19,
+                "decrement": 0,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 7,
+                "decrement": 5,
+                "double": 8
+              }
+            }
+          },
+          "internal_spike_var_32": {
+            "correct": 21,
+            "total": 80,
+            "accuracy": 0.2625,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 8,
+                "decrement": 8,
+                "double": 1
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 7,
+                "decrement": 5,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 7,
+                "double": 9
+              },
+              "double": {
+                "identity": 3,
+                "increment": 4,
+                "decrement": 9,
+                "double": 4
+              }
+            }
+          },
+          "internal_spike_f_32": {
+            "correct": 51,
+            "total": 80,
+            "accuracy": 0.6375,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 7,
+                "decrement": 2,
+                "double": 0
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 13,
+                "decrement": 1,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 18,
+                "double": 2
+              },
+              "double": {
+                "identity": 2,
+                "increment": 3,
+                "decrement": 6,
+                "double": 9
+              }
+            }
+          },
+          "internal_voltage_var_32": {
+            "correct": 34,
+            "total": 80,
+            "accuracy": 0.425,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 5,
+                "decrement": 1,
+                "double": 5
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 10,
+                "decrement": 1,
+                "double": 6
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 10,
+                "double": 5
+              },
+              "double": {
+                "identity": 3,
+                "increment": 5,
+                "decrement": 7,
+                "double": 5
+              }
+            }
+          },
+          "internal_voltage_f_32": {
+            "correct": 71,
+            "total": 80,
+            "accuracy": 0.8875,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 19,
+                "decrement": 0,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 6,
+                "double": 12
+              }
+            }
+          },
+          "internal_spike_var_64": {
+            "correct": 23,
+            "total": 80,
+            "accuracy": 0.2875,
+            "confusion": {
+              "identity": {
+                "identity": 6,
+                "increment": 6,
+                "decrement": 4,
+                "double": 4
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 5,
+                "decrement": 1,
+                "double": 8
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 2,
+                "decrement": 6,
+                "double": 10
+              },
+              "double": {
+                "identity": 3,
+                "increment": 4,
+                "decrement": 7,
+                "double": 6
+              }
+            }
+          },
+          "internal_spike_f_64": {
+            "correct": 45,
+            "total": 80,
+            "accuracy": 0.5625,
+            "confusion": {
+              "identity": {
+                "identity": 10,
+                "increment": 10,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 11,
+                "decrement": 1,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 1,
+                "decrement": 12,
+                "double": 4
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 6,
+                "double": 12
+              }
+            }
+          },
+          "internal_voltage_var_64": {
+            "correct": 39,
+            "total": 80,
+            "accuracy": 0.4875,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 3,
+                "decrement": 1,
+                "double": 3
+              },
+              "increment": {
+                "identity": 7,
+                "increment": 10,
+                "decrement": 0,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 6,
+                "decrement": 8,
+                "double": 6
+              },
+              "double": {
+                "identity": 1,
+                "increment": 6,
+                "decrement": 5,
+                "double": 8
+              }
+            }
+          },
+          "internal_voltage_f_64": {
+            "correct": 67,
+            "total": 80,
+            "accuracy": 0.8375,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 16,
+                "decrement": 0,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 19,
+                "double": 1
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 6,
+                "double": 12
+              }
+            }
+          },
+          "internal_spike_var_128": {
+            "correct": 37,
+            "total": 80,
+            "accuracy": 0.4625,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 7,
+                "decrement": 3,
+                "double": 1
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 15,
+                "decrement": 0,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 6,
+                "decrement": 8,
+                "double": 4
+              },
+              "double": {
+                "identity": 2,
+                "increment": 12,
+                "decrement": 1,
+                "double": 5
+              }
+            }
+          },
+          "internal_spike_f_128": {
+            "correct": 47,
+            "total": 80,
+            "accuracy": 0.5875,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 5,
+                "decrement": 0,
+                "double": 2
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 10,
+                "decrement": 1,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 1,
+                "decrement": 14,
+                "double": 0
+              },
+              "double": {
+                "identity": 2,
+                "increment": 4,
+                "decrement": 4,
+                "double": 10
+              }
+            }
+          },
+          "internal_voltage_var_128": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 14,
+                "increment": 5,
+                "decrement": 1,
+                "double": 0
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 14,
+                "decrement": 0,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 6,
+                "decrement": 2,
+                "double": 8
+              },
+              "double": {
+                "identity": 3,
+                "increment": 6,
+                "decrement": 1,
+                "double": 10
+              }
+            }
+          },
+          "internal_voltage_f_128": {
+            "correct": 73,
+            "total": 80,
+            "accuracy": 0.9125,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 1,
+                "decrement": 6,
+                "double": 13
+              }
+            }
+          }
+        },
+        "1": {
+          "zero": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "double": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              }
+            }
+          },
+          "smooth_8": {
+            "correct": 27,
+            "total": 80,
+            "accuracy": 0.3375,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 1,
+                "decrement": 1,
+                "double": 6
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 6,
+                "decrement": 10,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 1,
+                "double": 14
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 4,
+                "double": 8
+              }
+            }
+          },
+          "output_128": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 1,
+                "decrement": 1,
+                "double": 5
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 6,
+                "decrement": 10,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 1,
+                "double": 14
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 4,
+                "double": 8
+              }
+            }
+          },
+          "input_464": {
+            "correct": 67,
+            "total": 80,
+            "accuracy": 0.8375,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 18,
+                "decrement": 0,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 9,
+                "decrement": 2,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_var_8": {
+            "correct": 25,
+            "total": 80,
+            "accuracy": 0.3125,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 5,
+                "decrement": 10,
+                "double": 2
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 7,
+                "decrement": 8,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 9,
+                "double": 5
+              },
+              "double": {
+                "identity": 4,
+                "increment": 3,
+                "decrement": 7,
+                "double": 6
+              }
+            }
+          },
+          "internal_spike_f_8": {
+            "correct": 49,
+            "total": 80,
+            "accuracy": 0.6125,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 7,
+                "decrement": 8,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 10,
+                "double": 6
+              },
+              "double": {
+                "identity": 0,
+                "increment": 3,
+                "decrement": 5,
+                "double": 12
+              }
+            }
+          },
+          "internal_voltage_var_8": {
+            "correct": 38,
+            "total": 80,
+            "accuracy": 0.475,
+            "confusion": {
+              "identity": {
+                "identity": 6,
+                "increment": 12,
+                "decrement": 2,
+                "double": 0
+              },
+              "increment": {
+                "identity": 7,
+                "increment": 11,
+                "decrement": 2,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 18,
+                "double": 2
+              },
+              "double": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 11,
+                "double": 3
+              }
+            }
+          },
+          "internal_voltage_f_8": {
+            "correct": 75,
+            "total": 80,
+            "accuracy": 0.9375,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 5,
+                "double": 15
+              }
+            }
+          },
+          "internal_spike_var_32": {
+            "correct": 15,
+            "total": 80,
+            "accuracy": 0.1875,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 6,
+                "decrement": 8,
+                "double": 3
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 11,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 0,
+                "decrement": 2,
+                "double": 13
+              },
+              "double": {
+                "identity": 2,
+                "increment": 1,
+                "decrement": 10,
+                "double": 7
+              }
+            }
+          },
+          "internal_spike_f_32": {
+            "correct": 51,
+            "total": 80,
+            "accuracy": 0.6375,
+            "confusion": {
+              "identity": {
+                "identity": 14,
+                "increment": 3,
+                "decrement": 3,
+                "double": 0
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 12,
+                "decrement": 4,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 13,
+                "double": 3
+              },
+              "double": {
+                "identity": 0,
+                "increment": 5,
+                "decrement": 3,
+                "double": 12
+              }
+            }
+          },
+          "internal_voltage_var_32": {
+            "correct": 34,
+            "total": 80,
+            "accuracy": 0.425,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 8,
+                "decrement": 0,
+                "double": 3
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 12,
+                "decrement": 2,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 8,
+                "double": 8
+              },
+              "double": {
+                "identity": 1,
+                "increment": 6,
+                "decrement": 8,
+                "double": 5
+              }
+            }
+          },
+          "internal_voltage_f_32": {
+            "correct": 77,
+            "total": 80,
+            "accuracy": 0.9625,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 3,
+                "double": 17
+              }
+            }
+          },
+          "internal_spike_var_64": {
+            "correct": 33,
+            "total": 80,
+            "accuracy": 0.4125,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 2,
+                "decrement": 5,
+                "double": 2
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 10,
+                "decrement": 3,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 0,
+                "decrement": 7,
+                "double": 8
+              },
+              "double": {
+                "identity": 4,
+                "increment": 4,
+                "decrement": 7,
+                "double": 5
+              }
+            }
+          },
+          "internal_spike_f_64": {
+            "correct": 48,
+            "total": 80,
+            "accuracy": 0.6,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 2,
+                "decrement": 6,
+                "double": 0
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 12,
+                "decrement": 7,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 3,
+                "decrement": 13,
+                "double": 2
+              },
+              "double": {
+                "identity": 1,
+                "increment": 6,
+                "decrement": 2,
+                "double": 11
+              }
+            }
+          },
+          "internal_voltage_var_64": {
+            "correct": 32,
+            "total": 80,
+            "accuracy": 0.4,
+            "confusion": {
+              "identity": {
+                "identity": 8,
+                "increment": 7,
+                "decrement": 3,
+                "double": 2
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 8,
+                "decrement": 2,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 4,
+                "decrement": 10,
+                "double": 2
+              },
+              "double": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 8,
+                "double": 6
+              }
+            }
+          },
+          "internal_voltage_f_64": {
+            "correct": 75,
+            "total": 80,
+            "accuracy": 0.9375,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 1,
+                "decrement": 4,
+                "double": 15
+              }
+            }
+          },
+          "internal_spike_var_128": {
+            "correct": 39,
+            "total": 80,
+            "accuracy": 0.4875,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 6,
+                "decrement": 2,
+                "double": 1
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 14,
+                "decrement": 1,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 4,
+                "decrement": 6,
+                "double": 8
+              },
+              "double": {
+                "identity": 0,
+                "increment": 9,
+                "decrement": 3,
+                "double": 8
+              }
+            }
+          },
+          "internal_spike_f_128": {
+            "correct": 55,
+            "total": 80,
+            "accuracy": 0.6875,
+            "confusion": {
+              "identity": {
+                "identity": 15,
+                "increment": 0,
+                "decrement": 5,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 15,
+                "decrement": 2,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 14,
+                "double": 2
+              },
+              "double": {
+                "identity": 0,
+                "increment": 6,
+                "decrement": 3,
+                "double": 11
+              }
+            }
+          },
+          "internal_voltage_var_128": {
+            "correct": 39,
+            "total": 80,
+            "accuracy": 0.4875,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 4,
+                "decrement": 2,
+                "double": 2
+              },
+              "increment": {
+                "identity": 11,
+                "increment": 7,
+                "decrement": 2,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 1,
+                "decrement": 12,
+                "double": 4
+              },
+              "double": {
+                "identity": 1,
+                "increment": 8,
+                "decrement": 3,
+                "double": 8
+              }
+            }
+          },
+          "internal_voltage_f_128": {
+            "correct": 72,
+            "total": 80,
+            "accuracy": 0.9,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 3,
+                "decrement": 5,
+                "double": 12
+              }
+            }
+          }
+        },
+        "2": {
+          "zero": {
+            "correct": 20,
+            "total": 80,
+            "accuracy": 0.25,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "double": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              }
+            }
+          },
+          "smooth_8": {
+            "correct": 23,
+            "total": 80,
+            "accuracy": 0.2875,
+            "confusion": {
+              "identity": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 2,
+                "double": 12
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 2,
+                "double": 11
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 2,
+                "double": 13
+              },
+              "double": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 3,
+                "double": 13
+              }
+            }
+          },
+          "output_128": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 4,
+                "increment": 6,
+                "decrement": 2,
+                "double": 8
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 9,
+                "decrement": 2,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 6,
+                "decrement": 2,
+                "double": 7
+              },
+              "double": {
+                "identity": 1,
+                "increment": 3,
+                "decrement": 3,
+                "double": 13
+              }
+            }
+          },
+          "input_464": {
+            "correct": 70,
+            "total": 80,
+            "accuracy": 0.875,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 7,
+                "decrement": 3,
+                "double": 10
+              }
+            }
+          },
+          "internal_spike_var_8": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 4,
+                "increment": 5,
+                "decrement": 5,
+                "double": 6
+              },
+              "increment": {
+                "identity": 3,
+                "increment": 5,
+                "decrement": 5,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 2,
+                "decrement": 10,
+                "double": 6
+              },
+              "double": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 5,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_f_8": {
+            "correct": 46,
+            "total": 80,
+            "accuracy": 0.575,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 7,
+                "decrement": 1,
+                "double": 0
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 14,
+                "decrement": 0,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 1,
+                "decrement": 11,
+                "double": 3
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 3,
+                "double": 9
+              }
+            }
+          },
+          "internal_voltage_var_8": {
+            "correct": 27,
+            "total": 80,
+            "accuracy": 0.3375,
+            "confusion": {
+              "identity": {
+                "identity": 4,
+                "increment": 13,
+                "decrement": 3,
+                "double": 0
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 8,
+                "decrement": 6,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 0,
+                "decrement": 12,
+                "double": 7
+              },
+              "double": {
+                "identity": 6,
+                "increment": 2,
+                "decrement": 9,
+                "double": 3
+              }
+            }
+          },
+          "internal_voltage_f_8": {
+            "correct": 73,
+            "total": 80,
+            "accuracy": 0.9125,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 5,
+                "double": 13
+              }
+            }
+          },
+          "internal_spike_var_32": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 1,
+                "decrement": 3,
+                "double": 5
+              },
+              "increment": {
+                "identity": 11,
+                "increment": 3,
+                "decrement": 2,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 2,
+                "decrement": 12,
+                "double": 3
+              },
+              "double": {
+                "identity": 5,
+                "increment": 2,
+                "decrement": 11,
+                "double": 2
+              }
+            }
+          },
+          "internal_spike_f_32": {
+            "correct": 39,
+            "total": 80,
+            "accuracy": 0.4875,
+            "confusion": {
+              "identity": {
+                "identity": 12,
+                "increment": 7,
+                "decrement": 1,
+                "double": 0
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 10,
+                "decrement": 0,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 3,
+                "decrement": 9,
+                "double": 3
+              },
+              "double": {
+                "identity": 0,
+                "increment": 8,
+                "decrement": 4,
+                "double": 8
+              }
+            }
+          },
+          "internal_voltage_var_32": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 8,
+                "increment": 1,
+                "decrement": 3,
+                "double": 8
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 5,
+                "decrement": 1,
+                "double": 10
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 2,
+                "decrement": 5,
+                "double": 12
+              },
+              "double": {
+                "identity": 1,
+                "increment": 0,
+                "decrement": 9,
+                "double": 10
+              }
+            }
+          },
+          "internal_voltage_f_32": {
+            "correct": 76,
+            "total": 80,
+            "accuracy": 0.95,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 0,
+                "double": 16
+              }
+            }
+          },
+          "internal_spike_var_64": {
+            "correct": 28,
+            "total": 80,
+            "accuracy": 0.35,
+            "confusion": {
+              "identity": {
+                "identity": 8,
+                "increment": 6,
+                "decrement": 3,
+                "double": 3
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 3,
+                "decrement": 4,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 3,
+                "decrement": 8,
+                "double": 5
+              },
+              "double": {
+                "identity": 4,
+                "increment": 3,
+                "decrement": 4,
+                "double": 9
+              }
+            }
+          },
+          "internal_spike_f_64": {
+            "correct": 38,
+            "total": 80,
+            "accuracy": 0.475,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 7,
+                "decrement": 2,
+                "double": 0
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 7,
+                "decrement": 2,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 5,
+                "decrement": 10,
+                "double": 1
+              },
+              "double": {
+                "identity": 1,
+                "increment": 7,
+                "decrement": 2,
+                "double": 10
+              }
+            }
+          },
+          "internal_voltage_var_64": {
+            "correct": 27,
+            "total": 80,
+            "accuracy": 0.3375,
+            "confusion": {
+              "identity": {
+                "identity": 6,
+                "increment": 4,
+                "decrement": 5,
+                "double": 5
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 8,
+                "decrement": 2,
+                "double": 5
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 1,
+                "decrement": 3,
+                "double": 13
+              },
+              "double": {
+                "identity": 3,
+                "increment": 1,
+                "decrement": 6,
+                "double": 10
+              }
+            }
+          },
+          "internal_voltage_f_64": {
+            "correct": 75,
+            "total": 80,
+            "accuracy": 0.9375,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 1,
+                "double": 15
+              }
+            }
+          },
+          "internal_spike_var_128": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 8,
+                "increment": 9,
+                "decrement": 2,
+                "double": 1
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 6,
+                "decrement": 1,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 9,
+                "increment": 3,
+                "decrement": 5,
+                "double": 3
+              },
+              "double": {
+                "identity": 1,
+                "increment": 6,
+                "decrement": 1,
+                "double": 12
+              }
+            }
+          },
+          "internal_spike_f_128": {
+            "correct": 43,
+            "total": 80,
+            "accuracy": 0.5375,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 7,
+                "decrement": 2,
+                "double": 0
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 9,
+                "decrement": 3,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 1,
+                "decrement": 14,
+                "double": 2
+              },
+              "double": {
+                "identity": 0,
+                "increment": 7,
+                "decrement": 4,
+                "double": 9
+              }
+            }
+          },
+          "internal_voltage_var_128": {
+            "correct": 39,
+            "total": 80,
+            "accuracy": 0.4875,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 0,
+                "decrement": 3,
+                "double": 4
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 17,
+                "decrement": 0,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 1,
+                "decrement": 1,
+                "double": 13
+              },
+              "double": {
+                "identity": 4,
+                "increment": 6,
+                "decrement": 2,
+                "double": 8
+              }
+            }
+          },
+          "internal_voltage_f_128": {
+            "correct": 76,
+            "total": 80,
+            "accuracy": 0.95,
+            "confusion": {
+              "identity": {
+                "identity": 20,
+                "increment": 0,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 20,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 0,
+                "increment": 0,
+                "decrement": 20,
+                "double": 0
+              },
+              "double": {
+                "identity": 0,
+                "increment": 3,
+                "decrement": 1,
+                "double": 16
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "weights_unchanged": true,
+  "matrix_unchanged": true,
+  "updates_unchanged": true,
+  "source_unchanged": true
+}

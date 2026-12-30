@@ -1,0 +1,107 @@
+{
+  "status": "partial",
+  "complete_seeds": [
+    7
+  ],
+  "incomplete_seeds": [
+    11
+  ],
+  "missing_seeds": [
+    23
+  ],
+  "auto_promoted": false,
+  "seed_7": {
+    "before.json": {
+      "episodes": 90,
+      "intervention": "live",
+      "per_task": {
+        "identity": {
+          "episodes": 30,
+          "success_rate": 0.3333333333333333,
+          "hidden_success_rate": 0.3333333333333333
+        },
+        "constant_one": {
+          "episodes": 30,
+          "success_rate": 0.06666666666666667,
+          "hidden_success_rate": 0.06666666666666667
+        },
+        "constant_zero": {
+          "episodes": 30,
+          "success_rate": 0.03333333333333333,
+          "hidden_success_rate": 0.03333333333333333
+        }
+      },
+      "success_rate": 0.14444444444444443,
+      "hidden_success_rate": 0.14444444444444443
+    },
+    "after-live.json": {
+      "episodes": 90,
+      "intervention": "live",
+      "per_task": {
+        "identity": {
+          "episodes": 30,
+          "success_rate": 0.7333333333333333,
+          "hidden_success_rate": 0.7333333333333333
+        },
+        "constant_one": {
+          "episodes": 30,
+          "success_rate": 0.03333333333333333,
+          "hidden_success_rate": 0.03333333333333333
+        },
+        "constant_zero": {
+          "episodes": 30,
+          "success_rate": 0.0,
+          "hidden_success_rate": 0.0
+        }
+      },
+      "success_rate": 0.25555555555555554,
+      "hidden_success_rate": 0.25555555555555554
+    },
+    "after-zero.json": {
+      "episodes": 90,
+      "intervention": "zero",
+      "per_task": {
+        "identity": {
+          "episodes": 30,
+          "success_rate": 0.03333333333333333,
+          "hidden_success_rate": 0.03333333333333333
+        },
+        "constant_one": {
+          "episodes": 30,
+          "success_rate": 0.0,
+          "hidden_success_rate": 0.0
+        },
+        "constant_zero": {
+          "episodes": 30,
+          "success_rate": 0.0,
+          "hidden_success_rate": 0.0
+        }
+      },
+      "success_rate": 0.011111111111111112,
+      "hidden_success_rate": 0.011111111111111112
+    },
+    "after-wrong_examples.json": {
+      "episodes": 90,
+      "intervention": "wrong_examples",
+      "per_task": {
+        "identity": {
+          "episodes": 30,
+          "success_rate": 0.7666666666666667,
+          "hidden_success_rate": 0.7666666666666667
+        },
+        "constant_one": {
+          "episodes": 30,
+          "success_rate": 0.0,
+          "hidden_success_rate": 0.0
+        },
+        "constant_zero": {
+          "episodes": 30,
+          "success_rate": 0.03333333333333333,
+          "hidden_success_rate": 0.03333333333333333
+        }
+      },
+      "success_rate": 0.26666666666666666,
+      "hidden_success_rate": 0.26666666666666666
+    }
+  }
+}

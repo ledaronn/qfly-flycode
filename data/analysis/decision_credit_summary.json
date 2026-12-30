@@ -1,0 +1,55 @@
+{
+  "status": "audited",
+  "counts": {
+    "episodes": 2304,
+    "sampled_decisions": 9524,
+    "forced_decisions": 2228,
+    "successful_decisions": 1159,
+    "successful_decisions_probability_down": 155,
+    "negative_advantage_decisions": 8258,
+    "negative_advantage_decisions_probability_up": 990,
+    "within_program_pairs": 27822,
+    "opposing_gradient_pairs": 16151,
+    "expression_operand_pairs": 692,
+    "expression_opposing_operand_pairs": 339,
+    "semantic_episodes": 1536,
+    "failed_semantic_episodes": 1288,
+    "one_substitution_can_succeed": 395,
+    "local": {
+      "decisions": 2920,
+      "locally_better_than_weighted_family": 858,
+      "local_positive_but_negative_episode_advantage": 395,
+      "local_positive_but_actual_probability_down": 419,
+      "all_substitution_rewards_equal": 1105,
+      "better_alternative_exists": 957
+    },
+    "local_failures": {
+      "decisions": 2462,
+      "locally_better_than_weighted_family": 400,
+      "local_positive_but_negative_episode_advantage": 395,
+      "local_positive_but_actual_probability_down": 387,
+      "all_substitution_rewards_equal": 1105,
+      "better_alternative_exists": 957
+    }
+  },
+  "variants": {
+    "free": {
+      "episodes": 768,
+      "successes": 81,
+      "successful_decisions_probability_down": 123
+    },
+    "expression": {
+      "episodes": 768,
+      "successes": 105,
+      "successful_decisions_probability_down": 3
+    },
+    "expression_replay": {
+      "episodes": 768,
+      "successes": 143,
+      "successful_decisions_probability_down": 29
+    }
+  },
+  "new_training_episodes": 0,
+  "replay_steps": 994,
+  "automatic_promotion": false
+}

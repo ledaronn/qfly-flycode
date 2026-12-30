@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "errors": [],
+  "url": "http://127.0.0.1:8766",
+  "task_mode": "arithmetic",
+  "per_task": {
+    "identity": {
+      "attempts": 2,
+      "successes": 2
+    },
+    "constant_one": {
+      "attempts": 0,
+      "successes": 0
+    },
+    "constant_zero": {
+      "attempts": 0,
+      "successes": 0
+    },
+    "increment": {
+      "attempts": 2,
+      "successes": 0
+    },
+    "decrement": {
+      "attempts": 2,
+      "successes": 0
+    },
+    "double": {
+      "attempts": 2,
+      "successes": 0
+    }
+  },
+  "neural": {
+    "neurons": 10000,
+    "positioned": 8806,
+    "missing": 1194,
+    "sequence": 28,
+    "window_spikes": 259,
+    "active_neurons": 181,
+    "paused_pixels_unchanged": true,
+    "checked": [
+      "API counts and trace",
+      "bodyId search with missing coordinates",
+      "measured voltage",
+      "frame scrubber",
+      "filters and modes",
+      "CNS camera",
+      "edge overlay"
+    ]
+  },
+  "continuation": {
+    "budget": 16,
+    "weights_preserved": true,
+    "baseline_preserved": true,
+    "episode": 8,
+    "updates": 8,
+    "new_limit": 108
+  },
+  "engine": "Chrome headless / software WebGL",
+  "session": "data\\runs\\live-python-arithmetic-check\\20260928T095051-be4f98f4",
+  "episodes": 8,
+  "updates": 8,
+  "successes": 2,
+  "rewards": [
+    -0.5,
+    1.0,
+    -0.5,
+    -0.42000000000000004,
+    -0.5,
+    -0.5,
+    1.0,
+    -0.42000000000000004
+  ],
+  "screenshots": [
+    "desktop.png",
+    "fly-3d.png",
+    "mobile.png"
+  ],
+  "checks": [
+    "actual WebGL canvas",
+    "start/pause/step",
+    "real generated Python",
+    "signed rewards",
+    "readout updates",
+    "mobile no horizontal overflow",
+    "server left paused"
+  ]
+}

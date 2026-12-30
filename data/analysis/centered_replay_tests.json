@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "tests": 319,
+  "seconds": 61.15,
+  "date": "2026-12-28",
+  "command": "python -m pytest -q --basetemp data/tmp/pytest-centered-replay-20261228"
+}

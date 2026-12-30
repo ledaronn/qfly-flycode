@@ -1,0 +1,543 @@
+{
+  "status": "audited",
+  "calibration_steps": 122,
+  "before_totals": {
+    "spike_centered_replay": {
+      "explore": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "greedy": {
+        "identity": {
+          "attempts": 12,
+          "successes": 6
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      }
+    },
+    "voltage_centered_replay": {
+      "explore": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "greedy": {
+        "identity": {
+          "attempts": 12,
+          "successes": 12
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      }
+    }
+  },
+  "training_totals": {
+    "spike_centered_replay": {
+      "identity": {
+        "attempts": 144,
+        "successes": 46
+      },
+      "increment": {
+        "attempts": 144,
+        "successes": 9
+      },
+      "decrement": {
+        "attempts": 144,
+        "successes": 1
+      },
+      "double": {
+        "attempts": 144,
+        "successes": 2
+      }
+    },
+    "voltage_centered_replay": {
+      "identity": {
+        "attempts": 144,
+        "successes": 49
+      },
+      "increment": {
+        "attempts": 144,
+        "successes": 7
+      },
+      "decrement": {
+        "attempts": 144,
+        "successes": 1
+      },
+      "double": {
+        "attempts": 144,
+        "successes": 3
+      }
+    }
+  },
+  "replay_totals": {
+    "spike_centered_replay": 492,
+    "voltage_centered_replay": 578
+  },
+  "after_totals": {
+    "spike_centered_replay": {
+      "explore": {
+        "live": {
+          "identity": {
+            "attempts": 24,
+            "successes": 8
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 1
+          }
+        },
+        "zero": {
+          "identity": {
+            "attempts": 24,
+            "successes": 8
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 2
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 1
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 1
+          }
+        },
+        "wrong": {
+          "identity": {
+            "attempts": 24,
+            "successes": 9
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 1
+          }
+        }
+      },
+      "greedy": {
+        "live": {
+          "identity": {
+            "attempts": 24,
+            "successes": 18
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        },
+        "zero": {
+          "identity": {
+            "attempts": 24,
+            "successes": 24
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        },
+        "wrong": {
+          "identity": {
+            "attempts": 24,
+            "successes": 22
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        }
+      }
+    },
+    "voltage_centered_replay": {
+      "explore": {
+        "live": {
+          "identity": {
+            "attempts": 24,
+            "successes": 10
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 2
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 1
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 1
+          }
+        },
+        "zero": {
+          "identity": {
+            "attempts": 24,
+            "successes": 8
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 2
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 1
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 1
+          }
+        },
+        "wrong": {
+          "identity": {
+            "attempts": 24,
+            "successes": 10
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 2
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 1
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 1
+          }
+        }
+      },
+      "greedy": {
+        "live": {
+          "identity": {
+            "attempts": 24,
+            "successes": 24
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        },
+        "zero": {
+          "identity": {
+            "attempts": 24,
+            "successes": 24
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        },
+        "wrong": {
+          "identity": {
+            "attempts": 24,
+            "successes": 24
+          },
+          "increment": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "decrement": {
+            "attempts": 24,
+            "successes": 0
+          },
+          "double": {
+            "attempts": 24,
+            "successes": 0
+          }
+        }
+      }
+    }
+  },
+  "behavior": {
+    "spike_centered_replay": {
+      "explore": {
+        "live": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 54,
+          "identity_on_new_tasks": 24
+        },
+        "zero": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 54,
+          "identity_on_new_tasks": 22
+        },
+        "wrong": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 53,
+          "identity_on_new_tasks": 25
+        }
+      },
+      "greedy": {
+        "live": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 20,
+          "identity_on_new_tasks": 58
+        },
+        "zero": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 0,
+          "identity_on_new_tasks": 72
+        },
+        "wrong": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 14,
+          "identity_on_new_tasks": 60
+        }
+      }
+    },
+    "voltage_centered_replay": {
+      "explore": {
+        "live": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 52,
+          "identity_on_new_tasks": 22
+        },
+        "zero": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 54,
+          "identity_on_new_tasks": 22
+        },
+        "wrong": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 52,
+          "identity_on_new_tasks": 22
+        }
+      },
+      "greedy": {
+        "live": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 0,
+          "identity_on_new_tasks": 72
+        },
+        "zero": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 0,
+          "identity_on_new_tasks": 72
+        },
+        "wrong": {
+          "attempts": 96,
+          "executable": 96,
+          "constant_outputs": 0,
+          "identity_on_new_tasks": 72
+        }
+      }
+    }
+  },
+  "timeouts": {
+    "spike_centered_replay": 0,
+    "voltage_centered_replay": 0
+  },
+  "gates": {
+    "explore": {
+      "components": {
+        "new_task_threshold": false,
+        "beats_spike": true,
+        "learning_gain": true,
+        "interventions_below_live": false,
+        "identity_retained": true,
+        "constants_not_increased": true,
+        "no_timeouts": true
+      },
+      "passed": false
+    },
+    "greedy": {
+      "components": {
+        "new_task_threshold": false,
+        "beats_spike": false,
+        "learning_gain": false,
+        "interventions_below_live": false,
+        "identity_retained": true,
+        "constants_not_increased": true,
+        "no_timeouts": true
+      },
+      "passed": false
+    }
+  },
+  "reconstruction": [
+    {
+      "seed": 7,
+      "variant": "spike_centered_replay",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 7,
+      "variant": "voltage_centered_replay",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 11,
+      "variant": "spike_centered_replay",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 11,
+      "variant": "voltage_centered_replay",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 23,
+      "variant": "spike_centered_replay",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 23,
+      "variant": "voltage_centered_replay",
+      "endpoint_max_difference": 0.0
+    }
+  ],
+  "weight_drifts": [
+    {
+      "seed": 7,
+      "variant": "spike_centered_replay",
+      "bias_drift_l2": 0.0,
+      "neural_drift_l2": 0.8304274879905222
+    },
+    {
+      "seed": 7,
+      "variant": "voltage_centered_replay",
+      "bias_drift_l2": 0.0,
+      "neural_drift_l2": 0.9223526996409053
+    },
+    {
+      "seed": 11,
+      "variant": "spike_centered_replay",
+      "bias_drift_l2": 0.0,
+      "neural_drift_l2": 1.4094923336273948
+    },
+    {
+      "seed": 11,
+      "variant": "voltage_centered_replay",
+      "bias_drift_l2": 0.0,
+      "neural_drift_l2": 0.7980978114904983
+    },
+    {
+      "seed": 23,
+      "variant": "spike_centered_replay",
+      "bias_drift_l2": 0.0,
+      "neural_drift_l2": 2.239515932328391
+    },
+    {
+      "seed": 23,
+      "variant": "voltage_centered_replay",
+      "bias_drift_l2": 0.0,
+      "neural_drift_l2": 0.9194426847636756
+    }
+  ],
+  "training_episodes": 1152,
+  "evaluation_episodes": 1344,
+  "automatic_promotion": false
+}

@@ -1,0 +1,14 @@
+excluded_labels:
+- dopamine
+- glutamate
+- octopamine
+- serotonin
+- unclear
+- null
+interpretation: simulation assumptions; not biological truth
+name: conservative
+transmitter_signs:
+  acetylcholine: 1
+  gaba: -1
+  histamine: -1
+unknown_transmitters: exclude

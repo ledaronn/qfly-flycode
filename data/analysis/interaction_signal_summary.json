@@ -1,0 +1,876 @@
+{
+  "diagnostic_only": true,
+  "classifier": "train-standardized ridge alpha=1",
+  "runs": [
+    {
+      "seed": 1701,
+      "positions": {
+        "0": {
+          "history": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 0,
+                "decrement": 5,
+                "double": 2
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 0,
+                "decrement": 14,
+                "double": 1
+              },
+              "double": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 12,
+                "double": 2
+              }
+            }
+          },
+          "self": {
+            "correct": 37,
+            "total": 80,
+            "accuracy": 0.4625,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 2,
+                "decrement": 5,
+                "double": 0
+              },
+              "increment": {
+                "identity": 10,
+                "increment": 8,
+                "decrement": 0,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 2,
+                "decrement": 13,
+                "double": 0
+              },
+              "double": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 11,
+                "double": 3
+              }
+            }
+          },
+          "context": {
+            "correct": 37,
+            "total": 80,
+            "accuracy": 0.4625,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 2,
+                "decrement": 5,
+                "double": 0
+              },
+              "increment": {
+                "identity": 10,
+                "increment": 8,
+                "decrement": 0,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 2,
+                "decrement": 13,
+                "double": 0
+              },
+              "double": {
+                "identity": 6,
+                "increment": 0,
+                "decrement": 11,
+                "double": 3
+              }
+            }
+          }
+        },
+        "1": {
+          "history": {
+            "correct": 30,
+            "total": 80,
+            "accuracy": 0.375,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 3,
+                "decrement": 7,
+                "double": 1
+              },
+              "increment": {
+                "identity": 6,
+                "increment": 9,
+                "decrement": 2,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 2,
+                "decrement": 6,
+                "double": 10
+              },
+              "double": {
+                "identity": 5,
+                "increment": 3,
+                "decrement": 6,
+                "double": 6
+              }
+            }
+          },
+          "self": {
+            "correct": 37,
+            "total": 80,
+            "accuracy": 0.4625,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 1,
+                "decrement": 7,
+                "double": 1
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 9,
+                "decrement": 3,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 1,
+                "increment": 1,
+                "decrement": 12,
+                "double": 6
+              },
+              "double": {
+                "identity": 3,
+                "increment": 4,
+                "decrement": 8,
+                "double": 5
+              }
+            }
+          },
+          "context": {
+            "correct": 38,
+            "total": 80,
+            "accuracy": 0.475,
+            "confusion": {
+              "identity": {
+                "identity": 14,
+                "increment": 3,
+                "decrement": 1,
+                "double": 2
+              },
+              "increment": {
+                "identity": 5,
+                "increment": 14,
+                "decrement": 1,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 6,
+                "decrement": 6,
+                "double": 5
+              },
+              "double": {
+                "identity": 2,
+                "increment": 6,
+                "decrement": 8,
+                "double": 4
+              }
+            }
+          }
+        },
+        "2": {
+          "history": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 6,
+                "increment": 4,
+                "decrement": 5,
+                "double": 5
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 5,
+                "decrement": 2,
+                "double": 9
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 3,
+                "decrement": 6,
+                "double": 9
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 4,
+                "double": 14
+              }
+            }
+          },
+          "self": {
+            "correct": 36,
+            "total": 80,
+            "accuracy": 0.45,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 1,
+                "decrement": 7,
+                "double": 7
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 7,
+                "decrement": 2,
+                "double": 9
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 0,
+                "decrement": 9,
+                "double": 8
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 3,
+                "double": 15
+              }
+            }
+          },
+          "context": {
+            "correct": 34,
+            "total": 80,
+            "accuracy": 0.425,
+            "confusion": {
+              "identity": {
+                "identity": 6,
+                "increment": 3,
+                "decrement": 4,
+                "double": 7
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 8,
+                "decrement": 3,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 2,
+                "increment": 3,
+                "decrement": 6,
+                "double": 9
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 4,
+                "double": 14
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1702,
+      "positions": {
+        "0": {
+          "history": {
+            "correct": 40,
+            "total": 80,
+            "accuracy": 0.5,
+            "confusion": {
+              "identity": {
+                "identity": 19,
+                "increment": 0,
+                "decrement": 1,
+                "double": 0
+              },
+              "increment": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "decrement": {
+                "identity": 15,
+                "increment": 0,
+                "decrement": 3,
+                "double": 2
+              },
+              "double": {
+                "identity": 2,
+                "increment": 1,
+                "decrement": 10,
+                "double": 7
+              }
+            }
+          },
+          "self": {
+            "correct": 44,
+            "total": 80,
+            "accuracy": 0.55,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 0,
+                "decrement": 7,
+                "double": 0
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 9,
+                "decrement": 8,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 1,
+                "decrement": 14,
+                "double": 0
+              },
+              "double": {
+                "identity": 2,
+                "increment": 1,
+                "decrement": 9,
+                "double": 8
+              }
+            }
+          },
+          "context": {
+            "correct": 44,
+            "total": 80,
+            "accuracy": 0.55,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 0,
+                "decrement": 7,
+                "double": 0
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 9,
+                "decrement": 8,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 1,
+                "decrement": 14,
+                "double": 0
+              },
+              "double": {
+                "identity": 2,
+                "increment": 1,
+                "decrement": 9,
+                "double": 8
+              }
+            }
+          }
+        },
+        "1": {
+          "history": {
+            "correct": 53,
+            "total": 80,
+            "accuracy": 0.6625,
+            "confusion": {
+              "identity": {
+                "identity": 15,
+                "increment": 0,
+                "decrement": 3,
+                "double": 2
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 18,
+                "decrement": 1,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 8,
+                "increment": 1,
+                "decrement": 10,
+                "double": 1
+              },
+              "double": {
+                "identity": 1,
+                "increment": 2,
+                "decrement": 7,
+                "double": 10
+              }
+            }
+          },
+          "self": {
+            "correct": 44,
+            "total": 80,
+            "accuracy": 0.55,
+            "confusion": {
+              "identity": {
+                "identity": 18,
+                "increment": 2,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 13,
+                "decrement": 0,
+                "double": 6
+              },
+              "decrement": {
+                "identity": 8,
+                "increment": 1,
+                "decrement": 5,
+                "double": 6
+              },
+              "double": {
+                "identity": 1,
+                "increment": 1,
+                "decrement": 10,
+                "double": 8
+              }
+            }
+          },
+          "context": {
+            "correct": 49,
+            "total": 80,
+            "accuracy": 0.6125,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 2,
+                "decrement": 4,
+                "double": 3
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 18,
+                "decrement": 1,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 3,
+                "decrement": 8,
+                "double": 4
+              },
+              "double": {
+                "identity": 1,
+                "increment": 1,
+                "decrement": 6,
+                "double": 12
+              }
+            }
+          }
+        },
+        "2": {
+          "history": {
+            "correct": 52,
+            "total": 80,
+            "accuracy": 0.65,
+            "confusion": {
+              "identity": {
+                "identity": 15,
+                "increment": 2,
+                "decrement": 3,
+                "double": 0
+              },
+              "increment": {
+                "identity": 0,
+                "increment": 16,
+                "decrement": 3,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 9,
+                "increment": 0,
+                "decrement": 10,
+                "double": 1
+              },
+              "double": {
+                "identity": 1,
+                "increment": 2,
+                "decrement": 6,
+                "double": 11
+              }
+            }
+          },
+          "self": {
+            "correct": 46,
+            "total": 80,
+            "accuracy": 0.575,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 0,
+                "decrement": 3,
+                "double": 4
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 14,
+                "decrement": 4,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 8,
+                "increment": 1,
+                "decrement": 8,
+                "double": 3
+              },
+              "double": {
+                "identity": 0,
+                "increment": 2,
+                "decrement": 7,
+                "double": 11
+              }
+            }
+          },
+          "context": {
+            "correct": 39,
+            "total": 80,
+            "accuracy": 0.4875,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 1,
+                "decrement": 4,
+                "double": 6
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 10,
+                "decrement": 6,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 6,
+                "increment": 1,
+                "decrement": 11,
+                "double": 2
+              },
+              "double": {
+                "identity": 4,
+                "increment": 1,
+                "decrement": 6,
+                "double": 9
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1703,
+      "positions": {
+        "0": {
+          "history": {
+            "correct": 31,
+            "total": 80,
+            "accuracy": 0.3875,
+            "confusion": {
+              "identity": {
+                "identity": 5,
+                "increment": 10,
+                "decrement": 0,
+                "double": 5
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 16,
+                "decrement": 0,
+                "double": 3
+              },
+              "decrement": {
+                "identity": 4,
+                "increment": 8,
+                "decrement": 3,
+                "double": 5
+              },
+              "double": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 6,
+                "double": 7
+              }
+            }
+          },
+          "self": {
+            "correct": 37,
+            "total": 80,
+            "accuracy": 0.4625,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 15,
+                "decrement": 0,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 7,
+                "increment": 7,
+                "decrement": 5,
+                "double": 1
+              },
+              "double": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 5,
+                "double": 8
+              }
+            }
+          },
+          "context": {
+            "correct": 37,
+            "total": 80,
+            "accuracy": 0.4625,
+            "confusion": {
+              "identity": {
+                "identity": 9,
+                "increment": 11,
+                "decrement": 0,
+                "double": 0
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 15,
+                "decrement": 0,
+                "double": 4
+              },
+              "decrement": {
+                "identity": 7,
+                "increment": 7,
+                "decrement": 5,
+                "double": 1
+              },
+              "double": {
+                "identity": 2,
+                "increment": 5,
+                "decrement": 5,
+                "double": 8
+              }
+            }
+          }
+        },
+        "1": {
+          "history": {
+            "correct": 49,
+            "total": 80,
+            "accuracy": 0.6125,
+            "confusion": {
+              "identity": {
+                "identity": 18,
+                "increment": 1,
+                "decrement": 0,
+                "double": 1
+              },
+              "increment": {
+                "identity": 4,
+                "increment": 14,
+                "decrement": 0,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 3,
+                "decrement": 5,
+                "double": 9
+              },
+              "double": {
+                "identity": 1,
+                "increment": 4,
+                "decrement": 3,
+                "double": 12
+              }
+            }
+          },
+          "self": {
+            "correct": 42,
+            "total": 80,
+            "accuracy": 0.525,
+            "confusion": {
+              "identity": {
+                "identity": 16,
+                "increment": 1,
+                "decrement": 1,
+                "double": 2
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 9,
+                "decrement": 1,
+                "double": 2
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 0,
+                "decrement": 4,
+                "double": 13
+              },
+              "double": {
+                "identity": 0,
+                "increment": 3,
+                "decrement": 4,
+                "double": 13
+              }
+            }
+          },
+          "context": {
+            "correct": 39,
+            "total": 80,
+            "accuracy": 0.4875,
+            "confusion": {
+              "identity": {
+                "identity": 16,
+                "increment": 1,
+                "decrement": 1,
+                "double": 2
+              },
+              "increment": {
+                "identity": 8,
+                "increment": 7,
+                "decrement": 4,
+                "double": 1
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 4,
+                "decrement": 4,
+                "double": 7
+              },
+              "double": {
+                "identity": 1,
+                "increment": 5,
+                "decrement": 2,
+                "double": 12
+              }
+            }
+          }
+        },
+        "2": {
+          "history": {
+            "correct": 38,
+            "total": 80,
+            "accuracy": 0.475,
+            "confusion": {
+              "identity": {
+                "identity": 13,
+                "increment": 2,
+                "decrement": 1,
+                "double": 4
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 10,
+                "decrement": 1,
+                "double": 7
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 4,
+                "decrement": 4,
+                "double": 7
+              },
+              "double": {
+                "identity": 0,
+                "increment": 5,
+                "decrement": 4,
+                "double": 11
+              }
+            }
+          },
+          "self": {
+            "correct": 38,
+            "total": 80,
+            "accuracy": 0.475,
+            "confusion": {
+              "identity": {
+                "identity": 14,
+                "increment": 1,
+                "decrement": 2,
+                "double": 3
+              },
+              "increment": {
+                "identity": 2,
+                "increment": 8,
+                "decrement": 2,
+                "double": 8
+              },
+              "decrement": {
+                "identity": 5,
+                "increment": 4,
+                "decrement": 4,
+                "double": 7
+              },
+              "double": {
+                "identity": 0,
+                "increment": 4,
+                "decrement": 4,
+                "double": 12
+              }
+            }
+          },
+          "context": {
+            "correct": 35,
+            "total": 80,
+            "accuracy": 0.4375,
+            "confusion": {
+              "identity": {
+                "identity": 11,
+                "increment": 5,
+                "decrement": 2,
+                "double": 2
+              },
+              "increment": {
+                "identity": 1,
+                "increment": 10,
+                "decrement": 1,
+                "double": 8
+              },
+              "decrement": {
+                "identity": 3,
+                "increment": 6,
+                "decrement": 4,
+                "double": 7
+              },
+              "double": {
+                "identity": 0,
+                "increment": 6,
+                "decrement": 4,
+                "double": 10
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

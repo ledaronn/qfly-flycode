@@ -1,0 +1,203 @@
+{
+  "status": "audited",
+  "diagnostic_only": true,
+  "automatic_promotion": false,
+  "results": {
+    "12": {
+      "0": {
+        "smooth_8": {
+          "correct": 111,
+          "total": 240,
+          "accuracy": 0.4625
+        },
+        "groups_1": {
+          "correct": 107,
+          "total": 240,
+          "accuracy": 0.44583333333333336
+        },
+        "groups_4": {
+          "correct": 88,
+          "total": 240,
+          "accuracy": 0.36666666666666664
+        },
+        "groups_8": {
+          "correct": 86,
+          "total": 240,
+          "accuracy": 0.35833333333333334
+        },
+        "groups_16": {
+          "correct": 86,
+          "total": 240,
+          "accuracy": 0.35833333333333334
+        },
+        "zero": {
+          "correct": 60,
+          "total": 240,
+          "accuracy": 0.25
+        }
+      },
+      "1": {
+        "smooth_8": {
+          "correct": 78,
+          "total": 240,
+          "accuracy": 0.325
+        },
+        "groups_1": {
+          "correct": 81,
+          "total": 240,
+          "accuracy": 0.3375
+        },
+        "groups_4": {
+          "correct": 88,
+          "total": 240,
+          "accuracy": 0.36666666666666664
+        },
+        "groups_8": {
+          "correct": 87,
+          "total": 240,
+          "accuracy": 0.3625
+        },
+        "groups_16": {
+          "correct": 83,
+          "total": 240,
+          "accuracy": 0.3458333333333333
+        },
+        "zero": {
+          "correct": 60,
+          "total": 240,
+          "accuracy": 0.25
+        }
+      },
+      "2": {
+        "smooth_8": {
+          "correct": 81,
+          "total": 240,
+          "accuracy": 0.3375
+        },
+        "groups_1": {
+          "correct": 80,
+          "total": 240,
+          "accuracy": 0.3333333333333333
+        },
+        "groups_4": {
+          "correct": 77,
+          "total": 240,
+          "accuracy": 0.32083333333333336
+        },
+        "groups_8": {
+          "correct": 77,
+          "total": 240,
+          "accuracy": 0.32083333333333336
+        },
+        "groups_16": {
+          "correct": 77,
+          "total": 240,
+          "accuracy": 0.32083333333333336
+        },
+        "zero": {
+          "correct": 60,
+          "total": 240,
+          "accuracy": 0.25
+        }
+      }
+    },
+    "36": {
+      "0": {
+        "smooth_8": {
+          "correct": 129,
+          "total": 240,
+          "accuracy": 0.5375
+        },
+        "groups_1": {
+          "correct": 129,
+          "total": 240,
+          "accuracy": 0.5375
+        },
+        "groups_4": {
+          "correct": 115,
+          "total": 240,
+          "accuracy": 0.4791666666666667
+        },
+        "groups_8": {
+          "correct": 115,
+          "total": 240,
+          "accuracy": 0.4791666666666667
+        },
+        "groups_16": {
+          "correct": 119,
+          "total": 240,
+          "accuracy": 0.49583333333333335
+        },
+        "zero": {
+          "correct": 60,
+          "total": 240,
+          "accuracy": 0.25
+        }
+      },
+      "1": {
+        "smooth_8": {
+          "correct": 121,
+          "total": 240,
+          "accuracy": 0.5041666666666667
+        },
+        "groups_1": {
+          "correct": 124,
+          "total": 240,
+          "accuracy": 0.5166666666666667
+        },
+        "groups_4": {
+          "correct": 138,
+          "total": 240,
+          "accuracy": 0.575
+        },
+        "groups_8": {
+          "correct": 139,
+          "total": 240,
+          "accuracy": 0.5791666666666667
+        },
+        "groups_16": {
+          "correct": 140,
+          "total": 240,
+          "accuracy": 0.5833333333333334
+        },
+        "zero": {
+          "correct": 60,
+          "total": 240,
+          "accuracy": 0.25
+        }
+      },
+      "2": {
+        "smooth_8": {
+          "correct": 106,
+          "total": 240,
+          "accuracy": 0.44166666666666665
+        },
+        "groups_1": {
+          "correct": 106,
+          "total": 240,
+          "accuracy": 0.44166666666666665
+        },
+        "groups_4": {
+          "correct": 129,
+          "total": 240,
+          "accuracy": 0.5375
+        },
+        "groups_8": {
+          "correct": 119,
+          "total": 240,
+          "accuracy": 0.49583333333333335
+        },
+        "groups_16": {
+          "correct": 120,
+          "total": 240,
+          "accuracy": 0.5
+        },
+        "zero": {
+          "correct": 60,
+          "total": 240,
+          "accuracy": 0.25
+        }
+      }
+    }
+  }
+}

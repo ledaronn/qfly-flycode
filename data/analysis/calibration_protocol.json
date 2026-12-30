@@ -1,0 +1,38 @@
+{
+  "training": false,
+  "scales": [
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    30.0
+  ],
+  "transforms": [
+    "linear",
+    "sqrt",
+    "log"
+  ],
+  "input_currents": {
+    "low": 40.0,
+    "medium": 80.0,
+    "high": 200.0
+  },
+  "on_ticks": 120,
+  "off_ticks": 60,
+  "dt_ms": 1,
+  "refractory_steps": 2,
+  "gates": {
+    "voltage_range": [
+      -200,
+      0
+    ],
+    "saturated_fraction_below": 0.05,
+    "fraction_firing_below": 0.8,
+    "off_tail_max": "0.5 * on_mean + 1 spike/tick",
+    "noninput_fraction_at_least": 0.01,
+    "active_output_populations_at_least": 4
+  },
+  "note": "Engineering gates chosen before the sweep; not biological ground truth.",
+  "ranking": "pass gates, safe input levels, active outputs, proximity to 10% noninput firing, low persistence, smaller scale"
+}

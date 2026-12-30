@@ -1,0 +1,39 @@
+# Increment experiment: output-distance shaping plus sustained exploration.
+# Synthetic/recurrent graph weights remain frozen; only the readout learns.
+neural:
+  dt_ms: 1.0
+  membrane_tau_ms: 20.0
+  refractory_ms: 2.0
+  input_current: 500.0
+  synaptic_current: 100.0
+plasticity:
+  enabled: true
+  learning_rate: 0.0
+  eligibility_tau_ms: 1000.0
+  min_weight: 0.0
+  max_weight: 5.0
+decoder:
+  mode: policy
+readout:
+  learning_rate: 0.1
+  baseline_rate: 0.05
+  entropy_bonus: 0.03
+  warmup_updates: 1000
+  warmup_entropy_bonus: 0.10
+  temperature: 1.0
+  max_gradient_norm: 5.0
+reward:
+  valid_program: 0.05
+  executable: 0.10
+  per_test_fraction: 0.0
+  output_proximity: 0.15
+  full_success: 0.70
+training:
+  duration_ms: 12.0
+  mask_actions: true
+world:
+  curriculum_stage: 3
+  max_tokens: 8
+  max_steps: 64
+  max_stack: 16
+  max_integer_bits: 256

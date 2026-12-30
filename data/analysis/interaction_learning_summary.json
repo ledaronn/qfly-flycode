@@ -1,0 +1,243 @@
+{
+  "status": "audited",
+  "totals": {
+    "self": {
+      "before": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "training": {
+        "identity": {
+          "attempts": 96,
+          "successes": 40
+        },
+        "increment": {
+          "attempts": 96,
+          "successes": 5
+        },
+        "decrement": {
+          "attempts": 96,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 96,
+          "successes": 5
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 24,
+          "successes": 9
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 2
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 24,
+          "successes": 6
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 0
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 24,
+          "successes": 8
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 4
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      },
+      "after_drop_interactions": {
+        "identity": {
+          "attempts": 0,
+          "successes": 0
+        },
+        "increment": {
+          "attempts": 0,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 0,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 0,
+          "successes": 0
+        }
+      }
+    },
+    "context": {
+      "before": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "training": {
+        "identity": {
+          "attempts": 96,
+          "successes": 42
+        },
+        "increment": {
+          "attempts": 96,
+          "successes": 5
+        },
+        "decrement": {
+          "attempts": 96,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 96,
+          "successes": 6
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 24,
+          "successes": 9
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 2
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 24,
+          "successes": 5
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 2
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 0
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 24,
+          "successes": 12
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 2
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      },
+      "after_drop_interactions": {
+        "identity": {
+          "attempts": 24,
+          "successes": 6
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      }
+    }
+  },
+  "simulation_ticks": {
+    "self": 59280,
+    "context": 66336
+  },
+  "timeouts": {
+    "self": 0,
+    "context": 0
+  },
+  "components": {
+    "new_task_threshold": false,
+    "beats_self": false,
+    "learning_gain": true,
+    "interventions_below_live": false,
+    "identity_retained": true,
+    "no_timeouts": true
+  },
+  "candidate_gate_passed": false,
+  "automatic_promotion": false
+}

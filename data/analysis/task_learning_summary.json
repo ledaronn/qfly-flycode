@@ -1,0 +1,479 @@
+{
+  "status": "audited",
+  "source_sha256": "69f08a50ba0e20dffe354adf5b613f4b2cb651c3a7b97e2f8b972eadca4e9ff4",
+  "probes": [
+    {
+      "encoding": "absolute_v1",
+      "warmup_ms": 0,
+      "clipped": {
+        "accuracy": 0.25,
+        "correct": 20,
+        "total": 80,
+        "confusion": {
+          "identity": {
+            "identity": 20,
+            "increment": 0,
+            "decrement": 0,
+            "double": 0
+          },
+          "increment": {
+            "identity": 20,
+            "increment": 0,
+            "decrement": 0,
+            "double": 0
+          },
+          "decrement": {
+            "identity": 20,
+            "increment": 0,
+            "decrement": 0,
+            "double": 0
+          },
+          "double": {
+            "identity": 20,
+            "increment": 0,
+            "decrement": 0,
+            "double": 0
+          }
+        }
+      },
+      "smooth": {
+        "accuracy": 0.25,
+        "correct": 20,
+        "total": 80,
+        "confusion": {
+          "identity": {
+            "identity": 20,
+            "increment": 0,
+            "decrement": 0,
+            "double": 0
+          },
+          "increment": {
+            "identity": 20,
+            "increment": 0,
+            "decrement": 0,
+            "double": 0
+          },
+          "decrement": {
+            "identity": 20,
+            "increment": 0,
+            "decrement": 0,
+            "double": 0
+          },
+          "double": {
+            "identity": 20,
+            "increment": 0,
+            "decrement": 0,
+            "double": 0
+          }
+        }
+      }
+    },
+    {
+      "encoding": "absolute_v1",
+      "warmup_ms": 36,
+      "clipped": {
+        "accuracy": 0.275,
+        "correct": 22,
+        "total": 80,
+        "confusion": {
+          "identity": {
+            "identity": 1,
+            "increment": 0,
+            "decrement": 16,
+            "double": 3
+          },
+          "increment": {
+            "identity": 1,
+            "increment": 2,
+            "decrement": 16,
+            "double": 1
+          },
+          "decrement": {
+            "identity": 2,
+            "increment": 1,
+            "decrement": 16,
+            "double": 1
+          },
+          "double": {
+            "identity": 0,
+            "increment": 2,
+            "decrement": 15,
+            "double": 3
+          }
+        }
+      },
+      "smooth": {
+        "accuracy": 0.3,
+        "correct": 24,
+        "total": 80,
+        "confusion": {
+          "identity": {
+            "identity": 1,
+            "increment": 0,
+            "decrement": 16,
+            "double": 3
+          },
+          "increment": {
+            "identity": 1,
+            "increment": 2,
+            "decrement": 16,
+            "double": 1
+          },
+          "decrement": {
+            "identity": 0,
+            "increment": 1,
+            "decrement": 18,
+            "double": 1
+          },
+          "double": {
+            "identity": 0,
+            "increment": 2,
+            "decrement": 15,
+            "double": 3
+          }
+        }
+      }
+    },
+    {
+      "encoding": "relative_v2",
+      "warmup_ms": 0,
+      "clipped": {
+        "accuracy": 0.3625,
+        "correct": 29,
+        "total": 80,
+        "confusion": {
+          "identity": {
+            "identity": 19,
+            "increment": 0,
+            "decrement": 0,
+            "double": 1
+          },
+          "increment": {
+            "identity": 19,
+            "increment": 0,
+            "decrement": 0,
+            "double": 1
+          },
+          "decrement": {
+            "identity": 19,
+            "increment": 0,
+            "decrement": 0,
+            "double": 1
+          },
+          "double": {
+            "identity": 10,
+            "increment": 0,
+            "decrement": 0,
+            "double": 10
+          }
+        }
+      },
+      "smooth": {
+        "accuracy": 0.3625,
+        "correct": 29,
+        "total": 80,
+        "confusion": {
+          "identity": {
+            "identity": 19,
+            "increment": 0,
+            "decrement": 0,
+            "double": 1
+          },
+          "increment": {
+            "identity": 19,
+            "increment": 0,
+            "decrement": 0,
+            "double": 1
+          },
+          "decrement": {
+            "identity": 19,
+            "increment": 0,
+            "decrement": 0,
+            "double": 1
+          },
+          "double": {
+            "identity": 10,
+            "increment": 0,
+            "decrement": 0,
+            "double": 10
+          }
+        }
+      }
+    },
+    {
+      "encoding": "relative_v2",
+      "warmup_ms": 36,
+      "clipped": {
+        "accuracy": 0.4375,
+        "correct": 35,
+        "total": 80,
+        "confusion": {
+          "identity": {
+            "identity": 5,
+            "increment": 7,
+            "decrement": 8,
+            "double": 0
+          },
+          "increment": {
+            "identity": 0,
+            "increment": 17,
+            "decrement": 3,
+            "double": 0
+          },
+          "decrement": {
+            "identity": 4,
+            "increment": 4,
+            "decrement": 11,
+            "double": 1
+          },
+          "double": {
+            "identity": 5,
+            "increment": 6,
+            "decrement": 7,
+            "double": 2
+          }
+        }
+      },
+      "smooth": {
+        "accuracy": 0.5,
+        "correct": 40,
+        "total": 80,
+        "confusion": {
+          "identity": {
+            "identity": 17,
+            "increment": 0,
+            "decrement": 3,
+            "double": 0
+          },
+          "increment": {
+            "identity": 9,
+            "increment": 11,
+            "decrement": 0,
+            "double": 0
+          },
+          "decrement": {
+            "identity": 9,
+            "increment": 0,
+            "decrement": 6,
+            "double": 5
+          },
+          "double": {
+            "identity": 11,
+            "increment": 0,
+            "decrement": 3,
+            "double": 6
+          }
+        }
+      }
+    }
+  ],
+  "totals": {
+    "control": {
+      "before": {
+        "identity": {
+          "attempts": 24,
+          "successes": 8
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 0
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 48,
+          "successes": 14
+        },
+        "increment": {
+          "attempts": 48,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 48,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 48,
+          "successes": 0
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 24,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 0
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 24,
+          "successes": 7
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 0
+        }
+      }
+    },
+    "relative_smooth_warm": {
+      "before": {
+        "identity": {
+          "attempts": 24,
+          "successes": 5
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 0
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 48,
+          "successes": 22
+        },
+        "increment": {
+          "attempts": 48,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 48,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 48,
+          "successes": 0
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 24,
+          "successes": 3
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 24,
+          "successes": 12
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 0
+        }
+      }
+    }
+  },
+  "training_success": {
+    "control": {
+      "identity": 32,
+      "increment": 0,
+      "decrement": 0,
+      "double": 0
+    },
+    "relative_smooth_warm": {
+      "identity": 34,
+      "increment": 1,
+      "decrement": 0,
+      "double": 1
+    }
+  },
+  "discoveries": [
+    {
+      "seed": 7,
+      "variant": "relative_smooth_warm",
+      "episode": 63,
+      "task": "double",
+      "program": [
+        "CONST_0",
+        "CONST_1",
+        "INPUT",
+        "CONST_1",
+        "INPUT",
+        "MUL",
+        "ADD",
+        "OUTPUT",
+        "STOP"
+      ],
+      "posthoc_hidden_success": true
+    },
+    {
+      "seed": 23,
+      "variant": "relative_smooth_warm",
+      "episode": 102,
+      "task": "increment",
+      "program": [
+        "INPUT",
+        "CONST_1",
+        "ADD",
+        "OUTPUT",
+        "STOP"
+      ],
+      "posthoc_hidden_success": true
+    }
+  ],
+  "timeouts": {
+    "control": 0,
+    "relative_smooth_warm": 0
+  },
+  "promotion_gate_passed": false,
+  "gate_components": {
+    "reliable_new_tasks": false,
+    "interventions_below_live": false,
+    "identity_retained": true
+  },
+  "automatic_promotion": false
+}

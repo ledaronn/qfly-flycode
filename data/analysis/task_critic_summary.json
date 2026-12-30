@@ -1,0 +1,209 @@
+{
+  "status": "audited",
+  "totals": {
+    "global": {
+      "before": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "training": {
+        "identity": {
+          "attempts": 96,
+          "successes": 42
+        },
+        "increment": {
+          "attempts": 96,
+          "successes": 4
+        },
+        "decrement": {
+          "attempts": 96,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 96,
+          "successes": 3
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 24,
+          "successes": 6
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 2
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 24,
+          "successes": 7
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 2
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 0
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 24,
+          "successes": 9
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      }
+    },
+    "per_task": {
+      "before": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "training": {
+        "identity": {
+          "attempts": 96,
+          "successes": 40
+        },
+        "increment": {
+          "attempts": 96,
+          "successes": 4
+        },
+        "decrement": {
+          "attempts": 96,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 96,
+          "successes": 2
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 24,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 24,
+          "successes": 6
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 0
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 24,
+          "successes": 8
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 2
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      }
+    }
+  },
+  "timeouts": {
+    "global": 0,
+    "per_task": 0
+  },
+  "components": {
+    "new_task_threshold": false,
+    "beats_global": false,
+    "learning_gain": true,
+    "interventions_below_live": false,
+    "identity_retained": false,
+    "no_timeouts": true
+  },
+  "negative_reward_positive_advantage_failures": {
+    "global": 0,
+    "per_task": 0
+  },
+  "training_episodes": 768,
+  "evaluation_episodes": 672,
+  "candidate_gate_passed": false,
+  "automatic_promotion": false
+}

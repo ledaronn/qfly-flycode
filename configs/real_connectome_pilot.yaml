@@ -1,0 +1,26 @@
+schema_version: 1
+candidate_folder: D:\users\polat\DesktopD\sinek\data\analysis\subgraphs\random_connected
+populations: populations.json
+candidate: random_connected
+policy: conservative
+transform: log
+scale: 30.0
+transmitter_signs:
+  acetylcholine: 1
+  gaba: -1
+  histamine: -1
+input_current: 80.0
+dt_ms: 1
+duration_ms: 12
+training_enabled: true
+readout_features: output_populations_only
+internal_plasticity: false
+stage_limit: 2
+seeds:
+- 7
+- 11
+- 23
+max_episodes_per_stage: 500
+pilot_episodes_per_stage: 100
+evaluation_episodes: 100
+engine: population

@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "tests": 306,
+  "seconds": 55.64,
+  "date": "2026-10-05",
+  "command": "python -m pytest -q --basetemp data/tmp/pytest-role-learning-20261005"
+}

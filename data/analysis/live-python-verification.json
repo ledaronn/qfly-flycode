@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "server": "http://127.0.0.1:8765",
+  "server_paused": true,
+  "neuron_count": 10000,
+  "edge_count": 95982,
+  "source_endpoints_unchanged": true,
+  "vendor_hashes_verified": true,
+  "documentation_links_verified": true,
+  "source_sha256": {
+    "worlds/python_worker.py": "ba0a4e11e06df974bc3c57b8a92abda0788ce6544e80e6d341ff0d8b89bdab5b",
+    "worlds/python_world.py": "6edb28579cb2aeeef1018f1208efdc341ebcb107d4167101fbf8b9fe152d0177",
+    "flycore/live_session.py": "0c9a1861514a8660f00547713252c9b21db40ca9fd548832997c50af525e4e8f",
+    "experiments/live_fly.py": "9ce4a71d074e18bd52f42b18fa88e00c2feec972695d3dc9f3db4c090be1c00d",
+    "experiments/check_live_ui.py": "06d34ca8a58cdbd96f4e27ad64d505adf8953f827dd6cb42e2e18779d47fdba2",
+    "tests/test_python_world.py": "71090f11cf21ae755c13a89f6b0435b5ff25bbb713f5cac9f642ed20768f0d61",
+    "ui/index.html": "7e00fbddd7062010cc1ab5545b467e1b79e08147bf43b917265ac21473e62bb5",
+    "ui/style.css": "3cf1688eeb82f1778952236dab1564bb1e926bc3aa6faa3408c196b3701f85ca",
+    "ui/app.js": "ad58bdb0e06d7db150eac9c0ef7169615dca3d05d50b1023cabb9a5c87a81169",
+    "ui/fly.js": "db4094ec5aa7eca12015cbe25042c4b5f64c5197cc1c6f2e25748626cbfae124"
+  }
+}

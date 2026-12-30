@@ -1,0 +1,14 @@
+excluded_labels:
+- unclear
+- null
+interpretation: simulation assumptions; not biological truth
+name: unsigned_control
+transmitter_signs:
+  acetylcholine: 1
+  dopamine: 1
+  gaba: 1
+  glutamate: 1
+  histamine: 1
+  octopamine: 1
+  serotonin: 1
+unknown_transmitters: exclude

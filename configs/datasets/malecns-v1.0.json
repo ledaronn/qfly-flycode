@@ -1,0 +1,34 @@
+{
+  "dataset": "MaleCNS",
+  "version": "1.0",
+  "source_page": "https://male-cns.janelia.org/download/",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "FlyEM (HHMI Janelia), University of Cambridge, MRC Laboratory of Molecular Biology, Google Research",
+  "files": [
+    {
+      "role": "annotations",
+      "name": "body-annotations-male-cns-v1.0-minconf-0.5.feather",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/body-annotations-male-cns-v1.0-minconf-0.5.feather",
+      "generation": "1780494878811468",
+      "size": 14483314,
+      "crc32c": "vjz9cg=="
+    },
+    {
+      "role": "neurotransmitters",
+      "name": "body-neurotransmitters-male-cns-v1.0.feather",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/body-neurotransmitters-male-cns-v1.0.feather",
+      "generation": "1780894899156750",
+      "size": 43282834,
+      "crc32c": "jcpNFg=="
+    },
+    {
+      "role": "connections",
+      "name": "connectome-weights-male-cns-v1.0-minconf-0.5.feather",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/connectome-weights-male-cns-v1.0-minconf-0.5.feather",
+      "generation": "1780494887545976",
+      "size": 1051241946,
+      "crc32c": "dKRPVQ=="
+    }
+  ]
+}

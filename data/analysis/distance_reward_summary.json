@@ -1,0 +1,310 @@
+{
+  "status": "audited",
+  "totals": {
+    "original": {
+      "before": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "training": {
+        "identity": {
+          "attempts": 96,
+          "successes": 42
+        },
+        "increment": {
+          "attempts": 96,
+          "successes": 4
+        },
+        "decrement": {
+          "attempts": 96,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 96,
+          "successes": 3
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 24,
+          "successes": 6
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 2
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 24,
+          "successes": 7
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 2
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 0
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 24,
+          "successes": 9
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      }
+    },
+    "distance": {
+      "before": {
+        "identity": {
+          "attempts": 12,
+          "successes": 4
+        },
+        "increment": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 12,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 12,
+          "successes": 0
+        }
+      },
+      "training": {
+        "identity": {
+          "attempts": 96,
+          "successes": 33
+        },
+        "increment": {
+          "attempts": 96,
+          "successes": 5
+        },
+        "decrement": {
+          "attempts": 96,
+          "successes": 1
+        },
+        "double": {
+          "attempts": 96,
+          "successes": 5
+        }
+      },
+      "after": {
+        "identity": {
+          "attempts": 24,
+          "successes": 8
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      },
+      "after_zero": {
+        "identity": {
+          "attempts": 24,
+          "successes": 6
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 0
+        }
+      },
+      "after_wrong": {
+        "identity": {
+          "attempts": 24,
+          "successes": 10
+        },
+        "increment": {
+          "attempts": 24,
+          "successes": 1
+        },
+        "decrement": {
+          "attempts": 24,
+          "successes": 0
+        },
+        "double": {
+          "attempts": 24,
+          "successes": 1
+        }
+      }
+    }
+  },
+  "diagnostics": {
+    "original": {
+      "before": {
+        "attempts": 48,
+        "constant_outputs": 27,
+        "identity_on_new_tasks": 14,
+        "executable": 48,
+        "mean_absolute_error": 170.82916666666665,
+        "mean_proximity": 0.17410168046413166
+      },
+      "after": {
+        "attempts": 96,
+        "constant_outputs": 45,
+        "identity_on_new_tasks": 29,
+        "executable": 96,
+        "mean_absolute_error": 1578.9937500000008,
+        "mean_proximity": 0.21963910755751137
+      },
+      "after_zero": {
+        "attempts": 96,
+        "constant_outputs": 50,
+        "identity_on_new_tasks": 25,
+        "executable": 96,
+        "mean_absolute_error": 176.83125000000004,
+        "mean_proximity": 0.18902992478162448
+      },
+      "after_wrong": {
+        "attempts": 96,
+        "constant_outputs": 45,
+        "identity_on_new_tasks": 30,
+        "executable": 96,
+        "mean_absolute_error": 2296.075000000001,
+        "mean_proximity": 0.23154777238999
+      }
+    },
+    "distance": {
+      "before": {
+        "attempts": 48,
+        "constant_outputs": 27,
+        "identity_on_new_tasks": 14,
+        "executable": 48,
+        "mean_absolute_error": 170.82916666666665,
+        "mean_proximity": 0.17410168046413166
+      },
+      "after": {
+        "attempts": 96,
+        "constant_outputs": 43,
+        "identity_on_new_tasks": 31,
+        "executable": 96,
+        "mean_absolute_error": 2296.9020833333343,
+        "mean_proximity": 0.21617236852718758
+      },
+      "after_zero": {
+        "attempts": 96,
+        "constant_outputs": 52,
+        "identity_on_new_tasks": 23,
+        "executable": 96,
+        "mean_absolute_error": 898.7437499999995,
+        "mean_proximity": 0.17324554477457954
+      },
+      "after_wrong": {
+        "attempts": 96,
+        "constant_outputs": 42,
+        "identity_on_new_tasks": 31,
+        "executable": 96,
+        "mean_absolute_error": 2292.9187500000003,
+        "mean_proximity": 0.23691930355949942
+      }
+    }
+  },
+  "timeouts": {
+    "original": 0,
+    "distance": 0
+  },
+  "components": {
+    "new_task_threshold": false,
+    "beats_original": false,
+    "learning_gain": true,
+    "interventions_below_live": false,
+    "identity_retained": true,
+    "constant_outputs_not_increased": true,
+    "no_timeouts": true
+  },
+  "reconstruction": [
+    {
+      "seed": 7,
+      "variant": "original",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 7,
+      "variant": "distance",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 11,
+      "variant": "original",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 11,
+      "variant": "distance",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 23,
+      "variant": "original",
+      "endpoint_max_difference": 0.0
+    },
+    {
+      "seed": 23,
+      "variant": "distance",
+      "endpoint_max_difference": 0.0
+    }
+  ],
+  "bonus_min": 0.0,
+  "bonus_max": 0.04999999999999999,
+  "training_episodes": 768,
+  "evaluation_episodes": 672,
+  "candidate_gate_passed": false,
+  "automatic_promotion": false
+}

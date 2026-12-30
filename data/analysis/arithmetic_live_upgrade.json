@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "source": "D:\\users\\polat\\DesktopD\\sinek\\data\\runs\\live-python\\20260927T131226-30db0b95\\live_state.npz",
+  "source_sha256": "1ba6a74c8c4a16bdcff2970bf099f708bc2f8d0a0ba4b43e21eaaa4a302c83ae",
+  "session": "data\\runs\\live-python\\20260928T094649-6b547112",
+  "episodes": 19,
+  "updates": 19,
+  "all_arrays_equal": true,
+  "readout_and_rng_equal": true,
+  "arithmetic_supported": true,
+  "paused": true
+}

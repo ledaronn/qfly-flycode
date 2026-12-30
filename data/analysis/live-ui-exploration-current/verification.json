@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "date": "2026-10-03",
+  "read_only": true,
+  "episodes": 100,
+  "updates": 100,
+  "exploration": true,
+  "budget": 32,
+  "limit": 200,
+  "errors": []
+}

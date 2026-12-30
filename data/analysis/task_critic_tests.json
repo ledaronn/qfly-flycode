@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "tests": 299,
+  "seconds": 53.38,
+  "date": "2026-10-05",
+  "command": "python -m pytest -q --basetemp data/tmp/pytest-task-critic-20261005"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "source": "D:\\users\\polat\\DesktopD\\sinek\\data\\runs\\live-python\\20261003T163901-7521b27e\\live_state.npz",
+  "source_sha256": "69f08a50ba0e20dffe354adf5b613f4b2cb651c3a7b97e2f8b972eadca4e9ff4",
+  "expected_sha256": "69f08a50ba0e20dffe354adf5b613f4b2cb651c3a7b97e2f8b972eadca4e9ff4",
+  "current": "D:\\users\\polat\\DesktopD\\sinek\\data\\runs\\live-python\\20261003T163901-7521b27e\\live_state.npz",
+  "episodes": 200,
+  "updates": 200,
+  "automatic_promotion": false
+}
