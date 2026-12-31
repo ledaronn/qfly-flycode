@@ -1,10 +1,42 @@
 # QFly / FlyCode — Proje Durum Raporu
 
-**Tarih:** 29 Aralık 2026
+**Tarih:** 31 Aralık 2026
 **Sürüm:** 0.1.0 (`pyproject.toml`)
-**Test durumu:** tam suite `pytest -q --basetemp data/tmp/pytest-zvoltage-budget-20261229` → **327 passed** (80,45 s)
+**Test durumu:** tam suite `pytest -q --basetemp data/tmp/pytest-zvoltage-role-20261231` → **328 passed** (64,38 s)
 
 ## Güncel ek: gerçek-connectome pilotu
+
+### 31 Aralık: 384 bölümlük karar-rolü ayrılmış (`pos 0` / `pos 1` / `pos 2+`) z-voltaj + halka tampon
+
+- **Doğrulama:** tam suite **328 passed in 64.38s**;
+  `data/analysis/zvoltage_role_tests.json`. Yeni birim test
+  (`tests/test_zvoltage_role.py`) dahil. Sabit 200 güncellemeli kaynak kopyası
+  üzerinde çalıştırıldı; canlı oturuma dokunulmadı.
+- **Tasarım:** 3 seed (`7, 11, 23`), 384 eğitim/seed (**1152 eğitim, 1728
+  halka-tampon replay adımı, 1248 değerlendirme**; 192 ara ve 384 son
+  checkpoint). 128 çıktı nöronunun z-skor standartlaştırılmış voltajı karar
+  konumuna göre 3 ayrı ağırlık bloğuna (`3×128 = 384` özellik + sabit bias `b'`)
+  yönlendirildi; etkin olmayan rol blokları merkez değerde (`0` sapma) tutularak
+  hem ileri geçişte hem gradyanda tam izole edildi.
+- **Sonuç (384 bölüm, heldout gizli testler — ortak 128 z-voltaj ile karşılaştırma):**
+  - **Explore (T=2, live):** yeni görevler **%18,1 → %22,2** (`16/72`: `6/24`
+    artırma, `7/24` azaltma, `3/24` iki kat; `identity` `13/24`); `wrong`
+    **%11,1**, `zero` **%5,6** (explore'da bile 2× nedensel fark).
+  - **Greedy (argmax, live):** `iki kat` **3/24 (%12,5) → 5/24 (%20,8)**
+    (`seed=7`'de **4/8 = %50**!); ancak 3× daha fazla parametreyi aynı 384
+    bölümde bölmek `identity` (**17/24 → 12/24**) ile `artırma`/`azaltma`
+    (**13/24 → 8/24**) başarısını düşürdü (yeni görevler **%29,2**, `wrong`
+    **%11,1**, `zero` **%0,0**).
+- **Teşhis:** Saf rol ayrımı `iki kat` (`2*x`) ve `explore` ayrımını artırdı,
+  fakat paylaşılan 128 nöronluk temsili 3 bağımsız bloğa bölmek veri verimliliğini
+  azalttı. Tüm 1152 eğitim + 1728 replay adımı 6/6 checkpoint'te **0.0** farkla
+  doğrulandı; bias sabit (`bias_drift_l2 = 0.0`); 1 geçici worker timeout
+  gözlendi. Canlı modele aktarım yapılmadı. Rapor:
+  `data/analysis/zvoltage_role_report.md`, özet:
+  `data/analysis/zvoltage_role_summary.json`.
+- **Sıradaki aday:** Paylaşılan 128-nöron tabanını koruyup üzerine küçük bir
+  rol-artığı (**shared + role residual** readout) veya paylaşılan 128-nöron
+  z-voltajda hafif L2 düzenlileştirme + 512 bölüm sınaması.
 
 ### 29 Aralık (5): 384 bölümlük z-voltaj + görev başına 8 izlik halka tampon öz-pekiştirme
 

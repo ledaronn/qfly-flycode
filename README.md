@@ -1,7 +1,7 @@
 # QFly / FlyCode
 
 ![Python 3.13+](https://img.shields.io/badge/Python-3.13%2B-3776AB?logo=python&logoColor=white)
-![Tests](https://img.shields.io/badge/Tests-327%20passed-2ea44f)
+![Tests](https://img.shields.io/badge/Tests-328%20passed-2ea44f)
 ![Connectome](https://img.shields.io/badge/MaleCNS%20v1.0-10%2C000%20neurons%20%7C%2095%2C982%20edges-8957e5)
 ![UI](https://img.shields.io/badge/UI-English%20%2F%20T%C3%BCrk%C3%A7e-0ea5e9)
 ![Status](https://img.shields.io/badge/Research-Active%20Prototype-blue)
@@ -62,6 +62,7 @@ Standardizing the active output neurons' subthreshold membrane voltage per neuro
 - **All 3 seeds (`7, 11, 23`) solved all 4 tasks simultaneously** under deterministic greedy decoding, with **0 timeouts** across 2,400 episodes and **0.0** weight reconstruction error on own-trace audit replay.
 - **Strong causal proof:** Swapping to wrong-task examples causes a **4.6× drop** in total accuracy (`47.9% → 10.4%`), zeroing neural activity collapses new tasks to **0.0%**, and the `identity` shortcut on new tasks drops from **72/72 → 2/72**.
 - **Strict promotion gate:** Because `double` (`12.5% < 25%`) and greedy `identity` (`70.8% < 75%`) are still just below the pre-registered promotion threshold, this research candidate has **not** been promoted to the live model yet.
+- **Role-separated z-voltage follow-up ([zvoltage_role_report.md](data/analysis/zvoltage_role_report.md)):** Splitting the 128-neuron z-voltage readout into 3 independent position blocks (`pos 0`, `pos 1`, `pos 2+`) lifted greedy `double` (`12.5% → 20.8%`, reaching `50%` on `seed=7`) and explore new tasks (`18.1% → 22.2%`, `2×` above `wrong`), while reducing overall greedy accuracy (`47.9% → 34.4%`) due to 3× parameter fragmentation — pointing next to a **shared base + role residual** readout.
 
 ---
 
@@ -71,7 +72,7 @@ Standardizing the active output neurons' subthreshold membrane voltage per neuro
 - **`worlds/`** — Pluggable world adapters (`PythonCodeWorld`, `ExpressionWorld`, `EncodedWorld`, isolated `python_worker`, `FlyLang` VM, and curriculum splits).
 - **`ui/`** — Zero-build local Three.js 3D brain + 3D fly habitat + live Python editor + bilingual `i18n.js` (`EN` / `TR`).
 - **`experiments/`** — Reproducible research protocols, provenance-hashed studies, and strict own-trace audit scripts.
-- **`tests/`** — **327 passing tests** covering LIF dynamics, connectome preprocessing, readout constraints, worker sandboxing, checkpoint integrity, and all research adapters.
+- **`tests/`** — **328 passing tests** covering LIF dynamics, connectome preprocessing, readout constraints, worker sandboxing, checkpoint integrity, and all research adapters.
 
 ### Scientific Boundaries
 
@@ -92,7 +93,7 @@ Raw MaleCNS v1.0 tables (`165,122` traced neurons, `25,563,197` edges, `124,025,
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
-Latest full test suite: **327 passed** (`data/analysis/zvoltage_budget_tests.json`).
+Latest full test suite: **328 passed** (`data/analysis/zvoltage_role_tests.json`).
 
 ---
 
@@ -100,6 +101,7 @@ Latest full test suite: **327 passed** (`data/analysis/zvoltage_budget_tests.jso
 
 Detailed experiment logs and audited reports (in Turkish, chronologically recorded in [`PROJE_DURUMU.md`](PROJE_DURUMU.md)):
 
+- [384-Episode Role-Separated Z-Voltage + Ring-Buffer Replay](data/analysis/zvoltage_role_report.md)
 - [384-Episode Z-Voltage + Ring-Buffer Replay](data/analysis/zvoltage_budget_report.md)
 - [Per-Neuron Z-Score Standardized 128-Output Voltage Readout](data/analysis/zvoltage_replay_report.md)
 - [Raw 128-Output Voltage Readout](data/analysis/voltage_replay_report.md)

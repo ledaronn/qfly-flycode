@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "tests": 328,
+  "seconds": 64.38,
+  "date": "2026-12-31",
+  "command": "python -m pytest -q --basetemp data/tmp/pytest-zvoltage-role-20261231"
+}

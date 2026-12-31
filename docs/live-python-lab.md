@@ -477,6 +477,16 @@ görevde identity kestirmesi **72/72'den 2/72'ye** indi. `iki kat` (%12,5) ve
 greedy `identity` (%70,8) eşikleri kıl payı kaçtığı için canlı modele aktarım
 yapılmadı. [384 bölümlük z-voltaj raporu](../data/analysis/zvoltage_budget_report.md).
 
+### 384 bölümlük karar-rolü ayrılmış z-voltaj + halka tampon
+
+128 çıktı nöronunun z-skor voltajı 3 bağımsız karar-rolü bloğuna (`pos 0`,
+`pos 1`, `pos 2+`; 384 özellik + sabit bias `b'`) ayrıldı (3 seed, 1152 eğitim
++ 1728 replay + 1248 değerlendirme). Explore yeni görev başarısı %18,1'den
+%22,2'ye (`wrong` %11,1), greedy `iki kat` %12,5'ten %20,8'e (`seed=7`'de %50)
+çıktı; ancak 3× parametre bölünmesi genel greedy başarısını %47,9'dan %34,4'e
+düşürdü. Bütün 6 checkpoint 0.0 farkla doğrulandı; canlı modele aktarım
+yapılmadı. [Rol-ayrılmış z-voltaj raporu](../data/analysis/zvoltage_role_report.md).
+
 Çalışan 3D/Python döngüsü ve kalıcı oturum geri yükleme tamamlandı. Örneklerden görev öğrenme başarısı, daha karmaşık görev müfredatı ve Python eylem/dil kapsamı geliştirilmelidir. Kaç araştırma denemesi gerekeceği bilinmiyor; genel Python kodlama hedefi henüz tamamlanmadı.
 
 ## Uzun programların eğitimi
